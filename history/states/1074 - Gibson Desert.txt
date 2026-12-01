@@ -1,0 +1,17 @@
+state = {
+	id = 1074
+	name = "STATE_1074"
+	manpower = 28407
+	state_category = wasteland
+	impassable = yes
+	force_link_ownership_to = 870
+	local_supplies = 0.0
+	history = {
+		owner = AST
+		buildings = {
+			infrastructure = 0
+		}
+		add_core_of = AST
+	}
+	provinces = { 2133 2177 2186 8134 8155 10473 12904 12912 12926 }
+}

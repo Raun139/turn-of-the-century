@@ -1,0 +1,19 @@
+state = {
+	id = 1080
+	name = "STATE_1080"
+	manpower = 329870
+	resources = {
+		tungsten = 2
+	}
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = NZL
+		victory_points = { 12632 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = NZL
+	}
+	provinces = { 4819 7839 8204 10650 12632 }
+}

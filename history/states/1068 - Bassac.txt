@@ -1,0 +1,17 @@
+state = {
+	id = 1068
+	name = "STATE_1068"
+	manpower = 933746
+	state_category = pastoral
+	local_supplies = 0.0
+	history = {
+		owner = LAO
+		victory_points = { 1563 2 }
+		victory_points = { 1592 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = LAO
+	}
+	provinces = { 1374 1563 1577 1592 4554 7426 10453 12210 }
+}

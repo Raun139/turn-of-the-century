@@ -1,0 +1,20 @@
+state = {
+	id = 538
+	name = "STATE_538"
+	manpower = 11342620
+	resources = {
+		rubber = 5.000
+	}
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 1.000
+	history = {
+		owner = COG
+		victory_points = { 988 2 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = COG
+	}
+	provinces = { 988 7219 7931 8048 10071 10883 10951 12741 12824 }
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 772
+	name = "STATE_772"
+	manpower = 3100000
+	state_category = pastoral
+	resources = {
+		rubber = 2
+	}
+	local_supplies = 0.0
+	history = {
+		owner = RCG
+		victory_points = { 8193 3 }
+		victory_points = { 12975 1 }
+		buildings = {
+			infrastructure = 2
+			12975 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = RCG
+	}
+	provinces = { 2192 3109 6008 8193 12975 }
+}

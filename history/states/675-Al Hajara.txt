@@ -1,0 +1,13 @@
+state = {
+	id = 675
+	name = "STATE_675"
+	manpower = 1340865
+	state_category = wasteland
+	local_supplies = 0.0
+	history = {
+		owner = IRQ
+		victory_points = { 12879 1 }
+		add_core_of = IRQ
+	}
+	provinces = { 10744 12879 13368 }
+}

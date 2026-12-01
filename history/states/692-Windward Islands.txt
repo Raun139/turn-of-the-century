@@ -1,0 +1,19 @@
+state = {
+	id = 692
+	name = "STATE_692"
+	manpower = 270000
+	state_category = small_island
+	local_supplies = 4.0
+	history = {
+		owner = BRB
+		victory_points = { 11350 1 }
+		buildings = {
+			infrastructure = 2
+			11350 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = BRB
+	}
+	provinces = { 11350 }
+}

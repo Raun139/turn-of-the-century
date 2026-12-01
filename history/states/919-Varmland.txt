@@ -1,0 +1,19 @@
+state = {
+	id = 919
+	name = "STATE_919"
+	manpower = 409015
+	state_category = rural
+	resources = {
+		steel = 4
+	}
+	local_supplies = 0.000
+	history = {
+		owner = SWE
+		victory_points = { 11114 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SWE
+	}
+	provinces = { 69 147 3128 3141 6028 6195 9054 9138 9218 11114 }
+}

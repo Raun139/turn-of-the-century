@@ -1,0 +1,17 @@
+state = {
+	id = 818
+	name = "STATE_818"
+	manpower = 463212
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+	history = {
+		owner = MON
+		victory_points = { 7843 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = MON
+	}
+	provinces = { 1774 4751 4777 7773 7808 7843 7870 10539 10563 10669 12520 12695 }
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 1058
+	name = "STATE_1058"
+	manpower = 12965596
+	state_category = large_city
+	resources = {
+	}
+	local_supplies = 5.0
+	history = {
+		owner = INS
+		victory_points = { 7381 25 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 1
+			7381 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = INS
+	}
+	provinces = { 4406 7381 12249 }
+}

@@ -1,0 +1,39 @@
+state = {
+	id = 633
+	name = "STATE_633"
+	manpower = 52000
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = MHL
+		victory_points = { 13041 3 }
+		victory_points = { 13046 1 }
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+			1002 = {
+				naval_base = 1
+			}
+			13039 = {
+				naval_base = 1
+			}
+			13040 = {
+				naval_base = 1
+			}
+			13041 = {
+				naval_base = 3
+			}
+			13043 = {
+				naval_base = 1
+			}
+			13045 = {
+				naval_base = 1
+			}
+			13046 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MHL
+	}
+	provinces = { 1002 13039 13040 13041 13042 13043 13044 13045 13046 }
+}

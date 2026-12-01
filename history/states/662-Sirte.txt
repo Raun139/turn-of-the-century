@@ -1,0 +1,15 @@
+state = {
+	id = 662
+	name = "STATE_662"
+	manpower = 97262
+	state_category = wasteland
+	local_supplies = 0.0
+	history = {
+		owner = LBA
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = LBA
+	}
+	provinces = { 4200 7076 7136 8069 13073 }
+}

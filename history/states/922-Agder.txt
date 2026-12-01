@@ -1,0 +1,25 @@
+state = {
+	id = 922
+	name = "STATE_922"
+	manpower = 576677
+	state_category = town
+	resources = {
+		aluminium = 5
+	}
+	local_supplies = 0.000
+	history = {
+		owner = NOR
+		victory_points = { 9296 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			9296 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = NOR
+	}
+	provinces = { 3049 3129 6072 9096 9196 9296 11101 11176 11367 }
+}

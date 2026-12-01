@@ -1,0 +1,30 @@
+state = {
+	id = 160
+	name = "STATE_160"
+	manpower = 5517231
+	resources = {
+		steel = 20
+		aluminium = 11
+	}
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+	local_supplies = 5.0
+	history = {
+		owner = ITA
+		victory_points = { 603 1 }
+		victory_points = { 3604 3 }
+		victory_points = { 11584 10 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 4
+			dockyard = 1
+			air_base = 3
+			11584 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = ITA
+	}
+	provinces = { 603 628 3604 3657 6656 9582 9613 11584 }
+}

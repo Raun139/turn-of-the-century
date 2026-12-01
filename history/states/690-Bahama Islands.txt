@@ -1,0 +1,25 @@
+state = {
+	id = 690
+	name = "STATE_690"
+	manpower = 218181
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = BAH
+		victory_points = { 10254 1 }
+		buildings = {
+			infrastructure = 2
+			4647 = {
+				naval_base = 1
+			}
+			7245 = {
+				naval_base = 1
+			}
+			10254 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = BAH
+	}
+	provinces = { 4647 7245 10254 }
+}

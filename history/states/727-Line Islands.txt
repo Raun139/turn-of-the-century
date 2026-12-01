@@ -1,0 +1,24 @@
+state = {
+	id = 727
+	name = "STATE_727"
+	manpower = 70156
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = KIR
+		buildings = {
+			infrastructure = 1
+			13048 = {
+				naval_base = 1
+			}
+			13049 = {
+				naval_base = 1
+			}
+			13053 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = KIR
+	}
+	provinces = { 13048 13049 13053 }
+}

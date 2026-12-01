@@ -1,0 +1,31 @@
+state = {
+	id = 1024
+	name = "STATE_1024"
+	manpower = 1639645
+	resources = {
+		rubber = 20
+	}
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = MAL
+		victory_points = { 4282 1 }
+		victory_points = { 10199 2 }
+		victory_points = { 10212 3 }
+		victory_points = { 12228 1 }
+		buildings = {
+			infrastructure = 2
+			10199 = {
+				naval_base = 1
+			}
+			10212 = {
+				naval_base = 2
+			}
+			12228 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MAL
+	}
+	provinces = { 1306 1335 4282 4338 7358 10143 10199 10212 10240 12171 12186 12228 }
+}

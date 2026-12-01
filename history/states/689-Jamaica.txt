@@ -1,0 +1,19 @@
+state = {
+	id = 689
+	name = "STATE_689"
+	manpower = 2600000
+	state_category = town
+	local_supplies = 0.0
+	history = {
+		owner = JAM
+		victory_points = { 12304 1 }
+		buildings = {
+			infrastructure = 2
+			12304 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = JAM
+	}
+	provinces = { 12304 12477 }
+}

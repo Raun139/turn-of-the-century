@@ -1,0 +1,18 @@
+state = {
+	id = 511
+	name = "STATE_511"
+	manpower = 2384721
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = ARG
+		victory_points = { 10964 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+		add_core_of = ARG
+	}
+	provinces = { 2179 2215 8215 10964 10992 }
+}

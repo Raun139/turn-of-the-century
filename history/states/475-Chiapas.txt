@@ -1,0 +1,16 @@
+state = {
+	id = 475
+	name = "STATE_475"
+	manpower = 4858619
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = MEX
+		victory_points = { 1900 3 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = MEX
+	}
+	provinces = { 1900 12753 12867 }
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 1035
+	name = "STATE_1035"
+	manpower = 23020346
+	state_category = large_town
+	resources = {
+	}
+	local_supplies = 0.0
+	history = {
+		owner = PRC
+		victory_points = { 11913 20 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			11913 = {
+				landmark_nanjing_presidential_palace = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+		}
+		add_core_of = PRC
+	}
+	provinces = { 1099 1146 4148 11913 }
+}

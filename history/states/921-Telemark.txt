@@ -1,0 +1,17 @@
+state = {
+	id = 921
+	name = "STATE_921"
+	manpower = 205842
+	state_category = rural
+	local_supplies = 0.000
+	history = {
+		owner = NOR
+		victory_points = { 6151 1 }
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3
+		}
+		add_core_of = NOR
+	}
+	provinces = { 100 3059 3094 6080 6151 6184 9036 9174 9204 11029 }
+}

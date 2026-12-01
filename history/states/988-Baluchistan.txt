@@ -1,0 +1,17 @@
+state = {
+	id = 988
+	name = "STATE_988"
+	manpower = 2453837
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+	history = {
+		owner = PAK
+		victory_points = { 5105 3 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = PAK
+	}
+	provinces = { 5075 5105 8013 8044 }
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 1059
+	name = "STATE_1059"
+	manpower = 446452
+	resources = {
+		oil = 1
+		coal = 2
+	}
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = MAL
+		victory_points = { 13378 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = MAL
+	}
+	provinces = { 10269 13377 13378 }
+}

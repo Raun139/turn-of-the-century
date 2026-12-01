@@ -1,0 +1,18 @@
+state = {
+	id = 996
+	name = "STATE_996"
+	manpower = 8891904
+	state_category = rural
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+	history = {
+		owner = BRM
+		victory_points = { 7254 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = BRM
+	}
+	provinces = { 7254 7382 10223 10267 12197 12267 12284 }
+}

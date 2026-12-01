@@ -1,0 +1,19 @@
+state = {
+	id = 320
+	name = "STATE_320"
+	manpower = 1059466
+	state_category = enclave
+	local_supplies = 0.0
+	history = {
+		owner = RAJ
+		victory_points = { 10149 1 }
+		buildings = {
+			infrastructure = 3
+			10149 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = RAJ
+	}
+	provinces = { 10149 }
+}

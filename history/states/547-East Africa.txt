@@ -1,0 +1,18 @@
+state = {
+	id = 547
+	name = "STATE_547"
+	manpower = 9952000
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 6.000
+	history = {
+		owner = KEN
+		victory_points = { 1939 2 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = KEN
+	}
+	provinces = { 1939 2066 5079 10962 13135 }
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 21
+	name = "STATE_21"
+	manpower = 2364680
+	resources = {
+		aluminium = 60
+	}
+	state_category = city
+	local_supplies = 0.0
+	history = {
+		owner = FRA
+		victory_points = { 11834 10 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			arms_factory = 1
+			fuel_silo = 1
+			air_base = 10
+			11834 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = FRA
+	}
+	provinces = { 958 3762 11834 11849 11875 }
+}

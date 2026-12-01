@@ -1,0 +1,25 @@
+state = {
+	id = 1028
+	name = "STATE_1028"
+	manpower = 7633331
+	state_category = rural
+	resources = {
+		steel = 10
+		tungsten = 10
+		coal = 4
+	}
+	local_supplies = 0.0
+	history = {
+		owner = NKO
+		victory_points = { 898 1 }
+		victory_points = { 6928 1 }
+		buildings = {
+			infrastructure = 2
+			898 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = NKO
+	}
+	provinces = { 848 852 898 906 959 978 3803 3852 3860 3904 3981 6822 6922 6928 6944 9899 10083 11770 11775 11878 }
+}

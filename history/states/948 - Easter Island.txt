@@ -1,0 +1,19 @@
+state = {
+	id = 948
+	name = "STATE_948"
+	manpower = 20096
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = CHL
+		victory_points = { 13294 1 }
+		buildings = {
+			infrastructure = 1
+			13294 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = CHL
+	}
+	provinces = { 13294 }
+}

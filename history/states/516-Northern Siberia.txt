@@ -1,0 +1,16 @@
+state = {
+	id = 516
+	name = "STATE_516"
+	manpower = 8232
+	state_category = pastoral
+	local_supplies = 0.0
+	history = {
+		owner = SOV
+		victory_points = { 4859 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = SOV
+	}
+	provinces = { 2923 2972 3336 4692 4733 4859 10607 10635 11261 11328 12643 13064 }
+}

@@ -1,0 +1,22 @@
+state = {
+	id = 1018
+	name = "STATE_1018"
+	manpower = 5517546
+	state_category = rural
+	resources = {
+		chromium = 20
+	}
+	local_supplies = 10.0
+	history = {
+		owner = JAP
+		victory_points = { 1020 2 }
+		victory_points = { 4102 15 }
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			industrial_complex = 1
+		}
+		add_core_of = JAP
+	}
+	provinces = { 1020 1183 4102 4198 7178 11949 12006 12032 }
+}

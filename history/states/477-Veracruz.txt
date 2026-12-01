@@ -1,0 +1,24 @@
+state = {
+	id = 477
+	name = "STATE_477"
+	manpower = 11765364
+	state_category = town
+	resources = {
+		oil = 9
+	}
+	local_supplies = 0.0
+	history = {
+		owner = MEX
+		victory_points = { 8089 10 }
+		victory_points = { 12810 5 }
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			12810 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = MEX
+	}
+	provinces = { 8079 8089 10732 12810 }
+}

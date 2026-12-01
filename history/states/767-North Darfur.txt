@@ -1,0 +1,17 @@
+state = {
+	id = 767
+	name = "STATE_767"
+	manpower = 48892
+	state_category = wasteland
+	impassable = yes
+	force_link_ownership_to = 551
+	local_supplies = 0.0
+	history = {
+		owner = SUD
+		buildings = {
+			infrastructure = 0
+		}
+		add_core_of = SUD
+	}
+	provinces = { 7987 8103 10900 }
+}

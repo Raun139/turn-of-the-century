@@ -1,0 +1,19 @@
+state = {
+	id = 124
+	name = "STATE_124"
+	manpower = 78573
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = SWE
+		victory_points = { 408 1 }
+		buildings = {
+			infrastructure = 3
+			408 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SWE
+	}
+	provinces = { 408 6258 }
+}

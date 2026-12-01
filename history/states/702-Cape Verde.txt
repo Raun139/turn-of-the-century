@@ -1,0 +1,19 @@
+state = {
+	id = 702
+	name = "STATE_702"
+	manpower = 440000
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = CBV
+		victory_points = { 13014 1 }
+		buildings = {
+			infrastructure = 2
+			13014 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = CBV
+	}
+	provinces = { 13014 }
+}

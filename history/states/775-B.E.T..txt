@@ -1,0 +1,18 @@
+state = {
+	id = 775
+	name = "STATE_775"
+	manpower = 106470
+	state_category = wasteland
+	impassable = yes
+	force_link_ownership_to = 774
+	buildings_max_level_factor = 1.000
+	local_supplies = 1.0
+	history = {
+		owner = CHA
+		buildings = {
+			infrastructure = 0
+		}
+		add_core_of = CHA
+	}
+	provinces = { 4902 5136 10893 }
+}

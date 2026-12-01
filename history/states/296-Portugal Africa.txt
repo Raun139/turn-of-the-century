@@ -1,0 +1,22 @@
+state = {
+	id = 296
+	name = "STATE_296"
+	manpower = 1200000
+	state_category = enclave
+	resources = {
+		rubber = 1
+	}
+	local_supplies = 0.0
+	history = {
+		owner = GNB
+		victory_points = { 12891 1 }
+		buildings = {
+			infrastructure = 1
+			12891 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = GNB
+	}
+	provinces = { 12747 12891 }
+}

@@ -1,0 +1,19 @@
+state = {
+	id = 725
+	name = "STATE_725"
+	manpower = 10000
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = NRU
+		victory_points = { 13038 1 }
+		buildings = {
+			infrastructure = 2
+			13038 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = NRU
+	}
+	provinces = { 13038 }
+}

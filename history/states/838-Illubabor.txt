@@ -1,0 +1,17 @@
+state = {
+	id = 838
+	name = "STATE_838"
+	manpower = 3785850
+	resources = {
+		rubber = 2
+	}
+	state_category = pastoral
+	local_supplies = 0.0
+	history = {
+		owner = ETH
+		victory_points = { 7912 1 }
+		victory_points = { 13244 2 }
+		add_core_of = ETH
+	}
+	provinces = { 7912 13244 13245 }
+}

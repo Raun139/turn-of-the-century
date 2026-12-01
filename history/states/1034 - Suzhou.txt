@@ -1,0 +1,19 @@
+state = {
+	id = 1034
+	name = "STATE_1034"
+	manpower = 6577242
+	state_category = town
+	resources = {
+	}
+	local_supplies = 0.0
+	history = {
+		owner = PRC
+		victory_points = { 4091 1 }
+		victory_points = { 10076 3 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = PRC
+	}
+	provinces = { 996 1089 4091 7120 10076 11928 11982 13142 }
+}

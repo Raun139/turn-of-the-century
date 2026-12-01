@@ -1,0 +1,24 @@
+state = {
+	id = 294
+	name = "STATE_294"
+	manpower = 1340512
+	state_category = rural
+	resources = {
+		oil = 1
+	}
+	local_supplies = 0.0
+	history = {
+		owner = OMA
+		victory_points = { 10760 3 }
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 1
+			10760 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = OMA
+	}
+	provinces = { 1947 4993 8002 8020 10760 }
+}

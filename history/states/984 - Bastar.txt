@@ -1,0 +1,17 @@
+state = {
+	id = 984
+	name = "STATE_984"
+	manpower = 113378
+	state_category = rural
+	resources = {
+	}
+	local_supplies = 0.0
+	history = {
+		owner = RAJ
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = RAJ
+	}
+	provinces = { 1579 1622 4557 7465 10469 12241 12420 12490 }
+}

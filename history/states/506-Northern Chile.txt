@@ -1,0 +1,26 @@
+state = {
+	id = 506
+	name = "STATE_506"
+	manpower = 1289831
+	state_category = town
+	resources = {
+		tungsten = 42
+		coal = 1
+	}
+	local_supplies = 0.0
+	history = {
+		owner = CHL
+		victory_points = { 12994 10 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			dockyard = 1
+			air_base = 1
+			12994 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = CHL
+	}
+	provinces = { 5146 5171 12994 13301 13302 13304 }
+}

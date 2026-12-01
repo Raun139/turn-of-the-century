@@ -1,0 +1,17 @@
+state = {
+	id = 545
+	name = "STATE_545"
+	manpower = 12500000
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 3.0
+	history = {
+		owner = ZIM
+		victory_points = { 10929 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = ZIM
+	}
+	provinces = { 1874 2151 2216 4851 7842 10929 }
+}

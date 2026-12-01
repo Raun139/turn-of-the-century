@@ -1,0 +1,18 @@
+state = {
+	id = 710
+	name = "STATE_710"
+	manpower = 2808
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = ENG
+		buildings = {
+			infrastructure = 2
+			13019 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = ENG
+	}
+	provinces = { 13019 }
+}

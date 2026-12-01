@@ -1,0 +1,19 @@
+state = {
+	id = 555
+	name = "STATE_555"
+	manpower = 20568
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = SOV
+		buildings = {
+			infrastructure = 2
+			1399 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = SOV
+		add_claim_by = JAP
+	}
+	provinces = { 1399 1515 13037 }
+}

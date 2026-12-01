@@ -1,0 +1,23 @@
+state = {
+	id = 309
+	name = "STATE_309"
+	manpower = 470000
+	resources = {
+		aluminium = 60
+	}
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = SUR
+		victory_points = { 10906 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			12828 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SUR
+	}
+	provinces = { 1928 10906 12828 }
+}

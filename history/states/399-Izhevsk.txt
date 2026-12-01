@@ -1,0 +1,19 @@
+state = {
+	id = 399
+	name = "STATE_399"
+	manpower = 1816767
+	state_category = rural
+	resources = {
+		chromium = 18
+	}
+	local_supplies = 0.0
+	history = {
+		owner = SOV
+		victory_points = { 6278 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SOV
+	}
+	provinces = { 305 370 381 3294 3300 4356 4400 6217 6278 6388 7359 7403 9293 11320 12203 12244 }
+}

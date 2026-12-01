@@ -1,0 +1,23 @@
+state = {
+	id = 152
+	name = "STATE_152"
+	manpower = 841764
+	state_category = city
+	resources = {
+		steel = 15
+		aluminium = 1
+		coal = 4
+	}
+	local_supplies = 0.0
+	history = {
+		owner = AUS
+		victory_points = { 688 10 }
+		victory_points = { 9665 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = AUS
+	}
+	provinces = { 688 3684 3703 6691 6708 9665 }
+}

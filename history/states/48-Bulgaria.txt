@@ -1,0 +1,23 @@
+state = {
+	id = 48
+	name = "STATE_48"
+	manpower = 2124846
+	resources = {
+		aluminium = 2
+		coal = 1
+	}
+	state_category = city
+	local_supplies = 0.0
+	history = {
+		owner = BUL
+		victory_points = { 949 15 }
+		victory_points = { 9771 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 6
+			air_base = 3
+		}
+		add_core_of = BUL
+	}
+	provinces = { 793 935 949 965 3908 3971 9771 11754 }
+}

@@ -1,0 +1,18 @@
+state = {
+	id = 706
+	name = "STATE_706"
+	manpower = 264224
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = FRA
+		buildings = {
+			infrastructure = 2
+			13017 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = FRA
+	}
+	provinces = { 13017 }
+}

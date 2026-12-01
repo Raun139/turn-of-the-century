@@ -1,0 +1,22 @@
+state = {
+	id = 335
+	name = "STATE_335"
+	manpower = 32477144
+	state_category = large_town
+	resources = {
+		rubber = 51
+		oil = 11
+	}
+	local_supplies = 5.0
+	history = {
+		owner = INS
+		victory_points = { 4434 1 }
+		victory_points = { 7421 15 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = INS
+	}
+	provinces = { 1386 1398 1425 4434 4621 7223 7421 10279 10307 13382 }
+}

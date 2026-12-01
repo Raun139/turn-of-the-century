@@ -1,0 +1,71 @@
+scripted_gui = {
+
+	# トップバーの「財政」ボタン
+	ma_finance_toggle = {
+		context_type = player_context
+		window_name = "ma_finance_toggle_window"
+		parent_window_token = top_bar
+
+		effects = {
+			ma_finance_toggle_button_click = {
+				if = {
+					limit = { has_country_flag = ma_finance_open }
+					clr_country_flag = ma_finance_open
+				}
+				else = {
+					set_country_flag = ma_finance_open
+					ma_finance_calc = yes
+				}
+			}
+		}
+	}
+
+	# 財政ウィンドウ本体
+	ma_finance_panel = {
+		context_type = player_context
+		window_name = "ma_finance_window"
+
+		visible = {
+			has_country_flag = ma_finance_open
+		}
+
+		effects = {
+			ma_fin_close_button_click = {
+				clr_country_flag = ma_finance_open
+			}
+
+			ma_fin_tax_down_button_click = {
+				subtract_from_variable = { ma_tax_rate = 0.01 }
+				clamp_variable = { var = ma_tax_rate min = 0.10 max = 0.50 }
+				ma_finance_calc = yes
+			}
+			ma_fin_tax_up_button_click = {
+				add_to_variable = { ma_tax_rate = 0.01 }
+				clamp_variable = { var = ma_tax_rate min = 0.10 max = 0.50 }
+				ma_finance_calc = yes
+			}
+
+			ma_fin_def_down_button_click = {
+				subtract_from_variable = { ma_defense_ratio = 0.005 }
+				clamp_variable = { var = ma_defense_ratio min = 0.005 max = 0.10 }
+				ma_finance_calc = yes
+			}
+			ma_fin_def_up_button_click = {
+				add_to_variable = { ma_defense_ratio = 0.005 }
+				clamp_variable = { var = ma_defense_ratio min = 0.005 max = 0.10 }
+				ma_finance_calc = yes
+			}
+
+			ma_fin_civil_down_button_click = {
+				subtract_from_variable = { ma_civil_ratio = 0.01 }
+				clamp_variable = { var = ma_civil_ratio min = 0.05 max = 0.50 }
+				ma_finance_calc = yes
+			}
+			ma_fin_civil_up_button_click = {
+				add_to_variable = { ma_civil_ratio = 0.01 }
+				clamp_variable = { var = ma_civil_ratio min = 0.05 max = 0.50 }
+				ma_finance_calc = yes
+			}
+		}
+	}
+}

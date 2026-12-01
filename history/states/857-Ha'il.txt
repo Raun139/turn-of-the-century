@@ -1,0 +1,13 @@
+state = {
+	id = 857
+	name = "STATE_857"
+	manpower = 34953
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+	history = {
+		owner = SAU
+		add_core_of = SAU
+	}
+	provinces = { 4968 5058 10892 10923 12749 }
+}

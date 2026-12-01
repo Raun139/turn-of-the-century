@@ -1,0 +1,24 @@
+state = {
+	id = 291
+	name = "STATE_291"
+	manpower = 6304047
+	state_category = town
+	resources = {
+		oil = 15
+	}
+	local_supplies = 6.0
+	history = {
+		owner = IRQ
+		victory_points = { 2097 10 }
+		victory_points = { 3795 2 }
+		victory_points = { 7994 1 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 4
+		}
+		add_core_of = IRQ
+	}
+	provinces = { 2097 3795 7994 10876 12046 12839 12855 }
+}

@@ -1,0 +1,15 @@
+state = {
+	id = 1085
+	name = "STATE_1085"
+	manpower = 102000
+	state_category = small_island
+	local_supplies = 4.0
+	history = {
+		owner = GRD
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = GRD
+	}
+	provinces = { 11106 }
+}

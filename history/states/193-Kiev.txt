@@ -1,0 +1,17 @@
+state = {
+	id = 193
+	name = "STATE_193"
+	manpower = 1719491
+	state_category = city
+	local_supplies = 0.0
+	history = {
+		owner = UKR
+		victory_points = { 3568 3 }
+		buildings = {
+			infrastructure = 3
+			air_base = 8
+		}
+		add_core_of = UKR
+	}
+	provinces = { 238 546 3480 3542 3568 3584 6458 6508 6532 6589 9437 9506 11425 11489 }
+}

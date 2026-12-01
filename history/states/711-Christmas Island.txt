@@ -1,0 +1,18 @@
+state = {
+	id = 711
+	name = "STATE_711"
+	manpower = 4616
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = AST
+		buildings = {
+			infrastructure = 2
+			13005 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = AST
+	}
+	provinces = { 13005 }
+}

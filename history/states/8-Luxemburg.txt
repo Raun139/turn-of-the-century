@@ -1,0 +1,21 @@
+state = {
+	id = 8
+	name = "STATE_8"
+	manpower = 440000
+	state_category = town
+	resources = {
+		steel = 14
+	}
+	local_supplies = 0.0
+	history = {
+		owner = LUX
+		victory_points = { 6583 5 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		add_core_of = LUX
+	}
+	provinces = { 6583 13375 }
+}

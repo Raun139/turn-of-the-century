@@ -1,0 +1,169 @@
+###############################################################
+# Millennium Age - 国家財政システム
+# 単位: 金額はすべて「10億ドル（年額）」、比率は 0.25 = 25%
+#
+# 国ごとの入力変数（history で設定。未設定なら init でデフォルト値）
+#   ma_gdp_start        開始時GDP（ここから生産性を逆算）
+#   ma_growth_base      基礎成長率（年率）
+#   ma_tax_rate         税収/GDP
+#   ma_defense_ratio    国防費/GDP
+#   ma_civil_ratio      行政・社会支出/GDP
+#   ma_debt_ratio_start 開始時の債務/GDP
+#   ma_interest_base    基礎金利
+#
+# 計算される変数
+#   ma_productivity  ma_gdp  ma_growth
+#   ma_revenue  ma_defense_spend  ma_civil_spend  ma_interest  ma_expenditure
+#   ma_balance  ma_debt  ma_debt_ratio  ma_interest_rate
+#   ma_mod_*  （dynamic modifier に渡す値）
+#
+# 注意: HOI4 の変数は小数3桁までなので、
+#       「掛けてから割る」順で計算して丸め誤差を避けています。
+###############################################################
+
+# 工場数を加重合計して temp 変数 ma_w に入れる
+ma_finance_weighted_factories = {
+	set_temp_variable = { ma_w = num_of_civilian_factories }
+	set_temp_variable = { ma_w_mil = num_of_military_factories }
+	multiply_temp_variable = { ma_w_mil = 0.7 }
+	add_to_temp_variable = { ma_w = ma_w_mil }
+	set_temp_variable = { ma_w_dock = num_of_naval_factories }
+	multiply_temp_variable = { ma_w_dock = 0.7 }
+	add_to_temp_variable = { ma_w = ma_w_dock }
+}
+
+# 初期化（国ごとに1回）
+ma_finance_init = {
+	if = { limit = { NOT = { has_variable = ma_tax_rate } }        set_variable = { ma_tax_rate = 0.25 } }
+	if = { limit = { NOT = { has_variable = ma_defense_ratio } }   set_variable = { ma_defense_ratio = 0.02 } }
+	if = { limit = { NOT = { has_variable = ma_civil_ratio } }     set_variable = { ma_civil_ratio = 0.22 } }
+	if = { limit = { NOT = { has_variable = ma_growth_base } }     set_variable = { ma_growth_base = 0.03 } }
+	if = { limit = { NOT = { has_variable = ma_interest_base } }   set_variable = { ma_interest_base = 0.04 } }
+	if = { limit = { NOT = { has_variable = ma_debt_ratio_start } } set_variable = { ma_debt_ratio_start = 0.4 } }
+
+	# 開始GDPから生産性を逆算（未設定なら一律の値）
+	ma_finance_weighted_factories = yes
+	if = {
+		limit = {
+			has_variable = ma_gdp_start
+			check_variable = { ma_w > 0 }
+		}
+		set_variable = { ma_productivity = ma_gdp_start }
+		divide_variable = { ma_productivity = ma_w }
+	}
+	else = {
+		set_variable = { ma_productivity = 15 }
+	}
+
+	# 開始時の債務 = GDP × 開始債務比率
+	set_variable = { ma_debt = ma_w }
+	multiply_variable = { ma_debt = ma_productivity }
+	multiply_variable = { ma_debt = ma_debt_ratio_start }
+
+	add_dynamic_modifier = { modifier = ma_national_finance }
+	set_country_flag = ma_finance_initialized
+	ma_finance_calc = yes
+}
+
+# 現在値の再計算（債務は動かさない。GUI操作後の表示更新にも使う）
+ma_finance_calc = {
+	# --- GDP ---
+	ma_finance_weighted_factories = yes
+	set_variable = { ma_gdp = ma_w }
+	multiply_variable = { ma_gdp = ma_productivity }
+
+	# --- 成長率 = 基礎成長率 - (税率 - 30%) × 0.05 ---
+	set_variable = { ma_growth = ma_growth_base }
+	set_temp_variable = { ma_t = ma_tax_rate }
+	subtract_from_temp_variable = { ma_t = 0.30 }
+	multiply_temp_variable = { ma_t = 0.05 }
+	subtract_from_variable = { ma_growth = ma_t }
+	clamp_variable = { var = ma_growth min = -0.05 max = 0.12 }
+
+	# --- 歳入 ---
+	set_variable = { ma_revenue = ma_gdp }
+	multiply_variable = { ma_revenue = ma_tax_rate }
+
+	# --- 歳出 ---
+	set_variable = { ma_defense_spend = ma_gdp }
+	multiply_variable = { ma_defense_spend = ma_defense_ratio }
+	set_variable = { ma_civil_spend = ma_gdp }
+	multiply_variable = { ma_civil_spend = ma_civil_ratio }
+
+	# 債務比率
+	set_variable = { ma_debt_ratio = 0 }
+	if = {
+		limit = { check_variable = { ma_gdp > 0 } }
+		set_variable = { ma_debt_ratio = ma_debt }
+		divide_variable = { ma_debt_ratio = ma_gdp }
+	}
+
+	# 金利 = 基礎金利 + max(0, 債務比率 - 0.9) × 0.02
+	set_temp_variable = { ma_t = ma_debt_ratio }
+	subtract_from_temp_variable = { ma_t = 0.9 }
+	clamp_temp_variable = { var = ma_t min = 0 max = 3 }
+	multiply_temp_variable = { ma_t = 0.02 }
+	set_variable = { ma_interest_rate = ma_interest_base }
+	add_to_variable = { ma_interest_rate = ma_t }
+
+	set_variable = { ma_interest = ma_debt }
+	multiply_variable = { ma_interest = ma_interest_rate }
+
+	set_variable = { ma_expenditure = ma_defense_spend }
+	add_to_variable = { ma_expenditure = ma_civil_spend }
+	add_to_variable = { ma_expenditure = ma_interest }
+
+	# --- 財政収支 ---
+	set_variable = { ma_balance = ma_revenue }
+	subtract_from_variable = { ma_balance = ma_expenditure }
+
+	# --- ゲームへの効果 ---
+	# 軍需工場の出力 = (国防費比率 - 2%) × 5   例: 3% → +5%, 1% → -5%
+	set_variable = { ma_mod_mil_output = ma_defense_ratio }
+	subtract_from_variable = { ma_mod_mil_output = 0.02 }
+	multiply_variable = { ma_mod_mil_output = 5 }
+	clamp_variable = { var = ma_mod_mil_output min = -0.2 max = 0.3 }
+
+	# 安定度 = (行政・社会支出 - 25%) × 0.5 - (税率 - 30%) × 0.5
+	set_variable = { ma_mod_stability = ma_civil_ratio }
+	subtract_from_variable = { ma_mod_stability = 0.25 }
+	set_temp_variable = { ma_t = ma_tax_rate }
+	subtract_from_temp_variable = { ma_t = 0.30 }
+	subtract_from_variable = { ma_mod_stability = ma_t }
+	multiply_variable = { ma_mod_stability = 0.5 }
+	clamp_variable = { var = ma_mod_stability min = -0.2 max = 0.15 }
+
+	# 債務比率100%超: 消費財 +、政治力 -
+	set_temp_variable = { ma_t = ma_debt_ratio }
+	subtract_from_temp_variable = { ma_t = 1.0 }
+	clamp_temp_variable = { var = ma_t min = 0 max = 3 }
+	set_variable = { ma_mod_consumer = ma_t }
+	multiply_variable = { ma_mod_consumer = 0.1 }
+	clamp_variable = { var = ma_mod_consumer min = 0 max = 0.2 }
+	set_variable = { ma_mod_pp = ma_t }
+	multiply_variable = { ma_mod_pp = -0.2 }
+	clamp_variable = { var = ma_mod_pp min = -0.3 max = 0 }
+}
+
+# 毎月の処理
+ma_finance_monthly = {
+	if = {
+		limit = { NOT = { has_country_flag = ma_finance_initialized } }
+		ma_finance_init = yes
+	}
+
+	# 生産性の成長: 生産性 += 生産性 × 成長率 / 12
+	set_temp_variable = { ma_t = ma_productivity }
+	multiply_temp_variable = { ma_t = ma_growth }
+	divide_temp_variable = { ma_t = 12 }
+	add_to_variable = { ma_productivity = ma_t }
+	clamp_variable = { var = ma_productivity min = 1 max = 2000 }
+
+	ma_finance_calc = yes
+
+	# 債務の更新: 債務 -= 財政収支 / 12
+	set_temp_variable = { ma_t = ma_balance }
+	divide_temp_variable = { ma_t = 12 }
+	subtract_from_variable = { ma_debt = ma_t }
+	clamp_variable = { var = ma_debt min = 0 max = 2000000 }
+}

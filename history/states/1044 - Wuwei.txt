@@ -1,0 +1,17 @@
+state = {
+	id = 1044
+	name = "STATE_1044"
+	manpower = 2687931
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+	history = {
+		owner = PRC
+		victory_points = { 5100 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = PRC
+	}
+	provinces = { 1630 5057 5100 12327 12776 }
+}

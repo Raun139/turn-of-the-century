@@ -1,0 +1,20 @@
+state = {
+	id = 768
+	name = "STATE_768"
+	manpower = 8000000
+	state_category = pastoral
+	resources = {
+		tungsten = 3
+	}
+	buildings_max_level_factor = 1.000
+	local_supplies = 1.0
+	history = {
+		owner = RWA
+		victory_points = { 9962 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = RWA
+	}
+	provinces = { 9962 13364 }
+}

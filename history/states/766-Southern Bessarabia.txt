@@ -1,0 +1,20 @@
+state = {
+	id = 766
+	name = "STATE_766"
+	manpower = 759079
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = UKR
+		victory_points = { 6727 1 }
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			6727 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = UKR
+	}
+	provinces = { 3701 3704 6727 6743 }
+}

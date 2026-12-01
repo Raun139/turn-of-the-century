@@ -1,0 +1,19 @@
+state = {
+	id = 1015
+	name = "STATE_1015"
+	manpower = 468634
+	state_category = pastoral
+	resources = {
+		oil = 2
+	}
+	local_supplies = 0.0
+	history = {
+		owner = OMA
+		victory_points = { 5049 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = OMA
+	}
+	provinces = { 2018 5049 }
+}

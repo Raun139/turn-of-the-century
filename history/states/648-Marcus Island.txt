@@ -1,0 +1,19 @@
+state = {
+	id = 648
+	name = "STATE_648"
+	manpower = 1000
+	state_category = tiny_island
+	local_supplies = 0.0
+	history = {
+		owner = JAP
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			13026 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = JAP
+	}
+	provinces = { 13026 }
+}

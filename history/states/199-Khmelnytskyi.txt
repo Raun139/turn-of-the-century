@@ -1,0 +1,18 @@
+state = {
+	id = 199
+	name = "STATE_199"
+	manpower = 1782561
+	state_category = town
+	local_supplies = 4.0
+	history = {
+		owner = UKR
+		victory_points = { 3457 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		add_core_of = UKR
+	}
+	provinces = { 462 3430 3457 3511 6429 6509 }
+}

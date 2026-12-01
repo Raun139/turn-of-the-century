@@ -1,0 +1,23 @@
+state = {
+	id = 974
+	name = "STATE_974"
+	manpower = 860442
+	state_category = large_town
+	resources = {
+		oil = 1
+		aluminium = 20
+		coal = 2
+	}
+	local_supplies = 0.0
+	history = {
+		owner = HUN
+		victory_points = { 11610 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+		}
+		add_core_of = HUN
+	}
+	provinces = { 682 3680 6685 9624 9643 11610 }
+}

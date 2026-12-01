@@ -1,0 +1,16 @@
+state = {
+	id = 1089
+	name = "STATE_1089"
+	manpower = 2962975
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+	history = {
+		owner = BAN
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = BAN
+	}
+	provinces = { 7634 }
+}

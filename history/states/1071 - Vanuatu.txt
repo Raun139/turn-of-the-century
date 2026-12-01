@@ -1,0 +1,25 @@
+state = {
+	id = 1071
+	name = "STATE_1071"
+	manpower = 190000
+	resources = {
+	}
+	state_category = small_island
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0
+	history = {
+		owner = VAN
+		victory_points = { 12120 1 }
+		buildings = {
+			infrastructure = 2
+			4247 = {
+				naval_base = 1
+			}
+			12120 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = VAN
+	}
+	provinces = { 1237 4247 12120 }
+}

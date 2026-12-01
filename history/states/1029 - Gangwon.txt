@@ -1,0 +1,19 @@
+state = {
+	id = 1029
+	name = "STATE_1029"
+	manpower = 3713618
+	state_category = rural
+	resources = {
+		tungsten = 10
+	}
+	local_supplies = 0.0
+	history = {
+		owner = KOR
+		victory_points = { 1148 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = KOR
+	}
+	provinces = { 1148 4004 4103 7021 9936 11912 11958 12011 }
+}

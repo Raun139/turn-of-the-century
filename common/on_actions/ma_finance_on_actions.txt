@@ -1,0 +1,20 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = ma_finance_started } }
+				set_global_flag = ma_finance_started
+				every_country = {
+					ma_finance_init = yes
+				}
+			}
+		}
+	}
+
+	# 国ごとに毎月発火
+	on_monthly = {
+		effect = {
+			ma_finance_monthly = yes
+		}
+	}
+}

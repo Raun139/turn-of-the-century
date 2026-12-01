@@ -1,0 +1,20 @@
+state = {
+	id = 32
+	name = "STATE_32"
+	manpower = 1426331
+	state_category = town
+	resources = {
+		steel = 16
+		aluminium = 30
+	}
+	local_supplies = 9.0
+	history = {
+		owner = FRA
+		victory_points = { 3768 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = FRA
+	}
+	provinces = { 762 780 3589 3768 6784 11713 }
+}

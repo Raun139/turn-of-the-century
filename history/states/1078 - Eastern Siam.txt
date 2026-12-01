@@ -1,0 +1,19 @@
+state = {
+	id = 1078
+	name = "STATE_1078"
+	manpower = 3145000
+	resources = {
+	}
+	state_category = town
+	buildings_max_level_factor = 1.000
+	history = {
+		owner = SIA
+		victory_points = { 7225 1 }
+		victory_points = { 12224 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = SIA
+	}
+	provinces = { 1244 4433 7225 7292 10293 12224 }
+}

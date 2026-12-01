@@ -1,0 +1,23 @@
+state = {
+	id = 481
+	name = "STATE_481"
+	manpower = 7566969
+	resources = {
+		coal = 1
+	}
+	state_category = rural
+	local_supplies = 6.0
+	history = {
+		owner = MEX
+		victory_points = { 7921 10 }
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			8057 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = MEX
+	}
+	provinces = { 1945 4946 7921 8003 8057 10853 10871 10895 12804 }
+}

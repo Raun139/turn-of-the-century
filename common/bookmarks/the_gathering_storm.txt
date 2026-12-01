@@ -1,0 +1,85 @@
+bookmarks = {
+	bookmark = {
+		name = "MA_BOOKMARK_2000"
+		desc = "MA_BOOKMARK_2000_DESC"
+		date = 2000.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "USA"
+		default = yes
+
+		USA = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		SOV = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		PRC = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = communism
+		}
+		ENG = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		FRA = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		GER = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		JAP = {
+			history = "MA_BOOKMARK_MAJOR"
+			ideology = democratic
+		}
+		"---" = {
+			history = "MA_BOOKMARK_MINOR"
+		}
+		RAJ = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		ITA = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		BRA = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		TUR = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		PER = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = neutrality
+		}
+		PAK = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = neutrality
+		}
+		KOR = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		ISR = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		UKR = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		SAF = {
+			history = "MA_BOOKMARK_MINOR"
+			ideology = democratic
+		}
+		effect = {
+			randomize_weather = 22345
+		}
+	}
+}

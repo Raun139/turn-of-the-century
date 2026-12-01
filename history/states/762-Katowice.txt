@@ -1,0 +1,22 @@
+state = {
+	id = 762
+	name = "STATE_762"
+	manpower = 1342038
+	resources = {
+		steel = 19
+		aluminium = 7
+		coal = 32
+	}
+	state_category = city
+	local_supplies = 0.0
+	history = {
+		owner = POL
+		victory_points = { 6464 5 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = POL
+	}
+	provinces = { 506 6464 }
+}

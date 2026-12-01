@@ -1,0 +1,24 @@
+state = {
+	id = 51
+	name = "STATE_51"
+	manpower = 9132952
+	resources = {
+		steel = 35
+		coal = 60
+	}
+	state_category = megalopolis
+	local_supplies = 0.0
+	history = {
+		owner = GER
+		victory_points = { 587 5 }
+		victory_points = { 6469 10 }
+		buildings = {
+			infrastructure = 4
+			arms_factory = 3
+			industrial_complex = 4
+			air_base = 3
+		}
+		add_core_of = GER
+	}
+	provinces = { 529 587 3444 3512 3547 6469 6570 9482 9522 }
+}

@@ -1,0 +1,18 @@
+state = {
+	id = 709
+	name = "STATE_709"
+	manpower = 81000
+	state_category = small_island
+	local_supplies = 0.0
+	history = {
+		owner = SEY
+		buildings = {
+			infrastructure = 2
+			2188 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = SEY
+	}
+	provinces = { 2188 }
+}

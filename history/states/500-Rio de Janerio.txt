@@ -1,0 +1,29 @@
+state = {
+	id = 500
+	name = "STATE_500"
+	manpower = 26497753
+	state_category = large_city
+	local_supplies = 0.0
+	history = {
+		owner = BRA
+		victory_points = { 10980 10 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 4
+			dockyard = 2
+			air_base = 7
+			10980 = {
+				naval_base = 7
+				landmark_cristo_redentor = {
+					level = 1
+					allowed = {
+						has_dlc = "Gotterdammerung"
+					}
+				}
+			}
+		}
+		add_core_of = BRA
+	}
+	provinces = { 5172 8190 10980 12996 }
+}

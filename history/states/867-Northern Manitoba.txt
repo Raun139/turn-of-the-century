@@ -1,0 +1,16 @@
+state = {
+	id = 867
+	name = "STATE_867"
+	manpower = 29281
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+	history = {
+		owner = CAN
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = CAN
+	}
+	provinces = { 5239 6728 7185 7782 9615 10585 10605 13182 }
+}

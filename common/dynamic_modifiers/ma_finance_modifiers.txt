@@ -1,0 +1,9 @@
+ma_national_finance = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+
+	stability_factor = ma_mod_stability
+	industrial_capacity_factory = ma_mod_mil_output
+	consumer_goods_factor = ma_mod_consumer
+	political_power_factor = ma_mod_pp
+}

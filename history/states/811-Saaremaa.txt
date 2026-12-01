@@ -1,0 +1,16 @@
+state = {
+	id = 811
+	name = "STATE_811"
+	manpower = 40058
+	buildings_max_level_factor = 1.000
+	state_category = small_island
+	history = {
+		owner = EST
+		victory_points = { 185 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = EST
+	}
+	provinces = { 185 6201 }
+}

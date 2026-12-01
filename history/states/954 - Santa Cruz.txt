@@ -1,0 +1,20 @@
+state = {
+	id = 954
+	name = "STATE_954"
+	manpower = 288719
+	state_category = rural
+	resources = {
+		oil = 3
+		coal = 2
+	}
+	local_supplies = 0.0
+	history = {
+		owner = ARG
+		victory_points = { 5173 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = ARG
+	}
+	provinces = { 2169 5173 12946 12952 13305 }
+}

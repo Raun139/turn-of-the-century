@@ -1,0 +1,19 @@
+state = {
+	id = 910
+	name = "STATE_910"
+	manpower = 65974
+	state_category = small_island
+	local_supplies = 0.000
+	history = {
+		owner = DEN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			6361 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = DEN
+	}
+	provinces = { 6361 }
+}

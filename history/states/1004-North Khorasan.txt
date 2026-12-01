@@ -1,0 +1,15 @@
+state = {
+	id = 1004
+	name = "STATE_1004"
+	manpower = 1854611
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = PER
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = PER
+	}
+	provinces = { 1521 7573 10351 }
+}

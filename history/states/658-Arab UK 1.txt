@@ -1,0 +1,22 @@
+state = {
+	id = 658
+	name = "STATE_658"
+	manpower = 3000000
+	resources = {
+		oil = 5
+	}
+	state_category = pastoral
+	local_supplies = 4.0
+	history = {
+		owner = UAE
+		victory_points = { 7960 1 }
+		buildings = {
+			infrastructure = 1
+			7960 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = UAE
+	}
+	provinces = { 2048 7960 8108 10904 }
+}

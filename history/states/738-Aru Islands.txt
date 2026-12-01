@@ -1,0 +1,22 @@
+state = {
+	id = 738
+	name = "STATE_738"
+	manpower = 121874
+	buildings_max_level_factor = 1
+	state_category = "small_island"
+	local_supplies = 0.0
+	history = {
+		owner = INS
+		victory_points = { 4579 1 }
+		buildings = {
+			4579 = {
+				naval_base = 1
+			}
+			13400 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = INS
+	}
+	provinces = { 4579 13400 }
+}

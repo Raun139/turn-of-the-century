@@ -1,0 +1,17 @@
+state = {
+	id = 902
+	name = "STATE_902"
+	manpower = 1899933
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+	history = {
+		owner = NGA
+		victory_points = { 1891 1 }
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = NGA
+	}
+	provinces = { 1891 1932 1969 2025 4938 4972 8021 }
+}

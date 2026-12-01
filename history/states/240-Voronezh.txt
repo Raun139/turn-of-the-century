@@ -1,0 +1,16 @@
+state = {
+	id = 240
+	name = "STATE_240"
+	manpower = 1871070
+	state_category = town
+	local_supplies = 0.0
+	history = {
+		owner = SOV
+		victory_points = { 9449 1 }
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = SOV
+	}
+	provinces = { 473 534 3492 6432 6481 6517 6577 9424 9449 9489 9518 11439 11500 }
+}

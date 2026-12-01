@@ -1,0 +1,19 @@
+state = {
+	id = 776
+	name = "STATE_776"
+	manpower = 6900000
+	state_category = pastoral
+	local_supplies = 1.0
+	history = {
+		owner = DAH
+		victory_points = { 10919 1 }
+		buildings = {
+			infrastructure = 2
+			10919 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = DAH
+	}
+	provinces = { 10919 12762 12874 }
+}

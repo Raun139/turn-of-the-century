@@ -1,0 +1,41 @@
+###############################################################
+# history/countries/ の各国ファイルに追記する例
+# 数値はゲーム調整用の「おおよその値」です。実データの確認はしていません。
+# 書かなかった項目は ma_finance_init のデフォルト値になります。
+###############################################################
+
+# --- USA ---
+set_variable = { ma_gdp_start = 10250 }
+set_variable = { ma_growth_base = 0.03 }
+set_variable = { ma_tax_rate = 0.30 }
+set_variable = { ma_defense_ratio = 0.03 }
+set_variable = { ma_civil_ratio = 0.255 }
+set_variable = { ma_debt_ratio_start = 0.55 }
+set_variable = { ma_interest_base = 0.03 }
+
+# --- JAP ---（高債務・低金利・低成長）
+set_variable = { ma_gdp_start = 4970 }
+set_variable = { ma_growth_base = 0.01 }
+set_variable = { ma_tax_rate = 0.30 }
+set_variable = { ma_defense_ratio = 0.01 }
+set_variable = { ma_civil_ratio = 0.33 }
+set_variable = { ma_debt_ratio_start = 1.35 }
+set_variable = { ma_interest_base = 0.01 }
+
+# --- CHI ---（低税率・高成長）
+set_variable = { ma_gdp_start = 1210 }
+set_variable = { ma_growth_base = 0.06 }
+set_variable = { ma_tax_rate = 0.15 }
+set_variable = { ma_defense_ratio = 0.015 }
+set_variable = { ma_civil_ratio = 0.14 }
+set_variable = { ma_debt_ratio_start = 0.2 }
+set_variable = { ma_interest_base = 0.03 }
+
+# --- GER ---（高税率・高福祉）
+set_variable = { ma_gdp_start = 1950 }
+set_variable = { ma_growth_base = 0.015 }
+set_variable = { ma_tax_rate = 0.43 }
+set_variable = { ma_defense_ratio = 0.012 }
+set_variable = { ma_civil_ratio = 0.42 }
+set_variable = { ma_debt_ratio_start = 0.6 }
+set_variable = { ma_interest_base = 0.04 }
