@@ -1,0 +1,58 @@
+capital = 1094
+
+set_research_slots = 2
+set_stability = 0.4
+set_war_support = 0.2
+set_convoys = 0
+
+# 2000年：レソト王国。国王レツィエ3世の立憲君主制。
+# 首相パカリタ・モシシリとレソト会議派民主党（LCD、社民）が1998年の選挙で勝利。
+# 選挙後の暴動に南アフリカ・ボツワナ軍が介入（1998年）し、政情は不安定。
+set_politics = {
+	ruling_party = social_democrat
+	last_election = "1998.5.23"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	conservative = 25
+	liberal = 8
+	social_democrat = 55
+	nationalist = 4
+	communist = 3
+	islamist = 0
+	authoritarian = 5
+}
+
+# >>> ma_military（自動生成：tools/military_gen/apply_history.py）
+set_technology = {
+	ma_tech_small_arms_1990 = 1
+	ma_tech_support_equipment = 1
+	ma_tech_vehicle_1990 = 1
+	ma_tech_ifv_1990 = 1
+	ma_tech_light_tank_1990 = 1
+	ma_tech_medium_tank_1990 = 1
+	ma_tech_heavy_tank_1990 = 1
+	ma_tech_field_artillery_1990 = 1
+	ma_tech_sp_artillery_1990 = 1
+	ma_tech_air_defense_1990 = 1
+	ma_tech_helicopter_1990 = 1
+	ma_tech_carrier_1990 = 1
+	ma_tech_cruiser_1990 = 1
+	ma_tech_destroyer_1990 = 1
+	ma_tech_frigate_1990 = 1
+	ma_tech_submarine_1990 = 1
+	ma_tech_fighter_1990 = 1
+	ma_tech_cas_1990 = 1
+	ma_tech_bomber_1990 = 1
+	ma_tech_transport_plane_1990 = 1
+	ma_tech_carrier_fighter_1990 = 1
+	ma_tech_carrier_attack_1990 = 1
+}
+add_ideas = ma_selective_service
+# <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders.txt）
+recruit_character = LES_pakalitha_mosisili
+# <<< ma_leaders

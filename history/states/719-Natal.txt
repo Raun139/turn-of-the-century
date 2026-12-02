@@ -1,7 +1,7 @@
 state = {
 	id = 719
 	name = "STATE_719"
-	manpower = 17530979
+	manpower = 15630979
 	resources = {
 		chromium = 60
 		coal = 4
@@ -25,5 +25,5 @@ state = {
 		}
 		add_core_of = SAF
 	}
-	provinces = { 1468 1494 1833 4556 4584 4696 7576 8178 }
+	provinces = { 1468 1494 1833 4584 4696 7576 8178 }
 }

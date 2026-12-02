@@ -183,4 +183,17 @@ characters = {
 			id = -1
 		}
 	}
+	LES_pakalitha_mosisili = {
+		name = LES_pakalitha_mosisili
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LES/Portrait_LES_pakalitha_mosisili.dds"
+			}
+		}
+		country_leader = {
+			ideology = democratic_socialism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
 }

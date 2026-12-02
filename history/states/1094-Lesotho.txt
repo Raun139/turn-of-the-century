@@ -1,0 +1,16 @@
+state = {
+	id = 1094
+	name = "STATE_1094"
+	manpower = 1900000
+	state_category = town
+	local_supplies = 0.0
+	history = {
+		owner = LES
+		victory_points = { 4556 3 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = LES
+	}
+	provinces = { 4556 }
+}

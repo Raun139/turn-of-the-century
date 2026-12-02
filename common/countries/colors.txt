@@ -689,3 +689,8 @@ ART = {
 	color = rgb { 150 70 110 }
 	color_ui = rgb { 150 70 110 }
 }
+
+LES = {
+	color = rgb { 40 130 120 }
+	color_ui = rgb { 40 130 120 }
+}

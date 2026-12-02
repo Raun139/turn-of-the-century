@@ -177,3 +177,14 @@ ART = {
 		Aharonian Adontz Arshakuni Artashesian Assarian Aviet Azatyan Babaian Babalian Bagratuni Bakunts Banaian Boshian Boyajian Esmerian Gamburyan Gamerikian Hakobjanian Hintlian Ishkhanian Kajaznuni Kasabian Kasparian Khachatourian Khatisan Khorenatsi Krikorian Mamikonian Manoogian Manvelian Markarian Minassian Mirzoyan Narcessian Nzhdeh Ohanjanyan Pashayan Petrosian Pilosyan Rodnoian Sahakyan Samuelian Sarian Sasounyan Seropian Shirakatsi Shiraz Skendarian Suzmeyan Tatiossian Tigranyan Tovmasian Tumanian Yeghiayan Yerevanian Zakaryan Zornakyan
 	}
 }
+
+# レソト：ソト語の人名
+LES = {
+	male = {
+		names = { Pakalitha Letsie Moshoeshoe Thabo Teboho Lehlohonolo Tumelo Retselisitsoe Tsepo Motlatsi Thabang Sello Molefi Mohlomi Ntsu Leabua Mothetjoa Kananelo Mosito Lebohang Katleho Seeiso Lerotholi Mokhele }
+	}
+	female = {
+		names = { Lerato Palesa Limpho Mpho Masechaba Mathato Nthabiseng Puleng Mamello Lineo Refiloe Keneuoe Masenate Mamohato }
+	}
+	surnames = { Mosisili Mokhehle Jonathan Thabane Metsing Lekhanya Sekhonyana Moshoeshoe Majoro Mokhothu Rakuoane Ramaema Letsie Seeiso Phoofolo Mahao Molapo Sekoati Mohale Nkuebe }
+}
