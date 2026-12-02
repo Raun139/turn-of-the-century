@@ -1,0 +1,85 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "海兵師団"
+	regiments = {
+		ma_marines = { x = 0 y = 0 }
+		ma_marines = { x = 0 y = 1 }
+		ma_marines = { x = 0 y = 2 }
+		ma_marines = { x = 1 y = 0 }
+		ma_marines = { x = 1 y = 1 }
+		ma_marines = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_logistics = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 10747 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 2079 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 7936 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 7991 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第5歩兵師団" location = 7993 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第6歩兵師団" location = 10790 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第7歩兵師団" location = 10846 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第8歩兵師団" location = 2023 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第1海兵師団" location = 12790 division_template = "海兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 12790
+			task_force = {
+				name = "護衛隊群"
+				location = 12790
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = COL } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = COL } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = COL } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = COL } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 8056
+			task_force = {
+				name = "潜水艦隊"
+				location = 8056
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = COL } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = COL } } }
+			}
+	}
+}
+
+air_wings = {
+	306 = {
+		ma_fighter_1990 = { owner = "COL" amount = 50 }
+		ma_cas_1990 = { owner = "COL" amount = 20 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 15 producer = COL }
+}

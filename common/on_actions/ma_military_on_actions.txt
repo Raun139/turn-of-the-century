@@ -1,0 +1,21 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = ma_military_started } }
+				set_global_flag = ma_military_started
+				every_country = {
+					ma_military_init = yes
+				}
+			}
+		}
+	}
+
+	# 核攻撃：ROOT は核を使った国
+	on_nuke_drop = {
+		effect = {
+			ma_nuclear_strike_effect = yes
+		}
+	}
+}

@@ -1,0 +1,26 @@
+scripted_gui = {
+	ma_party_list = {
+		context_type = player_context
+		window_name = "ma_party_list_window"
+		parent_window_token = politics_tab
+
+		visible = { always = yes }
+
+		dynamic_lists = {
+			ma_party_grid = {
+				array = ma_party_order
+				entry_container = "ma_party_entry"
+			}
+		}
+
+		properties = {
+			ma_party_color = { frame = v }
+		}
+
+		triggers = {
+			ma_lead_visible = {
+				OR = { AND = { check_variable = { v = 1 } has_government = conservative } AND = { check_variable = { v = 2 } has_government = liberal } AND = { check_variable = { v = 3 } has_government = social_democrat } AND = { check_variable = { v = 4 } has_government = nationalist } AND = { check_variable = { v = 5 } has_government = communist } AND = { check_variable = { v = 6 } has_government = islamist } AND = { check_variable = { v = 7 } has_government = authoritarian } }
+			}
+		}
+	}
+}

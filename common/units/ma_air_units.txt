@@ -1,0 +1,58 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+sub_units = {
+	ma_fighter_wing = {
+		sprite = jet_plane
+		priority = 1
+		active = no
+		type = fighter
+		need = { ma_fighter = 1 }
+		categories = { category_fighter }
+		land_air_wing_size = 100
+	}
+	ma_cas_wing = {
+		sprite = light_plane
+		priority = 1
+		active = no
+		type = cas
+		need = { ma_cas = 1 }
+		categories = { category_cas }
+		land_air_wing_size = 100
+	}
+	ma_bomber_wing = {
+		sprite = heavy_plane
+		priority = 1
+		active = no
+		type = strategic_bomber
+		need = { ma_bomber = 1 }
+		categories = { category_strat_bomber }
+		land_air_wing_size = 100
+	}
+	ma_transport_wing = {
+		sprite = heavy_plane
+		priority = 1
+		active = no
+		type = air_transport
+		need = { ma_transport_plane = 1 }
+		land_air_wing_size = 100
+	}
+	ma_cv_fighter_wing = {
+		sprite = jet_plane
+		priority = 1
+		active = no
+		type = fighter
+		need = { ma_carrier_fighter = 1 }
+		categories = { category_fighter category_carrier_fighter }
+		land_air_wing_size = 100
+		carrier_air_wing_size = 10
+	}
+	ma_cv_attack_wing = {
+		sprite = light_plane
+		priority = 1
+		active = no
+		type = naval_bomber
+		need = { ma_carrier_attack = 1 }
+		categories = { category_nav_bomber category_carrier_nav_bomber }
+		land_air_wing_size = 100
+		carrier_air_wing_size = 10
+	}
+}

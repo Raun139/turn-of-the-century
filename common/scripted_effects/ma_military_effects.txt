@@ -1,0 +1,52 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+# 開始時の核爆弾と原子炉を設定する（国スコープ）。
+# 研究（世代）・兵役法・核のナショナルスピリットは、通知が出ないよう history/countries に直接書く（apply_history.py）
+ma_military_init = {
+	if = {
+		limit = { original_tag = USA }
+		add_nuclear_bombs = 30
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = SOV }
+		add_nuclear_bombs = 30
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = ENG }
+		add_nuclear_bombs = 5
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = FRA }
+		add_nuclear_bombs = 5
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = PRC }
+		add_nuclear_bombs = 5
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = RAJ }
+		add_nuclear_bombs = 2
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = PAK }
+		add_nuclear_bombs = 2
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+	else_if = {
+		limit = { original_tag = ISR }
+		add_nuclear_bombs = 2
+		capital_scope = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+	}
+}
+
+# 核攻撃した国への影響（国スコープ：核を使った国）
+ma_nuclear_strike_effect = {
+	add_stability = -0.10
+	add_named_threat = { threat = 10 name = ma_nuclear_strike_threat }
+	country_event = { id = ma_military.1 }
+}

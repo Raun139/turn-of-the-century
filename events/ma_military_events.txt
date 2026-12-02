@@ -1,0 +1,14 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+add_namespace = ma_military
+
+# 核兵器を使った国への通知
+country_event = {
+	id = ma_military.1
+	title = ma_military.1.t
+	desc = ma_military.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_military.1.a
+	}
+}

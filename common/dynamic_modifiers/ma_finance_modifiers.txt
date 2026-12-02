@@ -3,7 +3,13 @@ ma_national_finance = {
 	remove_trigger = { always = no }
 
 	stability_factor = ma_mod_stability
-	industrial_capacity_factory = ma_mod_mil_output
-	consumer_goods_factor = ma_mod_consumer
 	political_power_factor = ma_mod_pp
+	consumer_goods_factor = ma_mod_consumer
+	research_speed_factor = ma_mod_research
+	monthly_population = ma_mod_population
+
+	# 軍事支出: 軍需工場の出力 + 軍需工場・造船所の建設速度
+	industrial_capacity_factory = ma_mod_military
+	production_speed_arms_factory_factor = ma_mod_military
+	production_speed_dockyard_factor = ma_mod_military
 }

@@ -1,0 +1,276 @@
+defined_text = {
+	name = MA_GetPartyRow
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = MA_PARTY_ROW_conservative
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = MA_PARTY_ROW_liberal
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = MA_PARTY_ROW_social_democrat
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = MA_PARTY_ROW_nationalist
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = MA_PARTY_ROW_communist
+	}
+	text = {
+		trigger = { check_variable = { v = 6 } }
+		localization_key = MA_PARTY_ROW_islamist
+	}
+	text = {
+		trigger = { check_variable = { v = 7 } }
+		localization_key = MA_PARTY_ROW_authoritarian
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_conservative
+	text = {
+		trigger = { tag = USA }
+		localization_key = USA_conservative_party
+	}
+	text = {
+		trigger = { tag = ENG }
+		localization_key = ENG_conservative_party
+	}
+	text = {
+		trigger = { tag = FRA }
+		localization_key = FRA_conservative_party
+	}
+	text = {
+		trigger = { tag = GER }
+		localization_key = GER_conservative_party
+	}
+	text = {
+		trigger = { tag = ITA }
+		localization_key = ITA_conservative_party
+	}
+	text = {
+		trigger = { tag = JAP }
+		localization_key = JAP_conservative_party
+	}
+	text = {
+		trigger = { tag = KOR }
+		localization_key = KOR_conservative_party
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = SOV_conservative_party
+	}
+	text = {
+		trigger = { tag = RAJ }
+		localization_key = RAJ_conservative_party
+	}
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_conservative_party
+	}
+	text = {
+		localization_key = conservative
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_liberal
+	text = {
+		trigger = { tag = USA }
+		localization_key = USA_liberal_party
+	}
+	text = {
+		trigger = { tag = ENG }
+		localization_key = ENG_liberal_party
+	}
+	text = {
+		trigger = { tag = FRA }
+		localization_key = FRA_liberal_party
+	}
+	text = {
+		trigger = { tag = GER }
+		localization_key = GER_liberal_party
+	}
+	text = {
+		trigger = { tag = ITA }
+		localization_key = ITA_liberal_party
+	}
+	text = {
+		trigger = { tag = JAP }
+		localization_key = JAP_liberal_party
+	}
+	text = {
+		trigger = { tag = KOR }
+		localization_key = KOR_liberal_party
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = SOV_liberal_party
+	}
+	text = {
+		trigger = { tag = RAJ }
+		localization_key = RAJ_liberal_party
+	}
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_liberal_party
+	}
+	text = {
+		trigger = { tag = PER }
+		localization_key = PER_liberal_party
+	}
+	text = {
+		localization_key = liberal
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_social_democrat
+	text = {
+		trigger = { tag = USA }
+		localization_key = USA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ENG }
+		localization_key = ENG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = FRA }
+		localization_key = FRA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GER }
+		localization_key = GER_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ITA }
+		localization_key = ITA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = JAP }
+		localization_key = JAP_social_democrat_party
+	}
+	text = {
+		trigger = { tag = KOR }
+		localization_key = KOR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = RAJ }
+		localization_key = RAJ_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_social_democrat_party
+	}
+	text = {
+		localization_key = social_democrat
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_nationalist
+	text = {
+		trigger = { tag = USA }
+		localization_key = USA_nationalist_party
+	}
+	text = {
+		trigger = { tag = ENG }
+		localization_key = ENG_nationalist_party
+	}
+	text = {
+		trigger = { tag = FRA }
+		localization_key = FRA_nationalist_party
+	}
+	text = {
+		trigger = { tag = GER }
+		localization_key = GER_nationalist_party
+	}
+	text = {
+		trigger = { tag = ITA }
+		localization_key = ITA_nationalist_party
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = SOV_nationalist_party
+	}
+	text = {
+		trigger = { tag = RAJ }
+		localization_key = RAJ_nationalist_party
+	}
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_nationalist_party
+	}
+	text = {
+		localization_key = nationalist
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_communist
+	text = {
+		trigger = { tag = FRA }
+		localization_key = FRA_communist_party
+	}
+	text = {
+		trigger = { tag = GER }
+		localization_key = GER_communist_party
+	}
+	text = {
+		trigger = { tag = ITA }
+		localization_key = ITA_communist_party
+	}
+	text = {
+		trigger = { tag = JAP }
+		localization_key = JAP_communist_party
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = SOV_communist_party
+	}
+	text = {
+		trigger = { tag = PRC }
+		localization_key = PRC_communist_party
+	}
+	text = {
+		trigger = { tag = RAJ }
+		localization_key = RAJ_communist_party
+	}
+	text = {
+		localization_key = communist
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_islamist
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_islamist_party
+	}
+	text = {
+		trigger = { tag = PER }
+		localization_key = PER_islamist_party
+	}
+	text = {
+		localization_key = islamist
+	}
+}
+
+defined_text = {
+	name = MA_PartyName_authoritarian
+	text = {
+		trigger = { tag = SOV }
+		localization_key = SOV_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TUR }
+		localization_key = TUR_authoritarian_party
+	}
+	text = {
+		localization_key = authoritarian
+	}
+}

@@ -1,0 +1,51 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 5010 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 8036 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 10734 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 13239 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第5歩兵師団" location = 7980 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第6歩兵師団" location = 12812 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第7歩兵師団" location = 13249 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第8歩兵師団" location = 12714 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第9歩兵師団" location = 12757 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第10歩兵師団" location = 13253 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第11歩兵師団" location = 5097 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第12歩兵師団" location = 7944 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第13歩兵師団" location = 7912 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第14歩兵師団" location = 13244 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第15歩兵師団" location = 13245 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+}
+
+air_wings = {
+	271 = {
+		ma_fighter_1990 = { owner = "ETH" amount = 50 }
+		ma_cas_1990 = { owner = "ETH" amount = 20 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 10 producer = ETH }
+}

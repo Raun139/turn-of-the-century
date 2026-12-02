@@ -1,0 +1,61 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 1330 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 10344 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 1650 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 10154 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第5歩兵師団" location = 10283 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第6歩兵師団" location = 12127 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第7歩兵師団" location = 12090 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第8歩兵師団" location = 1014 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第9歩兵師団" location = 1142 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第10歩兵師団" location = 1333 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第11歩兵師団" location = 3651 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第12歩兵師団" location = 4019 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第13歩兵師団" location = 4059 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第14歩兵師団" location = 4147 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第15歩兵師団" location = 7122 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第16歩兵師団" location = 10182 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第17歩兵師団" location = 7254 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第18歩兵師団" location = 7382 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第19歩兵師団" location = 10223 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第20歩兵師団" location = 10267 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第21歩兵師団" location = 12197 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第22歩兵師団" location = 12267 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第23歩兵師団" location = 12284 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第24歩兵師団" location = 4202 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第25歩兵師団" location = 3999 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+}
+
+air_wings = {
+	997 = {
+		ma_fighter_1990 = { owner = "BRM" amount = 60 }
+		ma_cas_1990 = { owner = "BRM" amount = 20 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 10 producer = BRM }
+}

@@ -1,0 +1,64 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 8113 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 4892 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 4942 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 5000 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 10912
+			task_force = {
+				name = "護衛隊群"
+				location = 10912
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "フリゲート5" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "フリゲート6" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = VEN } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 1944
+			task_force = {
+				name = "潜水艦隊"
+				location = 1944
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = VEN } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = VEN } } }
+			}
+	}
+}
+
+air_wings = {
+	307 = {
+		ma_fighter_1990 = { owner = "VEN" amount = 60 }
+		ma_cas_1990 = { owner = "VEN" amount = 20 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 15 producer = VEN }
+}

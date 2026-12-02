@@ -1,0 +1,156 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "機甲師団"
+	regiments = {
+		ma_medium_armor = { x = 0 y = 0 }
+		ma_medium_armor = { x = 0 y = 1 }
+		ma_medium_armor = { x = 0 y = 2 }
+		ma_medium_armor = { x = 0 y = 3 }
+		ma_mechanized = { x = 1 y = 0 }
+		ma_mechanized = { x = 1 y = 1 }
+		ma_mechanized = { x = 1 y = 2 }
+		ma_mechanized = { x = 1 y = 3 }
+		ma_sp_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+		ma_aviation = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "海兵師団"
+	regiments = {
+		ma_marines = { x = 0 y = 0 }
+		ma_marines = { x = 0 y = 1 }
+		ma_marines = { x = 0 y = 2 }
+		ma_marines = { x = 1 y = 0 }
+		ma_marines = { x = 1 y = 1 }
+		ma_marines = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_logistics = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "特殊部隊群"
+	regiments = {
+		ma_special_forces = { x = 0 y = 0 }
+		ma_special_forces = { x = 0 y = 1 }
+		ma_special_forces = { x = 1 y = 0 }
+		ma_special_forces = { x = 1 y = 1 }
+	}
+	support = {
+		ma_recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 3973 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 3988 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 4109 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 7127 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第5歩兵師団" location = 863 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第6歩兵師団" location = 976 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第7歩兵師団" location = 1109 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第8歩兵師団" location = 3864 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第1機甲師団" location = 6930 division_template = "機甲師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2機甲師団" location = 11818 division_template = "機甲師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3機甲師団" location = 895 division_template = "機甲師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第1海兵師団" location = 936 division_template = "海兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第1特殊部隊群" location = 966 division_template = "特殊部隊群" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	fleet = {
+		name = "第1艦隊"
+		naval_base = 4109
+			task_force = {
+				name = "水上打撃群"
+				location = 4109
+				ship = { name = "駆逐艦1" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "駆逐艦2" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "駆逐艦3" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "駆逐艦4" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = GRE } } }
+			}
+	}
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 11818
+			task_force = {
+				name = "護衛隊群"
+				location = 11818
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート5" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート6" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート7" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート8" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート9" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート10" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート11" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート12" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート13" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "フリゲート14" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = GRE } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 4109
+			task_force = {
+				name = "潜水艦隊"
+				location = 4109
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦3" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦4" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦5" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦6" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦7" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+				ship = { name = "潜水艦8" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = GRE } } }
+			}
+	}
+}
+
+air_wings = {
+	47 = {
+		ma_fighter_1990 = { owner = "GRE" amount = 100 }
+		ma_fighter_1990 = { owner = "GRE" amount = 50 }
+		ma_cas_1990 = { owner = "GRE" amount = 80 }
+	}
+	731 = {
+		ma_fighter_1990 = { owner = "GRE" amount = 100 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 30 producer = GRE }
+}

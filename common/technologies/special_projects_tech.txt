@@ -1,0 +1,3 @@
+# Millennium Age: バニラの軍事研究を無効化するための空ファイル（同名で上書き）
+technologies = {
+}

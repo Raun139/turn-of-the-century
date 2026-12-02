@@ -2,26 +2,38 @@
 # Millennium Age - 国家財政システム
 # 単位: 金額はすべて「10億ドル（年額）」、比率は 0.25 = 25%
 #
-# 国ごとの入力変数（history で設定。未設定なら init でデフォルト値）
-#   ma_gdp_start        開始時GDP（ここから生産性を逆算）
-#   ma_growth_base      基礎成長率（年率）
-#   ma_tax_rate         税収/GDP
-#   ma_defense_ratio    国防費/GDP
-#   ma_civil_ratio      行政・社会支出/GDP
-#   ma_debt_ratio_start 開始時の債務/GDP
-#   ma_interest_base    基礎金利
+# ■ 国ごとの入力変数（history で設定。未設定なら init のデフォルト値）
+#   ma_gdp_start         開始時GDP（ここから生産性を逆算）
+#   ma_personal_tax      個人税率（所得税・消費税をまとめたもの。課税ベース GDP×0.60）
+#   ma_corporate_tax     法人税率（課税ベース GDP×0.10）
+#   ma_admin_ratio       行政支出/GDP          標準 5%
+#   ma_defense_ratio     軍事支出/GDP          標準 2%
+#   ma_education_ratio   教育支出/GDP          標準 5%
+#   ma_health_ratio      保険・医療支出/GDP    標準 6%
+#   ma_social_ratio      社会支出/GDP          標準 12%
+#   ma_debt_ratio_start  開始時の債務/GDP
+#   ma_interest_base     基礎金利
+#   ma_education_start   開始時の教育水準（0〜100。省略可）
 #
-# 計算される変数
-#   ma_productivity  ma_gdp  ma_growth
-#   ma_revenue  ma_defense_spend  ma_civil_spend  ma_interest  ma_expenditure
-#   ma_balance  ma_debt  ma_debt_ratio  ma_interest_rate
-#   ma_mod_*  （dynamic modifier に渡す値）
+# ■ 支出の効き方（ma_finance_spending_curve）
+#   相対水準 r = 支出比率 / 標準水準
+#   標準未満: 効果 = r - 1           （0% で -1）
+#   標準以上: 効果 = (r - 1) × 0.5   （増やすほど効きが鈍る。2.5倍で頭打ち +0.75）
 #
-# 注意: HOI4 の変数は小数3桁までなので、
-#       「掛けてから割る」順で計算して丸め誤差を避けています。
+# ■ 基礎成長率（国ごとの固定値ではなく毎月計算する。キャッチアップ）
+#   基礎成長率 = 1.5% + 5% × (1 - 生産性 / フロンティア) × 教育係数
+#   フロンティア = 全ての国の中で最も高い生産性（グローバル変数 ma_frontier_productivity）
+#   教育係数 = 教育水準 / 50（0〜1.5）。教育の低い国は先進国の技術を取り込みにくい
+#   国固有の事情（日本のデフレ不況など）はナショナルスピリットで上下させる
+#
+# ■ 教育水準（0〜100）はゆっくり動く値
+#   目標値 = 構造的な値 + 教育支出の効果 × 50
+#   毎月、目標値との差の2%ずつ近づく。研究速度と生産性成長率に効く
+#
+# 注意: HOI4 の変数は小数3桁までなので「掛けてから割る」順で計算する。
 ###############################################################
 
-# 工場数を加重合計して temp 変数 ma_w に入れる
+# 工場数の加重合計 → temp ma_w
 ma_finance_weighted_factories = {
 	set_temp_variable = { ma_w = num_of_civilian_factories }
 	set_temp_variable = { ma_w_mil = num_of_military_factories }
@@ -32,16 +44,82 @@ ma_finance_weighted_factories = {
 	add_to_temp_variable = { ma_w = ma_w_dock }
 }
 
+# フロンティア（最も高い生産性）の更新
+ma_finance_update_frontier = {
+	if = {
+		limit = { check_variable = { ma_productivity > global.ma_frontier_productivity } }
+		set_temp_variable = { ma_t = ma_productivity }
+		set_variable = { global.ma_frontier_productivity = ma_t }
+	}
+}
+
+# 支出の効果カーブ
+# 入力: temp ma_x（支出比率）、temp ma_s（標準水準）
+# 出力: temp ma_e（効果）、temp ma_bar（ゲージのフレーム 1〜21。1フレーム＝標準の12.5%、9＝標準）
+ma_finance_spending_curve = {
+	set_temp_variable = { ma_bar = ma_x }
+	multiply_temp_variable = { ma_bar = 8 }
+	divide_temp_variable = { ma_bar = ma_s }
+	round_temp_variable = ma_bar
+	add_to_temp_variable = { ma_bar = 1 }
+	clamp_temp_variable = { var = ma_bar min = 1 max = 21 }
+
+	set_temp_variable = { ma_e = ma_x }
+	divide_temp_variable = { ma_e = ma_s }
+	subtract_from_temp_variable = { ma_e = 1 }
+	if = {
+		limit = { check_variable = { ma_e > 0 } }
+		multiply_temp_variable = { ma_e = 0.5 }
+		clamp_temp_variable = { var = ma_e min = 0 max = 0.75 }
+	}
+}
+
+# 5つの支出の効果を計算 → ma_eff_admin / military / education / health / social
+ma_finance_spending_effects = {
+	set_temp_variable = { ma_x = ma_admin_ratio }
+	set_temp_variable = { ma_s = 0.05 }
+	ma_finance_spending_curve = yes
+	set_variable = { ma_eff_admin = ma_e }
+	set_variable = { ma_bar_admin = ma_bar }
+
+	set_temp_variable = { ma_x = ma_defense_ratio }
+	set_temp_variable = { ma_s = 0.02 }
+	ma_finance_spending_curve = yes
+	set_variable = { ma_eff_military = ma_e }
+	set_variable = { ma_bar_military = ma_bar }
+
+	set_temp_variable = { ma_x = ma_education_ratio }
+	set_temp_variable = { ma_s = 0.05 }
+	ma_finance_spending_curve = yes
+	set_variable = { ma_eff_education = ma_e }
+	set_variable = { ma_bar_education = ma_bar }
+
+	set_temp_variable = { ma_x = ma_health_ratio }
+	set_temp_variable = { ma_s = 0.06 }
+	ma_finance_spending_curve = yes
+	set_variable = { ma_eff_health = ma_e }
+	set_variable = { ma_bar_health = ma_bar }
+
+	set_temp_variable = { ma_x = ma_social_ratio }
+	set_temp_variable = { ma_s = 0.12 }
+	ma_finance_spending_curve = yes
+	set_variable = { ma_eff_social = ma_e }
+	set_variable = { ma_bar_social = ma_bar }
+}
+
 # 初期化（国ごとに1回）
 ma_finance_init = {
-	if = { limit = { NOT = { has_variable = ma_tax_rate } }        set_variable = { ma_tax_rate = 0.25 } }
-	if = { limit = { NOT = { has_variable = ma_defense_ratio } }   set_variable = { ma_defense_ratio = 0.02 } }
-	if = { limit = { NOT = { has_variable = ma_civil_ratio } }     set_variable = { ma_civil_ratio = 0.22 } }
-	if = { limit = { NOT = { has_variable = ma_growth_base } }     set_variable = { ma_growth_base = 0.03 } }
-	if = { limit = { NOT = { has_variable = ma_interest_base } }   set_variable = { ma_interest_base = 0.04 } }
+	if = { limit = { NOT = { has_variable = ma_personal_tax } }     set_variable = { ma_personal_tax = 0.33 } }
+	if = { limit = { NOT = { has_variable = ma_corporate_tax } }    set_variable = { ma_corporate_tax = 0.25 } }
+	if = { limit = { NOT = { has_variable = ma_admin_ratio } }      set_variable = { ma_admin_ratio = 0.05 } }
+	if = { limit = { NOT = { has_variable = ma_defense_ratio } }    set_variable = { ma_defense_ratio = 0.02 } }
+	if = { limit = { NOT = { has_variable = ma_education_ratio } }  set_variable = { ma_education_ratio = 0.04 } }
+	if = { limit = { NOT = { has_variable = ma_health_ratio } }     set_variable = { ma_health_ratio = 0.04 } }
+	if = { limit = { NOT = { has_variable = ma_social_ratio } }     set_variable = { ma_social_ratio = 0.06 } }
+	if = { limit = { NOT = { has_variable = ma_interest_base } }    set_variable = { ma_interest_base = 0.04 } }
 	if = { limit = { NOT = { has_variable = ma_debt_ratio_start } } set_variable = { ma_debt_ratio_start = 0.4 } }
 
-	# 開始GDPから生産性を逆算（未設定なら一律の値）
+	# 開始GDPから生産性を逆算
 	ma_finance_weighted_factories = yes
 	if = {
 		limit = {
@@ -54,43 +132,130 @@ ma_finance_init = {
 	else = {
 		set_variable = { ma_productivity = 15 }
 	}
+	ma_finance_update_frontier = yes
 
 	# 開始時の債務 = GDP × 開始債務比率
 	set_variable = { ma_debt = ma_w }
 	multiply_variable = { ma_debt = ma_productivity }
 	multiply_variable = { ma_debt = ma_debt_ratio_start }
 
+	# 教育水準: 開始値が指定されていれば、開始時の教育支出で目標値＝開始値になるよう構造値を逆算
+	ma_finance_spending_effects = yes
+	set_temp_variable = { ma_edu_policy = ma_eff_education }
+	multiply_temp_variable = { ma_edu_policy = 50 }
+	if = {
+		limit = { has_variable = ma_education_start }
+		set_variable = { ma_education_struct = ma_education_start }
+		subtract_from_variable = { ma_education_struct = ma_edu_policy }
+	}
+	else = {
+		set_variable = { ma_education_struct = 50 }
+	}
+	set_variable = { ma_education_level = ma_education_struct }
+	add_to_variable = { ma_education_level = ma_edu_policy }
+	clamp_variable = { var = ma_education_level min = 0 max = 100 }
+
 	add_dynamic_modifier = { modifier = ma_national_finance }
 	set_country_flag = ma_finance_initialized
 	ma_finance_calc = yes
 }
 
-# 現在値の再計算（債務は動かさない。GUI操作後の表示更新にも使う）
+# 現在値の再計算（債務・教育水準・生産性は動かさない。GUI操作後の表示更新にも使う）
 ma_finance_calc = {
 	# --- GDP ---
 	ma_finance_weighted_factories = yes
 	set_variable = { ma_gdp = ma_w }
 	multiply_variable = { ma_gdp = ma_productivity }
 
-	# --- 成長率 = 基礎成長率 - (税率 - 30%) × 0.05 ---
+	# --- 支出の効果 ---
+	ma_finance_spending_effects = yes
+
+	# --- 教育水準の目標値 ---
+	set_variable = { ma_education_target = ma_eff_education }
+	multiply_variable = { ma_education_target = 50 }
+	add_to_variable = { ma_education_target = ma_education_struct }
+	clamp_variable = { var = ma_education_target min = 0 max = 100 }
+
+	# --- 教育水準による効果 ---
+	# 研究速度 = (教育水準 - 50) × 0.002   （±10%）
+	set_variable = { ma_mod_research = ma_education_level }
+	subtract_from_variable = { ma_mod_research = 50 }
+	multiply_variable = { ma_mod_research = 0.002 }
+	clamp_variable = { var = ma_mod_research min = -0.1 max = 0.1 }
+	# 成長率への寄与 = (教育水準 - 50) × 0.0004   （±2%）
+	set_variable = { ma_edu_growth = ma_education_level }
+	subtract_from_variable = { ma_edu_growth = 50 }
+	multiply_variable = { ma_edu_growth = 0.0004 }
+	clamp_variable = { var = ma_edu_growth min = -0.02 max = 0.02 }
+
+	# --- 基礎成長率（キャッチアップ） ---
+	# 追いつき分 = 5% × (1 - 生産性 / フロンティア) × 教育係数
+	set_variable = { ma_catchup = 1 }
+	if = {
+		limit = { check_variable = { global.ma_frontier_productivity > 0 } }
+		set_temp_variable = { ma_t = ma_productivity }
+		divide_temp_variable = { ma_t = global.ma_frontier_productivity }
+		subtract_from_variable = { ma_catchup = ma_t }
+	}
+	clamp_variable = { var = ma_catchup min = 0 max = 1 }
+	multiply_variable = { ma_catchup = 0.05 }
+	set_temp_variable = { ma_t = ma_education_level }
+	divide_temp_variable = { ma_t = 50 }
+	clamp_temp_variable = { var = ma_t min = 0 max = 1.5 }
+	multiply_variable = { ma_catchup = ma_t }
+	set_variable = { ma_growth_base = 0.015 }
+	add_to_variable = { ma_growth_base = ma_catchup }
+
+	# --- 成長率 ---
+	# 基礎 - (個人税 - 40%)×0.03 - (法人税 - 35%)×0.04 + 教育 - 頭脳流出1% - 資本流出1% - デフレ不況1%
 	set_variable = { ma_growth = ma_growth_base }
-	set_temp_variable = { ma_t = ma_tax_rate }
-	subtract_from_temp_variable = { ma_t = 0.30 }
-	multiply_temp_variable = { ma_t = 0.05 }
+	set_temp_variable = { ma_t = ma_personal_tax }
+	subtract_from_temp_variable = { ma_t = 0.40 }
+	multiply_temp_variable = { ma_t = 0.03 }
 	subtract_from_variable = { ma_growth = ma_t }
+	set_temp_variable = { ma_t = ma_corporate_tax }
+	subtract_from_temp_variable = { ma_t = 0.35 }
+	multiply_temp_variable = { ma_t = 0.04 }
+	subtract_from_variable = { ma_growth = ma_t }
+	add_to_variable = { ma_growth = ma_edu_growth }
+	if = { limit = { has_idea = ma_brain_drain }    subtract_from_variable = { ma_growth = 0.01 } }
+	if = { limit = { has_idea = ma_capital_flight } subtract_from_variable = { ma_growth = 0.01 } }
+	if = { limit = { has_idea = ma_deflation_recession } subtract_from_variable = { ma_growth = 0.01 } }
 	clamp_variable = { var = ma_growth min = -0.05 max = 0.12 }
 
+	# --- 徴税効率（罰則のみ）= 1 + min(0, 行政支出の効果) × 0.3 ---
+	# 行政支出が標準以上なら 100%。行政0%なら 70%
+	set_variable = { ma_tax_efficiency = ma_eff_admin }
+	clamp_variable = { var = ma_tax_efficiency min = -1 max = 0 }
+	multiply_variable = { ma_tax_efficiency = 0.3 }
+	add_to_variable = { ma_tax_efficiency = 1 }
+
 	# --- 歳入 ---
-	set_variable = { ma_revenue = ma_gdp }
-	multiply_variable = { ma_revenue = ma_tax_rate }
+	set_variable = { ma_rev_personal = ma_gdp }
+	multiply_variable = { ma_rev_personal = ma_personal_tax }
+	multiply_variable = { ma_rev_personal = 0.60 }
+	multiply_variable = { ma_rev_personal = ma_tax_efficiency }
+
+	set_variable = { ma_rev_corporate = ma_gdp }
+	multiply_variable = { ma_rev_corporate = ma_corporate_tax }
+	multiply_variable = { ma_rev_corporate = 0.10 }
+	multiply_variable = { ma_rev_corporate = ma_tax_efficiency }
+
+	set_variable = { ma_revenue = ma_rev_personal }
+	add_to_variable = { ma_revenue = ma_rev_corporate }
 
 	# --- 歳出 ---
+	set_variable = { ma_admin_spend = ma_gdp }
+	multiply_variable = { ma_admin_spend = ma_admin_ratio }
 	set_variable = { ma_defense_spend = ma_gdp }
 	multiply_variable = { ma_defense_spend = ma_defense_ratio }
-	set_variable = { ma_civil_spend = ma_gdp }
-	multiply_variable = { ma_civil_spend = ma_civil_ratio }
+	set_variable = { ma_education_spend = ma_gdp }
+	multiply_variable = { ma_education_spend = ma_education_ratio }
+	set_variable = { ma_health_spend = ma_gdp }
+	multiply_variable = { ma_health_spend = ma_health_ratio }
+	set_variable = { ma_social_spend = ma_gdp }
+	multiply_variable = { ma_social_spend = ma_social_ratio }
 
-	# 債務比率
 	set_variable = { ma_debt_ratio = 0 }
 	if = {
 		limit = { check_variable = { ma_gdp > 0 } }
@@ -105,44 +270,172 @@ ma_finance_calc = {
 	multiply_temp_variable = { ma_t = 0.02 }
 	set_variable = { ma_interest_rate = ma_interest_base }
 	add_to_variable = { ma_interest_rate = ma_t }
-
 	set_variable = { ma_interest = ma_debt }
 	multiply_variable = { ma_interest = ma_interest_rate }
 
-	set_variable = { ma_expenditure = ma_defense_spend }
-	add_to_variable = { ma_expenditure = ma_civil_spend }
+	set_variable = { ma_expenditure = ma_admin_spend }
+	add_to_variable = { ma_expenditure = ma_defense_spend }
+	add_to_variable = { ma_expenditure = ma_education_spend }
+	add_to_variable = { ma_expenditure = ma_health_spend }
+	add_to_variable = { ma_expenditure = ma_social_spend }
 	add_to_variable = { ma_expenditure = ma_interest }
 
-	# --- 財政収支 ---
 	set_variable = { ma_balance = ma_revenue }
 	subtract_from_variable = { ma_balance = ma_expenditure }
 
 	# --- ゲームへの効果 ---
-	# 軍需工場の出力 = (国防費比率 - 2%) × 5   例: 3% → +5%, 1% → -5%
-	set_variable = { ma_mod_mil_output = ma_defense_ratio }
-	subtract_from_variable = { ma_mod_mil_output = 0.02 }
-	multiply_variable = { ma_mod_mil_output = 5 }
-	clamp_variable = { var = ma_mod_mil_output min = -0.2 max = 0.3 }
+	# 安定度（税）= -(個人税 - 40%) × 0.3   法人税は安定度に影響しない
+	set_variable = { ma_mod_stab_tax = ma_personal_tax }
+	subtract_from_variable = { ma_mod_stab_tax = 0.40 }
+	multiply_variable = { ma_mod_stab_tax = -0.3 }
 
-	# 安定度 = (行政・社会支出 - 25%) × 0.5 - (税率 - 30%) × 0.5
-	set_variable = { ma_mod_stability = ma_civil_ratio }
-	subtract_from_variable = { ma_mod_stability = 0.25 }
-	set_temp_variable = { ma_t = ma_tax_rate }
-	subtract_from_temp_variable = { ma_t = 0.30 }
-	subtract_from_variable = { ma_mod_stability = ma_t }
-	multiply_variable = { ma_mod_stability = 0.5 }
-	clamp_variable = { var = ma_mod_stability min = -0.2 max = 0.15 }
+	# 安定度（支出）= 社会×0.10 + 保険医療×0.03 + 行政×0.03（支出ごとの内訳も表示用に保持）
+	set_variable = { ma_mod_stab_social = ma_eff_social }
+	multiply_variable = { ma_mod_stab_social = 0.10 }
+	set_variable = { ma_mod_stab_health = ma_eff_health }
+	multiply_variable = { ma_mod_stab_health = 0.03 }
+	set_variable = { ma_mod_stab_admin = ma_eff_admin }
+	multiply_variable = { ma_mod_stab_admin = 0.03 }
+	set_variable = { ma_mod_stab_spend = ma_mod_stab_social }
+	add_to_variable = { ma_mod_stab_spend = ma_mod_stab_health }
+	add_to_variable = { ma_mod_stab_spend = ma_mod_stab_admin }
 
-	# 債務比率100%超: 消費財 +、政治力 -
+	set_variable = { ma_mod_stability = ma_mod_stab_tax }
+	add_to_variable = { ma_mod_stability = ma_mod_stab_spend }
+	clamp_variable = { var = ma_mod_stability min = -0.3 max = 0.2 }
+
+	# 軍需工場の出力・軍需工場と造船所の建設速度 = 軍事支出の効果 × 0.2
+	set_variable = { ma_mod_military = ma_eff_military }
+	multiply_variable = { ma_mod_military = 0.2 }
+	clamp_variable = { var = ma_mod_military min = -0.2 max = 0.15 }
+
+	# 月ごとの人口増加 = 保険・医療支出の効果 × 0.3
+	set_variable = { ma_mod_population = ma_eff_health }
+	multiply_variable = { ma_mod_population = 0.3 }
+	clamp_variable = { var = ma_mod_population min = -0.3 max = 0.25 }
+
+	# 債務比率100%超の分 → temp ma_t
 	set_temp_variable = { ma_t = ma_debt_ratio }
 	subtract_from_temp_variable = { ma_t = 1.0 }
 	clamp_temp_variable = { var = ma_t min = 0 max = 3 }
-	set_variable = { ma_mod_consumer = ma_t }
-	multiply_variable = { ma_mod_consumer = 0.1 }
-	clamp_variable = { var = ma_mod_consumer min = 0 max = 0.2 }
-	set_variable = { ma_mod_pp = ma_t }
-	multiply_variable = { ma_mod_pp = -0.2 }
-	clamp_variable = { var = ma_mod_pp min = -0.3 max = 0 }
+
+	# 政治力 = 行政支出の効果 × 0.3 - 債務超過分 × 0.2（行政分は表示用に保持）
+	set_variable = { ma_mod_pp_admin = ma_eff_admin }
+	multiply_variable = { ma_mod_pp_admin = 0.3 }
+	set_variable = { ma_mod_pp = ma_mod_pp_admin }
+	set_temp_variable = { ma_t2 = ma_t }
+	multiply_temp_variable = { ma_t2 = 0.2 }
+	subtract_from_variable = { ma_mod_pp = ma_t2 }
+	clamp_variable = { var = ma_mod_pp min = -0.5 max = 0.25 }
+
+	# 消費財 = (法人税 - 30%)×0.2 + 債務超過分×0.1
+	set_variable = { ma_mod_consumer = ma_corporate_tax }
+	subtract_from_variable = { ma_mod_consumer = 0.30 }
+	multiply_variable = { ma_mod_consumer = 0.2 }
+	set_temp_variable = { ma_t2 = ma_t }
+	multiply_temp_variable = { ma_t2 = 0.1 }
+	add_to_variable = { ma_mod_consumer = ma_t2 }
+	clamp_variable = { var = ma_mod_consumer min = -0.05 max = 0.25 }
+
+	ma_finance_display = yes
+}
+
+
+# 表示用の換算（金額に「億ドル / 兆ドル」を付けるため）
+#   ma_d_<項目>_b = 億ドル（内部の10億ドル単位 × 10）
+#   ma_d_<項目>_t = 兆ドル（内部の10億ドル単位 ÷ 1000）
+#   どちらで表示するかは common/scripted_localisation/ma_finance_scripted_loc.txt で決める
+ma_finance_display = {
+	set_variable = { ma_d_gdp_b = ma_gdp }
+	multiply_variable = { ma_d_gdp_b = 10 }
+	set_variable = { ma_d_gdp_t = ma_gdp }
+	divide_variable = { ma_d_gdp_t = 1000 }
+	set_variable = { ma_d_productivity_b = ma_productivity }
+	multiply_variable = { ma_d_productivity_b = 10 }
+	set_variable = { ma_d_productivity_t = ma_productivity }
+	divide_variable = { ma_d_productivity_t = 1000 }
+	set_variable = { ma_d_rev_personal_b = ma_rev_personal }
+	multiply_variable = { ma_d_rev_personal_b = 10 }
+	set_variable = { ma_d_rev_personal_t = ma_rev_personal }
+	divide_variable = { ma_d_rev_personal_t = 1000 }
+	set_variable = { ma_d_rev_corporate_b = ma_rev_corporate }
+	multiply_variable = { ma_d_rev_corporate_b = 10 }
+	set_variable = { ma_d_rev_corporate_t = ma_rev_corporate }
+	divide_variable = { ma_d_rev_corporate_t = 1000 }
+	set_variable = { ma_d_revenue_b = ma_revenue }
+	multiply_variable = { ma_d_revenue_b = 10 }
+	set_variable = { ma_d_revenue_t = ma_revenue }
+	divide_variable = { ma_d_revenue_t = 1000 }
+	set_variable = { ma_d_interest_b = ma_interest }
+	multiply_variable = { ma_d_interest_b = 10 }
+	set_variable = { ma_d_interest_t = ma_interest }
+	divide_variable = { ma_d_interest_t = 1000 }
+	set_variable = { ma_d_expenditure_b = ma_expenditure }
+	multiply_variable = { ma_d_expenditure_b = 10 }
+	set_variable = { ma_d_expenditure_t = ma_expenditure }
+	divide_variable = { ma_d_expenditure_t = 1000 }
+	set_variable = { ma_d_balance_b = ma_balance }
+	multiply_variable = { ma_d_balance_b = 10 }
+	set_variable = { ma_d_balance_t = ma_balance }
+	divide_variable = { ma_d_balance_t = 1000 }
+	set_variable = { ma_d_debt_b = ma_debt }
+	multiply_variable = { ma_d_debt_b = 10 }
+	set_variable = { ma_d_debt_t = ma_debt }
+	divide_variable = { ma_d_debt_t = 1000 }
+	set_variable = { ma_d_admin_spend_b = ma_admin_spend }
+	multiply_variable = { ma_d_admin_spend_b = 10 }
+	set_variable = { ma_d_admin_spend_t = ma_admin_spend }
+	divide_variable = { ma_d_admin_spend_t = 1000 }
+	set_variable = { ma_d_defense_spend_b = ma_defense_spend }
+	multiply_variable = { ma_d_defense_spend_b = 10 }
+	set_variable = { ma_d_defense_spend_t = ma_defense_spend }
+	divide_variable = { ma_d_defense_spend_t = 1000 }
+	set_variable = { ma_d_education_spend_b = ma_education_spend }
+	multiply_variable = { ma_d_education_spend_b = 10 }
+	set_variable = { ma_d_education_spend_t = ma_education_spend }
+	divide_variable = { ma_d_education_spend_t = 1000 }
+	set_variable = { ma_d_health_spend_b = ma_health_spend }
+	multiply_variable = { ma_d_health_spend_b = 10 }
+	set_variable = { ma_d_health_spend_t = ma_health_spend }
+	divide_variable = { ma_d_health_spend_t = 1000 }
+	set_variable = { ma_d_social_spend_b = ma_social_spend }
+	multiply_variable = { ma_d_social_spend_b = 10 }
+	set_variable = { ma_d_social_spend_t = ma_social_spend }
+	divide_variable = { ma_d_social_spend_t = 1000 }
+}
+
+# 頭脳流出・資本流出の判定
+ma_finance_flight_checks = {
+	# 個人税 60% 超: 毎月 (税率 - 60%)×2 の確率で頭脳流出（65%なら月10%）
+	if = {
+		limit = {
+			check_variable = { ma_personal_tax > 0.60 }
+			NOT = { has_idea = ma_brain_drain }
+		}
+		set_temp_variable = { ma_chance = ma_personal_tax }
+		subtract_from_temp_variable = { ma_chance = 0.60 }
+		multiply_temp_variable = { ma_chance = 2 }
+		set_temp_variable_to_random = { var = ma_r min = 0 max = 1 }
+		if = {
+			limit = { check_variable = { ma_r < ma_chance } }
+			country_event = ma_finance.1
+		}
+	}
+	# 法人税 45% 超: 毎月 (税率 - 45%)×2 の確率で資本流出
+	if = {
+		limit = {
+			check_variable = { ma_corporate_tax > 0.45 }
+			NOT = { has_idea = ma_capital_flight }
+		}
+		set_temp_variable = { ma_chance = ma_corporate_tax }
+		subtract_from_temp_variable = { ma_chance = 0.45 }
+		multiply_temp_variable = { ma_chance = 2 }
+		set_temp_variable_to_random = { var = ma_r min = 0 max = 1 }
+		if = {
+			limit = { check_variable = { ma_r < ma_chance } }
+			country_event = ma_finance.2
+		}
+	}
 }
 
 # 毎月の処理
@@ -152,18 +445,28 @@ ma_finance_monthly = {
 		ma_finance_init = yes
 	}
 
-	# 生産性の成長: 生産性 += 生産性 × 成長率 / 12
+	# 生産性: += 生産性 × 成長率 / 12
 	set_temp_variable = { ma_t = ma_productivity }
 	multiply_temp_variable = { ma_t = ma_growth }
 	divide_temp_variable = { ma_t = 12 }
 	add_to_variable = { ma_productivity = ma_t }
 	clamp_variable = { var = ma_productivity min = 1 max = 2000 }
+	ma_finance_update_frontier = yes
+
+	# 教育水準: += (目標値 - 教育水準) × 0.02
+	set_temp_variable = { ma_t = ma_education_target }
+	subtract_from_temp_variable = { ma_t = ma_education_level }
+	multiply_temp_variable = { ma_t = 0.02 }
+	add_to_variable = { ma_education_level = ma_t }
+	clamp_variable = { var = ma_education_level min = 0 max = 100 }
 
 	ma_finance_calc = yes
 
-	# 債務の更新: 債務 -= 財政収支 / 12
+	# 債務: -= 財政収支 / 12
 	set_temp_variable = { ma_t = ma_balance }
 	divide_temp_variable = { ma_t = 12 }
 	subtract_from_variable = { ma_debt = ma_t }
 	clamp_variable = { var = ma_debt min = 0 max = 2000000 }
+
+	ma_finance_flight_checks = yes
 }

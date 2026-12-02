@@ -1,0 +1,360 @@
+#####################################################################
+# Millennium Age - イデオロギー定義（たたき台）
+# 7グループ：conservative / liberal / social_democrat / nationalist /
+#            communist / islamist / authoritarian
+# descriptor.mod に replace_path = "common/ideologies" を入れる前提
+#####################################################################
+
+ideologies = {
+
+	#================================================================
+	# 保守主義（中道右派） AI分類：democratic
+	#================================================================
+	conservative = {
+		types = {
+			christian_democracy = { }
+			liberal_conservatism = { }
+			national_conservatism = { }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_CONSERVATIVE_1"
+			"FACTION_NAME_CONSERVATIVE_2"
+		}
+
+		color = { 30 80 170 }
+
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = no
+		}
+
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+
+		modifiers = {
+			generate_wargoal_tension = 0.5		# 正当化には世界緊張度50%が必要
+			join_faction_tension = 0		# 開始時からNATOがあるため0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+			faction_trade_opinion_factor = 0.5
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+		can_host_government_in_exile = yes
+
+		ai_democratic = yes
+	}
+
+	#================================================================
+	# 自由主義（中道〜中道左派リベラル） AI分類：democratic
+	#================================================================
+	liberal = {
+		types = {
+			social_liberalism = { }
+			classical_liberalism = { }
+			centrism = { }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_LIBERAL_1"
+			"FACTION_NAME_LIBERAL_2"
+		}
+
+		color = { 235 185 30 }
+
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = no
+		}
+
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+
+		modifiers = {
+			generate_wargoal_tension = 0.5
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+			faction_trade_opinion_factor = 0.5
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+		can_host_government_in_exile = yes
+
+		ai_democratic = yes
+	}
+
+	#================================================================
+	# 社会民主主義（中道左派） AI分類：democratic
+	#================================================================
+	social_democrat = {
+		types = {
+			third_way = { }
+			democratic_socialism = { }
+			green_politics = { }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_DEMOCRAT_1"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_2"
+		}
+
+		color = { 225 70 95 }
+
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = yes
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = no
+		}
+
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+
+		modifiers = {
+			generate_wargoal_tension = 0.5
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0.3
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+			faction_trade_opinion_factor = 0.5
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+		can_host_government_in_exile = yes
+
+		ai_democratic = yes
+	}
+
+	#================================================================
+	# ナショナリズム（右派ポピュリズム・極右） AI分類：fascist
+	#================================================================
+	nationalist = {
+		types = {
+			right_wing_populism = { }
+			ultranationalism = { }
+			ethnic_nationalism = { }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_NATIONALIST_1"
+			"FACTION_NAME_NATIONALIST_2"
+		}
+
+		color = { 120 75 35 }
+
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
+			can_declare_war_on_same_ideology = yes
+		}
+
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 1.0
+
+		modifiers = {
+			generate_wargoal_tension = 0
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+
+		ai_fascist = yes
+	}
+
+	#================================================================
+	# 共産主義 AI分類：communist
+	#================================================================
+	communist = {
+		types = {
+			marxism_leninism = { }
+			chinese_socialism = { can_be_randomly_selected = no }
+			juche = { can_be_randomly_selected = no }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_COMMUNIST_1"
+			"FACTION_NAME_COMMUNIST_2"
+		}
+
+		color = { 150 0 0 }
+
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
+			can_declare_war_on_same_ideology = yes		# 中越戦争などがあるため可
+		}
+
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.5
+
+		modifiers = {
+			generate_wargoal_tension = 0
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+
+		ai_communist = yes
+	}
+
+	#================================================================
+	# イスラム主義 AI分類：neutral
+	#================================================================
+	islamist = {
+		types = {
+			theocracy = { }
+			islamic_democracy = { }
+			jihadism = { can_be_randomly_selected = no }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_ISLAMIST_1"
+			"FACTION_NAME_ISLAMIST_2"
+		}
+
+		color = { 0 125 60 }
+
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = no
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = no
+			can_create_collaboration_government = yes
+			can_declare_war_on_same_ideology = yes
+		}
+
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.5
+
+		modifiers = {
+			generate_wargoal_tension = 0
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+		}
+
+		can_be_boosted = yes
+		can_collaborate = yes
+
+		ai_neutral = yes
+	}
+
+	#================================================================
+	# 権威主義（バニラの neutrality に当たる受け皿） AI分類：neutral
+	#================================================================
+	authoritarian = {
+		types = {
+			military_junta = { }
+			absolute_monarchy = { can_be_randomly_selected = no }
+			dominant_party_rule = { }
+			personalist_dictatorship = { }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_AUTHORITARIAN_1"
+			"FACTION_NAME_AUTHORITARIAN_2"
+		}
+
+		color = { 115 115 115 }
+
+		rules = {
+			can_force_government = no
+			can_send_volunteers = yes
+			can_puppet = yes
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+			can_create_collaboration_government = yes
+			can_declare_war_on_same_ideology = yes
+		}
+
+		war_impact_on_world_tension = 0.5
+		faction_impact_on_world_tension = 0.25
+
+		modifiers = {
+			generate_wargoal_tension = 0
+			join_faction_tension = 0
+			lend_lease_tension = 0
+			send_volunteers_tension = 0
+			guarantee_tension = 0
+			take_states_cost_factor = 1.0
+		}
+
+		faction_modifiers = {
+		}
+
+		can_be_boosted = no		# 「理念のない体制」なので支持率工作の対象外
+		can_collaborate = yes
+		can_host_government_in_exile = yes
+
+		ai_neutral = yes
+	}
+}

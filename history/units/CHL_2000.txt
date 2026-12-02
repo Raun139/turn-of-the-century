@@ -1,0 +1,99 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "機甲師団"
+	regiments = {
+		ma_medium_armor = { x = 0 y = 0 }
+		ma_medium_armor = { x = 0 y = 1 }
+		ma_medium_armor = { x = 0 y = 2 }
+		ma_medium_armor = { x = 0 y = 3 }
+		ma_mechanized = { x = 1 y = 0 }
+		ma_mechanized = { x = 1 y = 1 }
+		ma_mechanized = { x = 1 y = 2 }
+		ma_mechanized = { x = 1 y = 3 }
+		ma_sp_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+		ma_aviation = { x = 0 y = 4 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 650 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第2歩兵師団" location = 8194 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第3歩兵師団" location = 8222 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第4歩兵師団" location = 8251 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "第1機甲師団" location = 12984 division_template = "機甲師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	fleet = {
+		name = "第1艦隊"
+		naval_base = 8222
+			task_force = {
+				name = "水上打撃群"
+				location = 8222
+				ship = { name = "駆逐艦1" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "駆逐艦2" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "駆逐艦3" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "駆逐艦4" definition = ma_dd equipment = { ma_destroyer_1990 = { amount = 1 owner = CHL } } }
+			}
+	}
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 13294
+			task_force = {
+				name = "護衛隊群"
+				location = 13294
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_1990 = { amount = 1 owner = CHL } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 8222
+			task_force = {
+				name = "潜水艦隊"
+				location = 8222
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "潜水艦3" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = CHL } } }
+				ship = { name = "潜水艦4" definition = ma_ss equipment = { ma_submarine_1990 = { amount = 1 owner = CHL } } }
+			}
+	}
+}
+
+air_wings = {
+	279 = {
+		ma_fighter_1990 = { owner = "CHL" amount = 80 }
+		ma_cas_1990 = { owner = "CHL" amount = 20 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_1990 amount = 15 producer = CHL }
+}

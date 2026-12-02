@@ -1,0 +1,1019 @@
+# Millennium Age: 研究のアイコン（バニラの画像を流用。tools/military_gen/gui_gen.py で生成）
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_1990_medium"
+		texturefile = "gfx/interface/technologies/infantry1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_1995_medium"
+		texturefile = "gfx/interface/technologies/infantry1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2000_medium"
+		texturefile = "gfx/interface/technologies/infantry1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2005_medium"
+		texturefile = "gfx/interface/technologies/infantry2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2010_medium"
+		texturefile = "gfx/interface/technologies/infantry2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2015_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2020_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2025_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2030_medium"
+		texturefile = "gfx/interface/technologies/infantry3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2035_medium"
+		texturefile = "gfx/interface/technologies/infantry3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2040_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_small_arms_2045_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_support_equipment_medium"
+		texturefile = "gfx/interface/technologies/support_weapons4.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_1990_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_1995_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2000_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2005_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2010_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2015_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2020_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2025_medium"
+		texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2030_medium"
+		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2035_medium"
+		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2040_medium"
+		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_vehicle_2045_medium"
+		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_1990_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_1995_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2000_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2005_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2010_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2015_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2020_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2025_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2030_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2035_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2040_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_ifv_2045_medium"
+		texturefile = "gfx/interface/technologies/mechanized_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_1990_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_1995_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2000_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2005_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2010_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2015_medium"
+		texturefile = "gfx/interface/technologies/improved_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2020_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2025_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2030_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2035_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2040_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_light_tank_2045_medium"
+		texturefile = "gfx/interface/technologies/advanced_light_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_medium_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2010_medium"
+		texturefile = "gfx/interface/technologies/main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2015_medium"
+		texturefile = "gfx/interface/technologies/main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2020_medium"
+		texturefile = "gfx/interface/technologies/main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2025_medium"
+		texturefile = "gfx/interface/technologies/main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2030_medium"
+		texturefile = "gfx/interface/technologies/generic_modern_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2035_medium"
+		texturefile = "gfx/interface/technologies/generic_modern_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2040_medium"
+		texturefile = "gfx/interface/technologies/generic_modern_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_medium_tank_2045_medium"
+		texturefile = "gfx/interface/technologies/generic_modern_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2010_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2015_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2020_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2025_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2030_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2035_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2040_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_heavy_tank_2045_medium"
+		texturefile = "gfx/interface/technologies/GER_main_battle_tank_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_1990_medium"
+		texturefile = "gfx/interface/technologies/artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_1995_medium"
+		texturefile = "gfx/interface/technologies/artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2000_medium"
+		texturefile = "gfx/interface/technologies/artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2005_medium"
+		texturefile = "gfx/interface/technologies/artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2010_medium"
+		texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2015_medium"
+		texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2020_medium"
+		texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2025_medium"
+		texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2030_medium"
+		texturefile = "gfx/interface/technologies/artillery5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2035_medium"
+		texturefile = "gfx/interface/technologies/artillery5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2040_medium"
+		texturefile = "gfx/interface/technologies/artillery5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_field_artillery_2045_medium"
+		texturefile = "gfx/interface/technologies/artillery5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_1990_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_1995_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2000_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2005_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2010_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2015_medium"
+		texturefile = "gfx/interface/technologies/rocket_artillery3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2020_medium"
+		texturefile = "gfx/interface/technologies/Rocket_Art_2_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2025_medium"
+		texturefile = "gfx/interface/technologies/Rocket_Art_2_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2030_medium"
+		texturefile = "gfx/interface/technologies/Rocket_Art_2_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2035_medium"
+		texturefile = "gfx/interface/technologies/motorized_rocket_unit.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2040_medium"
+		texturefile = "gfx/interface/technologies/motorized_rocket_unit.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_sp_artillery_2045_medium"
+		texturefile = "gfx/interface/technologies/motorized_rocket_unit.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_1990_medium"
+		texturefile = "gfx/interface/technologies/antiair2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_1995_medium"
+		texturefile = "gfx/interface/technologies/antiair2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2000_medium"
+		texturefile = "gfx/interface/technologies/antiair2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2005_medium"
+		texturefile = "gfx/interface/technologies/antiair5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2010_medium"
+		texturefile = "gfx/interface/technologies/antiair5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2015_medium"
+		texturefile = "gfx/interface/technologies/antiair5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2020_medium"
+		texturefile = "gfx/interface/technologies/AA_3_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2025_medium"
+		texturefile = "gfx/interface/technologies/AA_3_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2030_medium"
+		texturefile = "gfx/interface/technologies/AA_3_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2035_medium"
+		texturefile = "gfx/interface/technologies/sam_missile_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2040_medium"
+		texturefile = "gfx/interface/technologies/sam_missile_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_air_defense_2045_medium"
+		texturefile = "gfx/interface/technologies/sam_missile_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_1990_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_1995_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2000_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2005_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2010_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2015_medium"
+		texturefile = "gfx/interface/technologies/generic_helicopter.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2020_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2025_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2030_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2035_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2040_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_helicopter_2045_medium"
+		texturefile = "gfx/interface/archetypes/archetype_helicopter_equipment.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2010_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2015_medium"
+		texturefile = "gfx/interface/technologies/advanced_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2020_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2025_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2030_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2035_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2040_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_2045_medium"
+		texturefile = "gfx/interface/technologies/ship_hull_super_carrier.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2010_medium"
+		texturefile = "gfx/interface/technologies/modern_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2015_medium"
+		texturefile = "gfx/interface/technologies/modern_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2020_medium"
+		texturefile = "gfx/interface/technologies/modern_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2025_medium"
+		texturefile = "gfx/interface/technologies/modern_heavy_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2030_medium"
+		texturefile = "gfx/interface/technologies/modern_light_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2035_medium"
+		texturefile = "gfx/interface/technologies/modern_light_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2040_medium"
+		texturefile = "gfx/interface/technologies/modern_light_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cruiser_2045_medium"
+		texturefile = "gfx/interface/technologies/modern_light_cruiser.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2010_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2015_medium"
+		texturefile = "gfx/interface/technologies/advanced_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2020_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2025_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2030_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2035_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2040_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_destroyer_2045_medium"
+		texturefile = "gfx/interface/technologies/modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_1990_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_1995_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2000_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2005_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2010_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2015_medium"
+		texturefile = "gfx/interface/technologies/improved_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2020_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2025_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2030_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2035_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2040_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_frigate_2045_medium"
+		texturefile = "gfx/interface/technologies/semi_modern_destroyer.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_1990_medium"
+		texturefile = "gfx/interface/technologies/advanced_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_1995_medium"
+		texturefile = "gfx/interface/technologies/advanced_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2000_medium"
+		texturefile = "gfx/interface/technologies/advanced_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2005_medium"
+		texturefile = "gfx/interface/technologies/advanced_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2010_medium"
+		texturefile = "gfx/interface/technologies/modern_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2015_medium"
+		texturefile = "gfx/interface/technologies/modern_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2020_medium"
+		texturefile = "gfx/interface/technologies/modern_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2025_medium"
+		texturefile = "gfx/interface/technologies/modern_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2030_medium"
+		texturefile = "gfx/interface/technologies/generic_ship_hull_nuclear_powered_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2035_medium"
+		texturefile = "gfx/interface/technologies/generic_ship_hull_nuclear_powered_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2040_medium"
+		texturefile = "gfx/interface/technologies/generic_ship_hull_nuclear_powered_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_submarine_2045_medium"
+		texturefile = "gfx/interface/technologies/generic_ship_hull_nuclear_powered_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_1990_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_1995_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2000_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2005_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2010_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2015_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2020_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2025_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2030_medium"
+		texturefile = "gfx/interface/technologies/generic_supersonic_jet_plane.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2035_medium"
+		texturefile = "gfx/interface/technologies/generic_supersonic_jet_plane.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2040_medium"
+		texturefile = "gfx/interface/technologies/generic_supersonic_jet_plane.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_fighter_2045_medium"
+		texturefile = "gfx/interface/technologies/generic_supersonic_jet_plane.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_1990_medium"
+		texturefile = "gfx/interface/technologies/CAS3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_1995_medium"
+		texturefile = "gfx/interface/technologies/CAS3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2000_medium"
+		texturefile = "gfx/interface/technologies/CAS3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2005_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2010_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2015_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2020_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2025_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2030_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2035_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2040_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_cas_2045_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_1990_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_1995_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2000_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2005_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2010_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2015_medium"
+		texturefile = "gfx/interface/technologies/strategic_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2020_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2025_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2030_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2035_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2040_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_bomber_2045_medium"
+		texturefile = "gfx/interface/technologies/jet_strategic_bomber1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_1990_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_1995_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2000_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2005_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2010_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2015_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2020_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2025_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2030_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2035_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2040_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_transport_plane_2045_medium"
+		texturefile = "gfx/interface/technologies/generic_transport_plane_equipment_3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_1990_medium"
+		texturefile = "gfx/interface/technologies/fighter3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_1995_medium"
+		texturefile = "gfx/interface/technologies/fighter3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2000_medium"
+		texturefile = "gfx/interface/technologies/fighter3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2005_medium"
+		texturefile = "gfx/interface/technologies/fighter3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2010_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2015_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2020_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2025_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2030_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2035_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2040_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_fighter_2045_medium"
+		texturefile = "gfx/interface/technologies/jet_fighter2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_1990_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_1995_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2000_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2005_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2010_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2015_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2020_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2025_medium"
+		texturefile = "gfx/interface/technologies/naval_bomber3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2030_medium"
+		texturefile = "gfx/interface/technologies/USA_CAS3_cv.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2035_medium"
+		texturefile = "gfx/interface/technologies/USA_CAS3_cv.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2040_medium"
+		texturefile = "gfx/interface/technologies/USA_CAS3_cv.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_carrier_attack_2045_medium"
+		texturefile = "gfx/interface/technologies/USA_CAS3_cv.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_nuclear_weapons_medium"
+		texturefile = "gfx/interface/technologies/nukes.dds"
+	}
+}

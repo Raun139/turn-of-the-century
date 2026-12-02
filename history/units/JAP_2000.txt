@@ -1,0 +1,186 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "機甲師団"
+	regiments = {
+		ma_heavy_armor = { x = 0 y = 0 }
+		ma_heavy_armor = { x = 0 y = 1 }
+		ma_heavy_armor = { x = 0 y = 2 }
+		ma_heavy_armor = { x = 0 y = 3 }
+		ma_mechanized = { x = 1 y = 0 }
+		ma_mechanized = { x = 1 y = 1 }
+		ma_mechanized = { x = 1 y = 2 }
+		ma_mechanized = { x = 1 y = 3 }
+		ma_sp_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+		ma_aviation = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "空挺師団"
+	regiments = {
+		ma_airborne = { x = 0 y = 0 }
+		ma_airborne = { x = 0 y = 1 }
+		ma_airborne = { x = 0 y = 2 }
+		ma_airborne = { x = 1 y = 0 }
+		ma_airborne = { x = 1 y = 1 }
+		ma_airborne = { x = 1 y = 2 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_aviation = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 1182 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2歩兵師団" location = 9998 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第3歩兵師団" location = 993 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第4歩兵師団" location = 1097 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第5歩兵師団" location = 1113 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第6歩兵師団" location = 4000 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第7歩兵師団" location = 4100 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第8歩兵師団" location = 4184 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第9歩兵師団" location = 4188 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第10歩兵師団" location = 7016 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1機甲師団" location = 11908 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1空挺師団" location = 11932 division_template = "空挺師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	fleet = {
+		name = "第1艦隊"
+		naval_base = 9998
+			task_force = {
+				name = "水上打撃群"
+				location = 9998
+				ship = { name = "駆逐艦1" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦2" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦3" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦4" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦5" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦6" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦7" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦8" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦9" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦10" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦11" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦12" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦13" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦14" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦15" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦16" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦17" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦18" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦19" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦20" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦21" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦22" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦23" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦24" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦25" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦26" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦27" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦28" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦29" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦30" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+			}
+			task_force = {
+				name = "水上打撃群2"
+				location = 9998
+				ship = { name = "駆逐艦31" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦32" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦33" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦34" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦35" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦36" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦37" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦38" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦39" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦40" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦41" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "駆逐艦42" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = JAP } } }
+			}
+	}
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 11932
+			task_force = {
+				name = "護衛隊群"
+				location = 11932
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート5" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート6" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート7" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート8" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+				ship = { name = "フリゲート9" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = JAP } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 9998
+			task_force = {
+				name = "潜水艦隊"
+				location = 9998
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦3" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦4" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦5" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦6" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦7" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦8" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦9" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦10" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦11" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦12" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦13" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦14" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦15" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+				ship = { name = "潜水艦16" definition = ma_ss equipment = { ma_submarine_1995 = { amount = 1 owner = JAP } } }
+			}
+	}
+}
+
+air_wings = {
+	282 = {
+		ma_fighter_2000 = { owner = "JAP" amount = 100 }
+		ma_fighter_2000 = { owner = "JAP" amount = 100 }
+		ma_cas_2000 = { owner = "JAP" amount = 80 }
+	}
+	526 = {
+		ma_fighter_2000 = { owner = "JAP" amount = 100 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_2000 amount = 30 producer = JAP }
+}

@@ -1,0 +1,83 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+# 輸送船と列車はゲーム本体が補給・海上輸送で使うので、バニラから残す
+
+equipments = {
+
+	convoy = {
+		year = 1910
+
+		is_archetype = yes
+		type = convoy
+		picture = archetype_convoy		
+		group_by = archetype
+		sprite = convoy
+		
+		interface_category = interface_category_other_ships
+
+		# Unused by convoys
+		surface_detection = 10
+		sub_detection = 0
+
+		fuel_consumption = 0
+
+		# Combat abilities
+		lg_armor_piercing = 1
+		armor_value = 0
+		reliability = 0.8
+		surface_visibility = 14
+
+		torpedo_attack = 0
+		lg_attack = 0.25
+		naval_speed = 12
+		max_strength = 60
+		max_organisation = 30
+		anti_air_attack = 0.1
+
+
+        #Space taken in convoy
+        lend_lease_cost = 0
+		
+		# (Describes combat behaviour - hidden stat)
+		offensive_weapons = no
+		
+		build_cost_ic = 70
+		resources = {
+			#oil = 1
+			steel = 1
+		}
+	}
+
+	convoy_1 = {
+		year = 1910
+
+		archetype = convoy
+		active = yes
+		priority = 10
+	}
+}
+
+equipments = {
+	train_equipment = {
+		year = 1910
+		is_archetype = yes
+		is_buildable = no
+		active = no
+		type = train
+		picture = archetype_train
+		group_by = archetype
+		sprite = train
+		interface_category = interface_category_land
+		armor_value = 0
+		lend_lease_cost = 20
+		build_cost_ic = 70
+		resources = { steel = 1 }
+	}
+	train_equipment_1 = {
+		year = 1910
+		archetype = train_equipment
+		priority = 10
+		armor_value = 0
+		build_cost_ic = 70
+		resources = { steel = 1 }
+	}
+}

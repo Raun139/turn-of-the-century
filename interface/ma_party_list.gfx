@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ma_party_colors"
+		texturefile = "gfx/interface/ma/ma_party_colors.tga"
+		noOfFrames = 7
+	}
+}

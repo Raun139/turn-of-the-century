@@ -1,0 +1,43 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ma_fin_bg"
+		texturefile = "gfx/interface/ma_finance/ma_fin_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_btn_minus"
+		texturefile = "gfx/interface/ma_finance/ma_fin_btn_minus.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_btn_plus"
+		texturefile = "gfx/interface/ma_finance/ma_fin_btn_plus.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_btn_close"
+		texturefile = "gfx/interface/ma_finance/ma_fin_btn_close.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_toggle"
+		texturefile = "gfx/interface/ma_finance/ma_fin_toggle.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_bar"
+		texturefile = "gfx/interface/ma_finance/ma_fin_bar.dds"
+		noOfFrames = 21
+	}
+	spriteType = {
+		name = "GFX_ma_fin_hit_info"
+		texturefile = "gfx/interface/ma_finance/ma_fin_hit_info.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_hit_tax"
+		texturefile = "gfx/interface/ma_finance/ma_fin_hit_tax.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_hit_spend"
+		texturefile = "gfx/interface/ma_finance/ma_fin_hit_spend.dds"
+	}
+}

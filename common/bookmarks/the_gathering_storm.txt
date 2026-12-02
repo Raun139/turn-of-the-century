@@ -9,74 +9,74 @@ bookmarks = {
 
 		USA = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = liberal
 		}
 		SOV = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = authoritarian
 		}
 		PRC = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = communism
+			ideology = communist
 		}
 		ENG = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = social_democrat
 		}
 		FRA = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		GER = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = social_democrat
 		}
 		JAP = {
 			history = "MA_BOOKMARK_MAJOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		"---" = {
 			history = "MA_BOOKMARK_MINOR"
 		}
 		RAJ = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		ITA = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = social_democrat
 		}
 		BRA = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		TUR = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = social_democrat
 		}
 		PER = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = neutrality
+			ideology = islamist
 		}
 		PAK = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = neutrality
+			ideology = authoritarian
 		}
 		KOR = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = liberal
 		}
 		ISR = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		UKR = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		SAF = {
 			history = "MA_BOOKMARK_MINOR"
-			ideology = democratic
+			ideology = conservative
 		}
 		effect = {
 			randomize_weather = 22345

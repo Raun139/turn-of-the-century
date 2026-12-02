@@ -1,0 +1,308 @@
+﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
+
+
+division_template = {
+	name = "歩兵師団"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "機甲師団"
+	regiments = {
+		ma_medium_armor = { x = 0 y = 0 }
+		ma_medium_armor = { x = 0 y = 1 }
+		ma_medium_armor = { x = 0 y = 2 }
+		ma_medium_armor = { x = 0 y = 3 }
+		ma_mechanized = { x = 1 y = 0 }
+		ma_mechanized = { x = 1 y = 1 }
+		ma_mechanized = { x = 1 y = 2 }
+		ma_mechanized = { x = 1 y = 3 }
+		ma_sp_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_air_defense_co = { x = 0 y = 2 }
+		ma_logistics = { x = 0 y = 3 }
+		ma_aviation = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "海兵師団"
+	regiments = {
+		ma_marines = { x = 0 y = 0 }
+		ma_marines = { x = 0 y = 1 }
+		ma_marines = { x = 0 y = 2 }
+		ma_marines = { x = 1 y = 0 }
+		ma_marines = { x = 1 y = 1 }
+		ma_marines = { x = 1 y = 2 }
+		ma_field_artillery_bn = { x = 2 y = 0 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_logistics = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "空挺師団"
+	regiments = {
+		ma_airborne = { x = 0 y = 0 }
+		ma_airborne = { x = 0 y = 1 }
+		ma_airborne = { x = 0 y = 2 }
+		ma_airborne = { x = 1 y = 0 }
+		ma_airborne = { x = 1 y = 1 }
+		ma_airborne = { x = 1 y = 2 }
+	}
+	support = {
+		ma_engineer = { x = 0 y = 0 }
+		ma_recon = { x = 0 y = 1 }
+		ma_aviation = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "特殊部隊群"
+	regiments = {
+		ma_special_forces = { x = 0 y = 0 }
+		ma_special_forces = { x = 0 y = 1 }
+		ma_special_forces = { x = 1 y = 0 }
+		ma_special_forces = { x = 1 y = 1 }
+	}
+	support = {
+		ma_recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = { name = "第1歩兵師団" location = 6380 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2歩兵師団" location = 301 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第3歩兵師団" location = 350 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第4歩兵師団" location = 366 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第5歩兵師団" location = 401 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第6歩兵師団" location = 3259 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第7歩兵師団" location = 3290 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第8歩兵師団" location = 3327 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第9歩兵師団" location = 3358 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第10歩兵師団" location = 3391 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第11歩兵師団" location = 6283 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第12歩兵師団" location = 6290 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第13歩兵師団" location = 6348 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第14歩兵師団" location = 6414 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第15歩兵師団" location = 9235 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第16歩兵師団" location = 9282 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第17歩兵師団" location = 9302 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第18歩兵師団" location = 9348 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第19歩兵師団" location = 9378 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第20歩兵師団" location = 9395 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第21歩兵師団" location = 11217 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第22歩兵師団" location = 11236 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1機甲師団" location = 11268 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2機甲師団" location = 11282 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第3機甲師団" location = 11330 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第4機甲師団" location = 105 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第5機甲師団" location = 198 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第6機甲師団" location = 3147 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第7機甲師団" location = 6040 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第8機甲師団" location = 6192 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1海兵師団" location = 9205 division_template = "海兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2海兵師団" location = 10207 division_template = "海兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1空挺師団" location = 11047 division_template = "空挺師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2空挺師団" location = 11119 division_template = "空挺師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第3空挺師団" location = 12530 division_template = "空挺師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第4空挺師団" location = 96 division_template = "空挺師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第1特殊部隊群" location = 1729 division_template = "特殊部隊群" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "第2特殊部隊群" location = 1757 division_template = "特殊部隊群" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	fleet = {
+		name = "第1艦隊"
+		naval_base = 12530
+			task_force = {
+				name = "水上打撃群"
+				location = 12530
+				ship = { name = "空母1" definition = ma_cv equipment = { ma_carrier_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦1" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦2" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦3" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦4" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦5" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦6" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "巡洋艦7" definition = ma_ca equipment = { ma_cruiser_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦1" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦2" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦3" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦4" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦5" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦6" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦7" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦8" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦9" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦10" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦11" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦12" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦13" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦14" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦15" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦16" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "駆逐艦17" definition = ma_dd equipment = { ma_destroyer_2000 = { amount = 1 owner = SOV } } }
+			}
+	}
+	fleet = {
+		name = "第2艦隊"
+		naval_base = 13204
+			task_force = {
+				name = "護衛隊群"
+				location = 13204
+				ship = { name = "フリゲート1" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート2" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート3" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート4" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート5" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート6" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート7" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート8" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート9" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート10" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート11" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート12" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート13" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート14" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート15" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート16" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート17" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート18" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート19" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート20" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート21" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート22" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート23" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート24" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート25" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート26" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート27" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート28" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート29" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート30" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+			}
+			task_force = {
+				name = "護衛隊群2"
+				location = 13204
+				ship = { name = "フリゲート31" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート32" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート33" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート34" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "フリゲート35" definition = ma_ff equipment = { ma_frigate_2000 = { amount = 1 owner = SOV } } }
+			}
+	}
+	fleet = {
+		name = "第3艦隊"
+		naval_base = 957
+			task_force = {
+				name = "潜水艦隊"
+				location = 957
+				ship = { name = "潜水艦1" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦2" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦3" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦4" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦5" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦6" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦7" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦8" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦9" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦10" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦11" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦12" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦13" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦14" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦15" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦16" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦17" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦18" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦19" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦20" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦21" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦22" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦23" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦24" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦25" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦26" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦27" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦28" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦29" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦30" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+			}
+			task_force = {
+				name = "潜水艦隊2"
+				location = 957
+				ship = { name = "潜水艦31" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦32" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦33" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦34" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦35" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦36" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦37" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦38" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦39" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦40" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦41" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦42" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦43" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦44" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦45" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦46" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦47" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦48" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦49" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+				ship = { name = "潜水艦50" definition = ma_ss equipment = { ma_submarine_2000 = { amount = 1 owner = SOV } } }
+			}
+	}
+}
+
+air_wings = {
+	219 = {
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+		ma_bomber_2000 = { owner = "SOV" amount = 100 }
+	}
+	655 = {
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+		ma_bomber_2000 = { owner = "SOV" amount = 100 }
+	}
+	408 = {
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_fighter_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+		ma_cas_2000 = { owner = "SOV" amount = 100 }
+	}
+}
+
+instant_effect = {
+	# 艦上機・輸送機と、航空基地のある州がない国の航空機は、備蓄に入れる
+	add_equipment_to_stockpile = { type = ma_transport_plane_2000 amount = 300 producer = SOV }
+	add_equipment_to_stockpile = { type = ma_carrier_fighter_2000 amount = 24 producer = SOV }
+}

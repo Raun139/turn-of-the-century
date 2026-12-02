@@ -1,0 +1,12 @@
+#####################################################################
+# Millennium Age - election hook
+#####################################################################
+
+on_actions = {
+	# fired by the engine when a country's election term ends
+	on_new_term_election = {
+		random_events = {
+			100 = ma_election.1
+		}
+	}
+}

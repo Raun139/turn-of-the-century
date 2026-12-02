@@ -1,0 +1,84 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+ma_modern_land_warfare = {
+	folder = land
+	name = ma_modern_land_warfare
+	description = ma_modern_land_warfare_desc
+	icon = GFX_doctrine_mobile_warfare_medium
+	available = { always = yes }
+
+	xp_cost = 100
+	xp_type = army
+
+	ai_will_do = { base = 1 }
+
+	tracks = {
+		ma_land_track
+	}
+
+	# 効果
+	planning_speed = 0.10
+	category_army = { max_organisation = 5 }
+	enable_tactic = tactic_unexpected_thrust
+	enable_tactic = tactic_delay
+	enable_tactic = tactic_overwhelming_fire
+
+	milestones = {
+		{
+			land_reinforce_rate = 0.02
+			category_army = { breakthrough = 0.05 }
+		}
+	}
+}
+
+ma_modern_naval_warfare = {
+	folder = naval
+	name = ma_modern_naval_warfare
+	description = ma_modern_naval_warfare_desc
+	icon = GFX_doctrine_fleet_in_being_medium
+	available = { always = yes }
+
+	xp_cost = 100
+	xp_type = navy
+
+	ai_will_do = { base = 1 }
+
+	tracks = {
+		ma_naval_track
+	}
+
+	# 効果
+	naval_coordination = 0.10
+	navy_org_factor = 0.05
+
+	milestones = {
+		{
+			positioning = 0.05
+		}
+	}
+}
+
+ma_modern_air_warfare = {
+	folder = air
+	name = ma_modern_air_warfare
+	description = ma_modern_air_warfare_desc
+	icon = GFX_doctrine_strategic_destruction_medium
+	available = { always = yes }
+
+	xp_cost = 100
+	xp_type = air
+
+	ai_will_do = { base = 1 }
+
+	tracks = {
+		ma_air_track
+	}
+
+	# 効果
+	air_mission_efficiency = 0.05
+
+	milestones = {
+		{
+			air_superiority_efficiency = 0.05
+		}
+	}
+}

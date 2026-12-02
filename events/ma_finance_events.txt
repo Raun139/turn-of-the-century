@@ -1,0 +1,29 @@
+add_namespace = ma_finance
+
+# 頭脳流出
+country_event = {
+	id = ma_finance.1
+	title = ma_finance.1.t
+	desc = ma_finance.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_finance.1.a
+		add_timed_idea = { idea = ma_brain_drain days = 730 }
+		custom_effect_tooltip = ma_finance_growth_penalty_tt
+	}
+}
+
+# 資本流出
+country_event = {
+	id = ma_finance.2
+	title = ma_finance.2.t
+	desc = ma_finance.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_finance.2.a
+		add_timed_idea = { idea = ma_capital_flight days = 730 }
+		custom_effect_tooltip = ma_finance_growth_penalty_tt
+	}
+}

@@ -1,0 +1,33 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+ma_land_track = {
+	name = ma_land_track
+	background = "GFX_grand_battleplan_bg"
+	icon = "GFX_doctrine_milestone_infantry_land"
+	icon_frame = "GFX_doctrine_decor_land"
+	mastery = {
+		multiplier = 1.0
+		categories = { category_army }
+	}
+}
+
+ma_naval_track = {
+	name = ma_naval_track
+	background = "GFX_fleet_in_being_bg"
+	icon = "GFX_doctrine_milestone_ships_naval"
+	icon_frame = "GFX_doctrine_decor_naval"
+	mastery = {
+		multiplier = 2.0
+		equipment = { capital_ship screen_ship submarine carrier }
+	}
+}
+
+ma_air_track = {
+	name = ma_air_track
+	background = "GFX_air_superiority_bg"
+	icon = "GFX_doctrine_milestone_fighter_air"
+	icon_frame = "GFX_doctrine_decor_air"
+	mastery = {
+		multiplier = 8.0
+		equipment = { fighter interceptor cas naval_bomber strategic_bomber }
+	}
+}

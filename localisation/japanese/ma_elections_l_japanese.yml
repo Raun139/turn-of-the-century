@@ -1,0 +1,7 @@
+﻿l_japanese:
+ ma_election.2.t:0 "選挙で政権交代"
+ ma_election.2.d:0 "[Root.GetNameDefCap]で選挙が行われ、[Root.GetRulingParty]が勝利した。新しい政権が発足する。"
+ ma_election.2.a:0 "新政権の発足だ"
+ ma_election.3.t:0 "現政権が続投"
+ ma_election.3.d:0 "[Root.GetNameDefCap]で選挙が行われ、与党の[Root.GetRulingParty]が政権を維持した。"
+ ma_election.3.a:0 "引き続き国を導こう"

@@ -1,0 +1,124 @@
+#####################################################################
+# Millennium Age - Elections
+# Called from on_new_term_election (ma_election_on_actions.txt).
+# The most popular ideology takes power. Authoritarian / Islamist
+# governments hold managed elections and keep power.
+#####################################################################
+
+add_namespace = ma_election
+
+# Election (hidden): decide the winner
+country_event = {
+	id = ma_election.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		set_temp_variable = { ma_best = party_popularity@conservative }
+		set_temp_variable = { ma_win = 1 }
+		set_temp_variable = { ma_pop = party_popularity@liberal }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 2 }
+		}
+		set_temp_variable = { ma_pop = party_popularity@social_democrat }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 3 }
+		}
+		set_temp_variable = { ma_pop = party_popularity@nationalist }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 4 }
+		}
+		set_temp_variable = { ma_pop = party_popularity@communist }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 5 }
+		}
+		set_temp_variable = { ma_pop = party_popularity@islamist }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 6 }
+		}
+		set_temp_variable = { ma_pop = party_popularity@authoritarian }
+		if = {
+			limit = { check_variable = { ma_pop > ma_best } }
+			set_temp_variable = { ma_best = ma_pop }
+			set_temp_variable = { ma_win = 7 }
+		}
+
+		if = {
+			# managed elections: authoritarian / islamist rulers stay in power
+			limit = { OR = { has_government = authoritarian has_government = islamist } }
+			country_event = { id = ma_election.3 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 1 } NOT = { has_government = conservative } }
+			set_politics = { ruling_party = conservative }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 2 } NOT = { has_government = liberal } }
+			set_politics = { ruling_party = liberal }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 3 } NOT = { has_government = social_democrat } }
+			set_politics = { ruling_party = social_democrat }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 4 } NOT = { has_government = nationalist } }
+			set_politics = { ruling_party = nationalist }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 5 } NOT = { has_government = communist } }
+			set_politics = { ruling_party = communist }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 6 } NOT = { has_government = islamist } }
+			set_politics = { ruling_party = islamist elections_allowed = no }
+			country_event = { id = ma_election.2 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_win = 7 } NOT = { has_government = authoritarian } }
+			set_politics = { ruling_party = authoritarian elections_allowed = no }
+			country_event = { id = ma_election.2 }
+		}
+		else = {
+			country_event = { id = ma_election.3 }
+		}
+	}
+}
+
+# Change of government
+country_event = {
+	id = ma_election.2
+	title = ma_election.2.t
+	desc = ma_election.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_election.2.a
+	}
+}
+
+# Incumbent government stays
+country_event = {
+	id = ma_election.3
+	title = ma_election.3.t
+	desc = ma_election.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_election.3.a
+	}
+}

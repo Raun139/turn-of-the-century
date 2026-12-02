@@ -1,0 +1,8 @@
+﻿l_english:
+ MA_PARTY_ROW_conservative:0 "[MA_PartyName_conservative] ([?party_popularity@conservative|%0])"
+ MA_PARTY_ROW_liberal:0 "[MA_PartyName_liberal] ([?party_popularity@liberal|%0])"
+ MA_PARTY_ROW_social_democrat:0 "[MA_PartyName_social_democrat] ([?party_popularity@social_democrat|%0])"
+ MA_PARTY_ROW_nationalist:0 "[MA_PartyName_nationalist] ([?party_popularity@nationalist|%0])"
+ MA_PARTY_ROW_communist:0 "[MA_PartyName_communist] ([?party_popularity@communist|%0])"
+ MA_PARTY_ROW_islamist:0 "[MA_PartyName_islamist] ([?party_popularity@islamist|%0])"
+ MA_PARTY_ROW_authoritarian:0 "[MA_PartyName_authoritarian] ([?party_popularity@authoritarian|%0])"

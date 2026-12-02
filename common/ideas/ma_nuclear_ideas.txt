@@ -1,0 +1,19 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+ideas = {
+	country = {
+		# 核保有国
+		ma_nuclear_deterrent = {
+			removal_cost = -1
+			modifier = {
+				enemy_justify_war_goal_time = 2.0
+			}
+		}
+		# イスラエル：核の保有を公式には認めない「曖昧政策」。効果は核抑止と同じ
+		ma_nuclear_ambiguity = {
+			removal_cost = -1
+			modifier = {
+				enemy_justify_war_goal_time = 2.0
+			}
+		}
+	}
+}

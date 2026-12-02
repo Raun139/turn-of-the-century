@@ -1,0 +1,112 @@
+# Millennium Age: order of the politics-view party list (most popular first)
+# result: country array ma_party_order (ideology ids 1-7)
+# rank of each ideology = number of ideologies that are more popular
+# (ties: the one defined earlier comes first). '>=' is not supported, so NOT + '>' is used.
+ma_update_party_order = {
+	set_temp_variable = { ma_pop_1 = party_popularity@conservative }
+	set_temp_variable = { ma_pop_2 = party_popularity@liberal }
+	set_temp_variable = { ma_pop_3 = party_popularity@social_democrat }
+	set_temp_variable = { ma_pop_4 = party_popularity@nationalist }
+	set_temp_variable = { ma_pop_5 = party_popularity@communist }
+	set_temp_variable = { ma_pop_6 = party_popularity@islamist }
+	set_temp_variable = { ma_pop_7 = party_popularity@authoritarian }
+	set_temp_variable = { ma_rank_1 = 0 }
+	set_temp_variable = { ma_rank_2 = 0 }
+	set_temp_variable = { ma_rank_3 = 0 }
+	set_temp_variable = { ma_rank_4 = 0 }
+	set_temp_variable = { ma_rank_5 = 0 }
+	set_temp_variable = { ma_rank_6 = 0 }
+	set_temp_variable = { ma_rank_7 = 0 }
+	if = { limit = { check_variable = { ma_pop_2 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { check_variable = { ma_pop_3 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { check_variable = { ma_pop_4 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { check_variable = { ma_pop_5 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { check_variable = { ma_pop_6 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_1 } } add_to_temp_variable = { ma_rank_1 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_2 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { check_variable = { ma_pop_3 > ma_pop_2 } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { check_variable = { ma_pop_4 > ma_pop_2 } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { check_variable = { ma_pop_5 > ma_pop_2 } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { check_variable = { ma_pop_6 > ma_pop_2 } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_2 } } add_to_temp_variable = { ma_rank_2 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_3 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_3 > ma_pop_2 } } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { check_variable = { ma_pop_4 > ma_pop_3 } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { check_variable = { ma_pop_5 > ma_pop_3 } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { check_variable = { ma_pop_6 > ma_pop_3 } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_3 } } add_to_temp_variable = { ma_rank_3 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_4 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_4 > ma_pop_2 } } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_4 > ma_pop_3 } } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { check_variable = { ma_pop_5 > ma_pop_4 } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { check_variable = { ma_pop_6 > ma_pop_4 } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_4 } } add_to_temp_variable = { ma_rank_4 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_5 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_5 > ma_pop_2 } } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_5 > ma_pop_3 } } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_5 > ma_pop_4 } } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { check_variable = { ma_pop_6 > ma_pop_5 } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_5 } } add_to_temp_variable = { ma_rank_5 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_6 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_6 > ma_pop_2 } } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_6 > ma_pop_3 } } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_6 > ma_pop_4 } } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_6 > ma_pop_5 } } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { check_variable = { ma_pop_7 > ma_pop_6 } } add_to_temp_variable = { ma_rank_6 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_1 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_2 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_3 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_4 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_5 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	if = { limit = { NOT = { check_variable = { ma_pop_7 > ma_pop_6 } } } add_to_temp_variable = { ma_rank_7 = 1 } }
+	clear_array = ma_party_order
+	if = { limit = { check_variable = { ma_rank_1 = 0 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 0 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 0 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 0 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 0 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 0 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 0 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 1 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 1 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 1 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 1 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 1 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 1 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 1 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 2 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 2 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 2 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 2 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 2 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 2 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 2 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 3 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 3 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 3 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 3 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 3 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 3 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 3 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 4 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 4 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 4 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 4 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 4 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 4 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 4 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 5 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 5 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 5 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 5 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 5 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 5 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 5 } } add_to_array = { ma_party_order = 7 } }
+	if = { limit = { check_variable = { ma_rank_1 = 6 } } add_to_array = { ma_party_order = 1 } }
+	if = { limit = { check_variable = { ma_rank_2 = 6 } } add_to_array = { ma_party_order = 2 } }
+	if = { limit = { check_variable = { ma_rank_3 = 6 } } add_to_array = { ma_party_order = 3 } }
+	if = { limit = { check_variable = { ma_rank_4 = 6 } } add_to_array = { ma_party_order = 4 } }
+	if = { limit = { check_variable = { ma_rank_5 = 6 } } add_to_array = { ma_party_order = 5 } }
+	if = { limit = { check_variable = { ma_rank_6 = 6 } } add_to_array = { ma_party_order = 6 } }
+	if = { limit = { check_variable = { ma_rank_7 = 6 } } add_to_array = { ma_party_order = 7 } }
+}

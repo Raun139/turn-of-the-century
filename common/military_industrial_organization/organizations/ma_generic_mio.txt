@@ -1,0 +1,506 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+# 汎用の軍事産業組織。国固有のものは後から追加する
+
+ma_small_arms_mio = {
+	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
+	allowed = { always = yes }
+
+	equipment_type = { ma_small_arms ma_support_equipment }
+	research_categories = { ma_cat_small_arms }
+
+	initial_trait = {
+		name = ma_small_arms_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_small_arms_mio_a
+		name = ma_small_arms_mio_a
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x = 0 y = 0 }
+		equipment_bonus = { soft_attack = 0.05 }
+	}
+	trait = {
+		token = ma_small_arms_mio_b
+		name = ma_small_arms_mio_b
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 2 y = 0 }
+		equipment_bonus = { defense = 0.05 }
+	}
+	trait = {
+		token = ma_small_arms_mio_efficiency
+		name = ma_small_arms_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_small_arms_mio_a ma_small_arms_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_small_arms_mio_c
+		name = ma_small_arms_mio_c
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 0 y = 2 }
+		any_parent = { ma_small_arms_mio_efficiency }
+		equipment_bonus = { ap_attack = 0.1 }
+	}
+	trait = {
+		token = ma_small_arms_mio_cost
+		name = ma_small_arms_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_small_arms_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_small_arms_mio_mass
+		name = ma_small_arms_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_small_arms_mio_c ma_small_arms_mio_cost }
+		mutually_exclusive = { ma_small_arms_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_small_arms_mio_quality
+		name = ma_small_arms_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_small_arms_mio_c ma_small_arms_mio_cost }
+		mutually_exclusive = { ma_small_arms_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.05
+		}
+	}
+}
+
+ma_armor_mio = {
+	icon = GFX_idea_generic_tank_manufacturer_1
+	allowed = { always = yes }
+
+	equipment_type = { ma_light_tank ma_medium_tank ma_heavy_tank ma_ifv ma_vehicle }
+	research_categories = { ma_cat_armored_vehicles }
+
+	initial_trait = {
+		name = ma_armor_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_armor_mio_a
+		name = ma_armor_mio_a
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 0 y = 0 }
+		equipment_bonus = { armor_value = 0.05 }
+	}
+	trait = {
+		token = ma_armor_mio_b
+		name = ma_armor_mio_b
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 2 y = 0 }
+		equipment_bonus = { maximum_speed = 0.05 }
+	}
+	trait = {
+		token = ma_armor_mio_efficiency
+		name = ma_armor_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_armor_mio_a ma_armor_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_armor_mio_c
+		name = ma_armor_mio_c
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 0 y = 2 }
+		any_parent = { ma_armor_mio_efficiency }
+		equipment_bonus = { hard_attack = 0.1 }
+	}
+	trait = {
+		token = ma_armor_mio_cost
+		name = ma_armor_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_armor_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_armor_mio_mass
+		name = ma_armor_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_armor_mio_c ma_armor_mio_cost }
+		mutually_exclusive = { ma_armor_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_armor_mio_quality
+		name = ma_armor_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_armor_mio_c ma_armor_mio_cost }
+		mutually_exclusive = { ma_armor_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+			armor_value = 0.05
+		}
+	}
+}
+
+ma_artillery_mio = {
+	icon = GFX_idea_generic_artillery_manufacturer_2
+	allowed = { always = yes }
+
+	equipment_type = { ma_field_artillery ma_sp_artillery ma_air_defense }
+	research_categories = { ma_cat_artillery }
+
+	initial_trait = {
+		name = ma_artillery_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_artillery_mio_a
+		name = ma_artillery_mio_a
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x = 0 y = 0 }
+		equipment_bonus = { soft_attack = 0.05 }
+	}
+	trait = {
+		token = ma_artillery_mio_b
+		name = ma_artillery_mio_b
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 2 y = 0 }
+		equipment_bonus = { breakthrough = 0.05 }
+	}
+	trait = {
+		token = ma_artillery_mio_efficiency
+		name = ma_artillery_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_artillery_mio_a ma_artillery_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_artillery_mio_c
+		name = ma_artillery_mio_c
+		icon = GFX_generic_mio_trait_icon_anti_air_attack
+		position = { x = 0 y = 2 }
+		any_parent = { ma_artillery_mio_efficiency }
+		equipment_bonus = { air_attack = 0.1 }
+	}
+	trait = {
+		token = ma_artillery_mio_cost
+		name = ma_artillery_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_artillery_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_artillery_mio_mass
+		name = ma_artillery_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_artillery_mio_c ma_artillery_mio_cost }
+		mutually_exclusive = { ma_artillery_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_artillery_mio_quality
+		name = ma_artillery_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_artillery_mio_c ma_artillery_mio_cost }
+		mutually_exclusive = { ma_artillery_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.05
+		}
+	}
+}
+
+ma_aircraft_mio = {
+	icon = GFX_idea_generic_air_manufacturer_1
+	allowed = { always = yes }
+
+	equipment_type = { ma_fighter ma_cas ma_bomber ma_transport_plane ma_helicopter }
+	research_categories = { ma_cat_land_aircraft ma_cat_rotorcraft }
+
+	initial_trait = {
+		name = ma_aircraft_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_aircraft_mio_a
+		name = ma_aircraft_mio_a
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 0 y = 0 }
+		equipment_bonus = { air_agility = 0.05 }
+	}
+	trait = {
+		token = ma_aircraft_mio_b
+		name = ma_aircraft_mio_b
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x = 2 y = 0 }
+		equipment_bonus = { air_range = 0.1 }
+	}
+	trait = {
+		token = ma_aircraft_mio_efficiency
+		name = ma_aircraft_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_aircraft_mio_a ma_aircraft_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_aircraft_mio_c
+		name = ma_aircraft_mio_c
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 0 y = 2 }
+		any_parent = { ma_aircraft_mio_efficiency }
+		equipment_bonus = { air_attack = 0.1 }
+	}
+	trait = {
+		token = ma_aircraft_mio_cost
+		name = ma_aircraft_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_aircraft_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_aircraft_mio_mass
+		name = ma_aircraft_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_aircraft_mio_c ma_aircraft_mio_cost }
+		mutually_exclusive = { ma_aircraft_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_aircraft_mio_quality
+		name = ma_aircraft_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_aircraft_mio_c ma_aircraft_mio_cost }
+		mutually_exclusive = { ma_aircraft_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+			air_agility = 0.05
+		}
+	}
+}
+
+ma_naval_aircraft_mio = {
+	icon = GFX_idea_generic_air_manufacturer_3
+	allowed = { always = yes }
+
+	equipment_type = { ma_carrier_fighter ma_carrier_attack }
+	research_categories = { ma_cat_carrier_aircraft }
+
+	initial_trait = {
+		name = ma_naval_aircraft_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_naval_aircraft_mio_a
+		name = ma_naval_aircraft_mio_a
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 0 y = 0 }
+		equipment_bonus = { reliability = 0.05 }
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_b
+		name = ma_naval_aircraft_mio_b
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 2 y = 0 }
+		equipment_bonus = { air_agility = 0.05 }
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_efficiency
+		name = ma_naval_aircraft_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_naval_aircraft_mio_a ma_naval_aircraft_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_c
+		name = ma_naval_aircraft_mio_c
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+		position = { x = 0 y = 2 }
+		any_parent = { ma_naval_aircraft_mio_efficiency }
+		equipment_bonus = { naval_strike_attack = 0.1 }
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_cost
+		name = ma_naval_aircraft_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_naval_aircraft_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_mass
+		name = ma_naval_aircraft_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_naval_aircraft_mio_c ma_naval_aircraft_mio_cost }
+		mutually_exclusive = { ma_naval_aircraft_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_naval_aircraft_mio_quality
+		name = ma_naval_aircraft_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_naval_aircraft_mio_c ma_naval_aircraft_mio_cost }
+		mutually_exclusive = { ma_naval_aircraft_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+		}
+	}
+}
+
+ma_shipyard_mio = {
+	icon = GFX_idea_generic_naval_manufacturer_1
+	allowed = { always = yes }
+
+	equipment_type = { ma_carrier ma_cruiser ma_destroyer ma_frigate ma_submarine }
+	research_categories = { ma_cat_large_surface ma_cat_small_surface ma_cat_submarine }
+
+	initial_trait = {
+		name = ma_shipyard_mio_initial
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ma_shipyard_mio_a
+		name = ma_shipyard_mio_a
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 0 y = 0 }
+		equipment_bonus = { naval_speed = 0.05 }
+	}
+	trait = {
+		token = ma_shipyard_mio_b
+		name = ma_shipyard_mio_b
+		icon = GFX_generic_mio_trait_icon_surface_detection
+		position = { x = 2 y = 0 }
+		equipment_bonus = { surface_detection = 0.1 }
+	}
+	trait = {
+		token = ma_shipyard_mio_efficiency
+		name = ma_shipyard_mio_efficiency
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 1 y = 1 }
+		all_parents = { ma_shipyard_mio_a ma_shipyard_mio_b }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+	trait = {
+		token = ma_shipyard_mio_c
+		name = ma_shipyard_mio_c
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x = 0 y = 2 }
+		any_parent = { ma_shipyard_mio_efficiency }
+		equipment_bonus = { naval_range = 0.1 }
+	}
+	trait = {
+		token = ma_shipyard_mio_cost
+		name = ma_shipyard_mio_cost
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+		any_parent = { ma_shipyard_mio_efficiency }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_shipyard_mio_mass
+		name = ma_shipyard_mio_mass
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 0 y = 3 }
+		any_parent = { ma_shipyard_mio_c ma_shipyard_mio_cost }
+		mutually_exclusive = { ma_shipyard_mio_quality }
+		production_bonus = {
+			production_capacity_factor = 0.10
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = ma_shipyard_mio_quality
+		name = ma_shipyard_mio_quality
+		icon = GFX_generic_mio_trait_icon_reliability
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+		any_parent = { ma_shipyard_mio_c ma_shipyard_mio_cost }
+		mutually_exclusive = { ma_shipyard_mio_mass }
+		equipment_bonus = {
+			reliability = 0.05
+			naval_speed = 0.05
+		}
+	}
+}
+

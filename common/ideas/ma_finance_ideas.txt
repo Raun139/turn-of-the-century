@@ -1,0 +1,27 @@
+# 財政イベントで付く期限付きナショナルスピリット
+# picture は未設定（必要ならバニラまたは自作の GFX_idea_* を指定）
+ideas = {
+	country = {
+		# 頭脳流出: 研究速度 -5%、生産性成長率 -1%（成長率はスクリプト側で処理）
+		ma_brain_drain = {
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = -0.05
+			}
+		}
+		# デフレ不況（日本の開始時など）: 生産性成長率 -1%（スクリプト側で処理）
+		ma_deflation_recession = {
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.02
+			}
+		}
+		# 資本流出: 建設速度 -10%、生産性成長率 -1%（成長率はスクリプト側で処理）
+		ma_capital_flight = {
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.10
+			}
+		}
+	}
+}

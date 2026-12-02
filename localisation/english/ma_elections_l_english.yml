@@ -1,0 +1,7 @@
+﻿l_english:
+ ma_election.2.t:0 "Change of Government"
+ ma_election.2.d:0 "Elections have been held in [Root.GetNameDef], and [Root.GetRulingParty] has emerged victorious. A new government takes office."
+ ma_election.2.a:0 "A new government begins."
+ ma_election.3.t:0 "Government Retains Power"
+ ma_election.3.d:0 "Elections have been held in [Root.GetNameDef], and the ruling [Root.GetRulingParty] has retained power."
+ ma_election.3.a:0 "We continue to lead the nation."

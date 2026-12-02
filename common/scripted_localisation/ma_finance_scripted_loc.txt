@@ -1,0 +1,141 @@
+# 金額の表示: 1兆ドル以上は「兆ドル」、それ未満は「億ドル」（英語は trillion / billion）
+defined_text = {
+	name = ma_fin_amt_gdp
+	text = {
+		trigger = { check_variable = { ma_gdp > 999.99 } }
+		localization_key = MA_FIN_AMT_GDP_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_GDP_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_productivity
+	text = {
+		trigger = { check_variable = { ma_productivity > 999.99 } }
+		localization_key = MA_FIN_AMT_PRODUCTIVITY_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_PRODUCTIVITY_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_rev_personal
+	text = {
+		trigger = { check_variable = { ma_rev_personal > 999.99 } }
+		localization_key = MA_FIN_AMT_REV_PERSONAL_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_REV_PERSONAL_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_rev_corporate
+	text = {
+		trigger = { check_variable = { ma_rev_corporate > 999.99 } }
+		localization_key = MA_FIN_AMT_REV_CORPORATE_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_REV_CORPORATE_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_revenue
+	text = {
+		trigger = { check_variable = { ma_revenue > 999.99 } }
+		localization_key = MA_FIN_AMT_REVENUE_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_REVENUE_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_interest
+	text = {
+		trigger = { check_variable = { ma_interest > 999.99 } }
+		localization_key = MA_FIN_AMT_INTEREST_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_INTEREST_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_expenditure
+	text = {
+		trigger = { check_variable = { ma_expenditure > 999.99 } }
+		localization_key = MA_FIN_AMT_EXPENDITURE_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_EXPENDITURE_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_balance
+	text = {
+		trigger = { OR = { check_variable = { ma_balance > 999.99 } check_variable = { ma_balance < -999.99 } } }
+		localization_key = MA_FIN_AMT_BALANCE_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_BALANCE_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_debt
+	text = {
+		trigger = { check_variable = { ma_debt > 999.99 } }
+		localization_key = MA_FIN_AMT_DEBT_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_DEBT_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_admin_spend
+	text = {
+		trigger = { check_variable = { ma_admin_spend > 999.99 } }
+		localization_key = MA_FIN_AMT_ADMIN_SPEND_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_ADMIN_SPEND_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_defense_spend
+	text = {
+		trigger = { check_variable = { ma_defense_spend > 999.99 } }
+		localization_key = MA_FIN_AMT_DEFENSE_SPEND_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_DEFENSE_SPEND_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_education_spend
+	text = {
+		trigger = { check_variable = { ma_education_spend > 999.99 } }
+		localization_key = MA_FIN_AMT_EDUCATION_SPEND_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_EDUCATION_SPEND_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_health_spend
+	text = {
+		trigger = { check_variable = { ma_health_spend > 999.99 } }
+		localization_key = MA_FIN_AMT_HEALTH_SPEND_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_HEALTH_SPEND_B
+	}
+}
+defined_text = {
+	name = ma_fin_amt_social_spend
+	text = {
+		trigger = { check_variable = { ma_social_spend > 999.99 } }
+		localization_key = MA_FIN_AMT_SOCIAL_SPEND_T
+	}
+	text = {
+		localization_key = MA_FIN_AMT_SOCIAL_SPEND_B
+	}
+}

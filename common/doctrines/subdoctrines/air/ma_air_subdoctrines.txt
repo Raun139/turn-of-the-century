@@ -1,0 +1,32 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+ma_air_dominance = {
+	track = ma_air_track
+	name = ma_air_dominance
+	description = ma_air_dominance_desc
+	icon = GFX_doctrine_strategic_destruction_medium
+
+	xp_cost = 50
+	xp_type = air
+
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	# 効果
+	air_accidents_factor = -0.10
+
+	rewards = {
+		airborne_early_warning = {
+			air_superiority_efficiency = 0.10
+		}
+		precision_guided_munitions = {
+			air_cas_efficiency = 0.10
+		}
+		strategic_strike = {
+			air_strategic_bomber_bombing_factor = 0.10
+		}
+		pilot_training = {
+			air_ace_generation_chance_factor = 0.10
+			experience_gain_air_factor = 0.10
+		}
+	}
+}

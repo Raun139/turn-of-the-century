@@ -1,0 +1,58 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+sub_units = {
+	ma_cv = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 10
+		active = no
+		type = { carrier }
+		need = { ma_carrier = 1 }
+		max_organisation = 40
+		supply_consumption = 0.8
+		hit_profile_mult = 1.0
+	}
+	ma_ca = {
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		priority = 6
+		active = no
+		type = { capital_ship }
+		need = { ma_cruiser = 1 }
+		max_organisation = 40
+		supply_consumption = 0.3
+		hit_profile_mult = 1.0
+	}
+	ma_dd = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 3
+		active = no
+		type = { screen_ship }
+		need = { ma_destroyer = 1 }
+		max_organisation = 35
+		supply_consumption = 0.06
+		hit_profile_mult = 1.0
+	}
+	ma_ff = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 2
+		active = no
+		type = { screen_ship }
+		need = { ma_frigate = 1 }
+		max_organisation = 30
+		supply_consumption = 0.04
+		hit_profile_mult = 1.0
+	}
+	ma_ss = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 1
+		active = no
+		type = { submarine }
+		need = { ma_submarine = 1 }
+		max_organisation = 30
+		supply_consumption = 0.04
+		hit_profile_mult = 1.0
+	}
+}

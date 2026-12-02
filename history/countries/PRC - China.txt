@@ -6,15 +6,84 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
-	ruling_party = communism
+	ruling_party = communist
 	last_election = "1996.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 10
-	communism = 70
-	fascism = 5
-	neutrality = 15
+	conservative = 2
+	liberal = 3
+	social_democrat = 2
+	nationalist = 3
+	communist = 75
+	islamist = 0
+	authoritarian = 15
 }
+
+# 国家財政（Millennium Age 財政システム。おおよその値）
+set_variable = { ma_gdp_start = 1210 }
+set_variable = { ma_personal_tax = 0.21 }
+set_variable = { ma_corporate_tax = 0.33 }
+set_variable = { ma_admin_ratio = 0.06 }
+set_variable = { ma_defense_ratio = 0.015 }
+set_variable = { ma_education_ratio = 0.03 }
+set_variable = { ma_health_ratio = 0.02 }
+set_variable = { ma_social_ratio = 0.03 }
+set_variable = { ma_debt_ratio_start = 0.2 }
+set_variable = { ma_interest_base = 0.03 }
+set_variable = { ma_education_start = 40 }
+
+# >>> ma_military（自動生成：tools/military_gen/apply_history.py）
+oob = "PRC_2000"
+set_technology = {
+	ma_tech_small_arms_1990 = 1
+	ma_tech_small_arms_1995 = 1
+	ma_tech_small_arms_2000 = 1
+	ma_tech_support_equipment = 1
+	ma_tech_vehicle_1990 = 1
+	ma_tech_vehicle_1995 = 1
+	ma_tech_ifv_1990 = 1
+	ma_tech_ifv_1995 = 1
+	ma_tech_light_tank_1990 = 1
+	ma_tech_light_tank_1995 = 1
+	ma_tech_medium_tank_1990 = 1
+	ma_tech_medium_tank_1995 = 1
+	ma_tech_heavy_tank_1990 = 1
+	ma_tech_heavy_tank_1995 = 1
+	ma_tech_field_artillery_1990 = 1
+	ma_tech_field_artillery_1995 = 1
+	ma_tech_sp_artillery_1990 = 1
+	ma_tech_sp_artillery_1995 = 1
+	ma_tech_air_defense_1990 = 1
+	ma_tech_air_defense_1995 = 1
+	ma_tech_helicopter_1990 = 1
+	ma_tech_helicopter_1995 = 1
+	ma_tech_carrier_1990 = 1
+	ma_tech_carrier_1995 = 1
+	ma_tech_cruiser_1990 = 1
+	ma_tech_cruiser_1995 = 1
+	ma_tech_destroyer_1990 = 1
+	ma_tech_destroyer_1995 = 1
+	ma_tech_frigate_1990 = 1
+	ma_tech_frigate_1995 = 1
+	ma_tech_submarine_1990 = 1
+	ma_tech_submarine_1995 = 1
+	ma_tech_fighter_1990 = 1
+	ma_tech_fighter_1995 = 1
+	ma_tech_cas_1990 = 1
+	ma_tech_cas_1995 = 1
+	ma_tech_bomber_1990 = 1
+	ma_tech_bomber_1995 = 1
+	ma_tech_transport_plane_1990 = 1
+	ma_tech_transport_plane_1995 = 1
+	ma_tech_carrier_fighter_1990 = 1
+	ma_tech_carrier_fighter_1995 = 1
+	ma_tech_carrier_attack_1990 = 1
+	ma_tech_carrier_attack_1995 = 1
+	ma_nuclear_weapons = 1
+}
+add_ideas = ma_selective_service
+add_ideas = ma_nuclear_deterrent
+# <<< ma_military

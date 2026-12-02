@@ -1,0 +1,66 @@
+guiTypes = {
+	# Millennium Age: party list of the politics view, sorted by popularity
+	# (the vanilla list cannot be sorted, so it is hidden in countrypoliticsview.gui)
+	containerWindowType = {
+		name = "ma_party_list_window"
+		position = { x = 338 y = 298 }
+		size = { width = 207 height = 84 }
+		clipping = yes
+		verticalScrollbar = "right_vertical_slider"
+		scroll_wheel_factor = 40
+		smooth_scrolling = yes
+		margin = { top = 0 bottom = 0 }
+
+		# transparent background over the whole box: needed for the scrollbar and the mouse wheel
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_tiled_window_transparent"
+		}
+
+		gridBoxType = {
+			name = "ma_party_grid"
+			position = { x = 0 y = 0 }
+			size = { width = 190 height = 80 }
+			slotsize = { width = 190 height = 16 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+	}
+
+	# one row (v = ideology id 1-7)
+	containerWindowType = {
+		name = "ma_party_entry"
+		position = { x = 0 y = 0 }
+		size = { width = 190 height = 16 }
+		clipping = no
+
+		iconType = {
+			name = "ma_lead"
+			position = { x = 0 y = 3 }
+			spriteType = "GFX_leading_pol_party_bg"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ma_colbg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_pol_party_colour_bg"
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ma_party_color"
+			position = { x = 4 y = 4 }
+			spriteType = "GFX_ma_party_colors"
+			alwaystransparent = yes
+		}
+		instantTextboxType = {
+			name = "ma_name"
+			position = { x = 22 y = 2 }
+			font = "hoi_16mbs"
+			text = "[MA_GetPartyRow]"
+			maxWidth = 165
+			maxHeight = 16
+			fixedsize = yes
+			alwaystransparent = yes
+		}
+	}
+}

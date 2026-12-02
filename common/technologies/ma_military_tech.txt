@@ -1,0 +1,3048 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+technologies = {
+	ma_tech_small_arms_1990 = {
+		enable_equipments = { ma_small_arms_1990 }
+		enable_subunits = { ma_infantry ma_airborne ma_marines ma_special_forces }
+		path = { leads_to_tech = ma_tech_small_arms_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = infantry_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_1995 = {
+		enable_equipments = { ma_small_arms_1995 }
+		path = { leads_to_tech = ma_tech_small_arms_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = infantry_folder position = { x = 3 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2000 = {
+		enable_equipments = { ma_small_arms_2000 }
+		path = { leads_to_tech = ma_tech_small_arms_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = infantry_folder position = { x = 6 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2005 = {
+		enable_equipments = { ma_small_arms_2005 }
+		path = { leads_to_tech = ma_tech_small_arms_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = infantry_folder position = { x = 9 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2010 = {
+		enable_equipments = { ma_small_arms_2010 }
+		path = { leads_to_tech = ma_tech_small_arms_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = infantry_folder position = { x = 12 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2015 = {
+		enable_equipments = { ma_small_arms_2015 }
+		path = { leads_to_tech = ma_tech_small_arms_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = infantry_folder position = { x = 15 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2020 = {
+		enable_equipments = { ma_small_arms_2020 }
+		path = { leads_to_tech = ma_tech_small_arms_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = infantry_folder position = { x = 18 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2025 = {
+		enable_equipments = { ma_small_arms_2025 }
+		path = { leads_to_tech = ma_tech_small_arms_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = infantry_folder position = { x = 21 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2030 = {
+		enable_equipments = { ma_small_arms_2030 }
+		path = { leads_to_tech = ma_tech_small_arms_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = infantry_folder position = { x = 24 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2035 = {
+		enable_equipments = { ma_small_arms_2035 }
+		path = { leads_to_tech = ma_tech_small_arms_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = infantry_folder position = { x = 27 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2040 = {
+		enable_equipments = { ma_small_arms_2040 }
+		path = { leads_to_tech = ma_tech_small_arms_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = infantry_folder position = { x = 30 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_small_arms_2045 = {
+		enable_equipments = { ma_small_arms_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = infantry_folder position = { x = 33 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_support_equipment = {
+		enable_equipments = { ma_support_equipment_1 convoy_1 train_equipment_1 }
+		enable_subunits = { ma_engineer }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = infantry_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_small_arms }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_1990 = {
+		enable_equipments = { ma_vehicle_1990 }
+		enable_subunits = { ma_motorized ma_recon ma_logistics }
+		path = { leads_to_tech = ma_tech_vehicle_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = armour_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_1995 = {
+		enable_equipments = { ma_vehicle_1995 }
+		path = { leads_to_tech = ma_tech_vehicle_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2000 = {
+		enable_equipments = { ma_vehicle_2000 }
+		path = { leads_to_tech = ma_tech_vehicle_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2005 = {
+		enable_equipments = { ma_vehicle_2005 }
+		path = { leads_to_tech = ma_tech_vehicle_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = armour_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2010 = {
+		enable_equipments = { ma_vehicle_2010 }
+		path = { leads_to_tech = ma_tech_vehicle_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2015 = {
+		enable_equipments = { ma_vehicle_2015 }
+		path = { leads_to_tech = ma_tech_vehicle_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = armour_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2020 = {
+		enable_equipments = { ma_vehicle_2020 }
+		path = { leads_to_tech = ma_tech_vehicle_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2025 = {
+		enable_equipments = { ma_vehicle_2025 }
+		path = { leads_to_tech = ma_tech_vehicle_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2030 = {
+		enable_equipments = { ma_vehicle_2030 }
+		path = { leads_to_tech = ma_tech_vehicle_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = armour_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2035 = {
+		enable_equipments = { ma_vehicle_2035 }
+		path = { leads_to_tech = ma_tech_vehicle_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = armour_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2040 = {
+		enable_equipments = { ma_vehicle_2040 }
+		path = { leads_to_tech = ma_tech_vehicle_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = armour_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_vehicle_2045 = {
+		enable_equipments = { ma_vehicle_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = armour_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_1990 = {
+		enable_equipments = { ma_ifv_1990 }
+		enable_subunits = { ma_mechanized }
+		path = { leads_to_tech = ma_tech_ifv_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = armour_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_1995 = {
+		enable_equipments = { ma_ifv_1995 }
+		path = { leads_to_tech = ma_tech_ifv_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2000 = {
+		enable_equipments = { ma_ifv_2000 }
+		path = { leads_to_tech = ma_tech_ifv_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2005 = {
+		enable_equipments = { ma_ifv_2005 }
+		path = { leads_to_tech = ma_tech_ifv_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = armour_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2010 = {
+		enable_equipments = { ma_ifv_2010 }
+		path = { leads_to_tech = ma_tech_ifv_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2015 = {
+		enable_equipments = { ma_ifv_2015 }
+		path = { leads_to_tech = ma_tech_ifv_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = armour_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2020 = {
+		enable_equipments = { ma_ifv_2020 }
+		path = { leads_to_tech = ma_tech_ifv_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2025 = {
+		enable_equipments = { ma_ifv_2025 }
+		path = { leads_to_tech = ma_tech_ifv_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2030 = {
+		enable_equipments = { ma_ifv_2030 }
+		path = { leads_to_tech = ma_tech_ifv_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = armour_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2035 = {
+		enable_equipments = { ma_ifv_2035 }
+		path = { leads_to_tech = ma_tech_ifv_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = armour_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2040 = {
+		enable_equipments = { ma_ifv_2040 }
+		path = { leads_to_tech = ma_tech_ifv_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = armour_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_ifv_2045 = {
+		enable_equipments = { ma_ifv_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = armour_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_1990 = {
+		enable_equipments = { ma_light_tank_1990 }
+		enable_subunits = { ma_light_armor }
+		path = { leads_to_tech = ma_tech_light_tank_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = armour_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_1995 = {
+		enable_equipments = { ma_light_tank_1995 }
+		path = { leads_to_tech = ma_tech_light_tank_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2000 = {
+		enable_equipments = { ma_light_tank_2000 }
+		path = { leads_to_tech = ma_tech_light_tank_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2005 = {
+		enable_equipments = { ma_light_tank_2005 }
+		path = { leads_to_tech = ma_tech_light_tank_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = armour_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2010 = {
+		enable_equipments = { ma_light_tank_2010 }
+		path = { leads_to_tech = ma_tech_light_tank_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2015 = {
+		enable_equipments = { ma_light_tank_2015 }
+		path = { leads_to_tech = ma_tech_light_tank_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = armour_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2020 = {
+		enable_equipments = { ma_light_tank_2020 }
+		path = { leads_to_tech = ma_tech_light_tank_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2025 = {
+		enable_equipments = { ma_light_tank_2025 }
+		path = { leads_to_tech = ma_tech_light_tank_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2030 = {
+		enable_equipments = { ma_light_tank_2030 }
+		path = { leads_to_tech = ma_tech_light_tank_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = armour_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2035 = {
+		enable_equipments = { ma_light_tank_2035 }
+		path = { leads_to_tech = ma_tech_light_tank_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = armour_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2040 = {
+		enable_equipments = { ma_light_tank_2040 }
+		path = { leads_to_tech = ma_tech_light_tank_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = armour_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_light_tank_2045 = {
+		enable_equipments = { ma_light_tank_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = armour_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_1990 = {
+		enable_equipments = { ma_medium_tank_1990 }
+		enable_subunits = { ma_medium_armor }
+		path = { leads_to_tech = ma_tech_medium_tank_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = armour_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_1995 = {
+		enable_equipments = { ma_medium_tank_1995 }
+		path = { leads_to_tech = ma_tech_medium_tank_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2000 = {
+		enable_equipments = { ma_medium_tank_2000 }
+		path = { leads_to_tech = ma_tech_medium_tank_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2005 = {
+		enable_equipments = { ma_medium_tank_2005 }
+		path = { leads_to_tech = ma_tech_medium_tank_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = armour_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2010 = {
+		enable_equipments = { ma_medium_tank_2010 }
+		path = { leads_to_tech = ma_tech_medium_tank_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2015 = {
+		enable_equipments = { ma_medium_tank_2015 }
+		path = { leads_to_tech = ma_tech_medium_tank_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = armour_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2020 = {
+		enable_equipments = { ma_medium_tank_2020 }
+		path = { leads_to_tech = ma_tech_medium_tank_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2025 = {
+		enable_equipments = { ma_medium_tank_2025 }
+		path = { leads_to_tech = ma_tech_medium_tank_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2030 = {
+		enable_equipments = { ma_medium_tank_2030 }
+		path = { leads_to_tech = ma_tech_medium_tank_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = armour_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2035 = {
+		enable_equipments = { ma_medium_tank_2035 }
+		path = { leads_to_tech = ma_tech_medium_tank_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = armour_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2040 = {
+		enable_equipments = { ma_medium_tank_2040 }
+		path = { leads_to_tech = ma_tech_medium_tank_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = armour_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_medium_tank_2045 = {
+		enable_equipments = { ma_medium_tank_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = armour_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_1990 = {
+		enable_equipments = { ma_heavy_tank_1990 }
+		enable_subunits = { ma_heavy_armor }
+		path = { leads_to_tech = ma_tech_heavy_tank_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = armour_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_1995 = {
+		enable_equipments = { ma_heavy_tank_1995 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = armour_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2000 = {
+		enable_equipments = { ma_heavy_tank_2000 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = armour_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2005 = {
+		enable_equipments = { ma_heavy_tank_2005 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = armour_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2010 = {
+		enable_equipments = { ma_heavy_tank_2010 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = armour_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2015 = {
+		enable_equipments = { ma_heavy_tank_2015 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = armour_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2020 = {
+		enable_equipments = { ma_heavy_tank_2020 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = armour_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2025 = {
+		enable_equipments = { ma_heavy_tank_2025 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = armour_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2030 = {
+		enable_equipments = { ma_heavy_tank_2030 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = armour_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2035 = {
+		enable_equipments = { ma_heavy_tank_2035 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = armour_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2040 = {
+		enable_equipments = { ma_heavy_tank_2040 }
+		path = { leads_to_tech = ma_tech_heavy_tank_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = armour_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_heavy_tank_2045 = {
+		enable_equipments = { ma_heavy_tank_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = armour_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_armored_vehicles }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_1990 = {
+		enable_equipments = { ma_field_artillery_1990 }
+		enable_subunits = { ma_field_artillery_bn }
+		path = { leads_to_tech = ma_tech_field_artillery_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = artillery_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_1995 = {
+		enable_equipments = { ma_field_artillery_1995 }
+		path = { leads_to_tech = ma_tech_field_artillery_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2000 = {
+		enable_equipments = { ma_field_artillery_2000 }
+		path = { leads_to_tech = ma_tech_field_artillery_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = artillery_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2005 = {
+		enable_equipments = { ma_field_artillery_2005 }
+		path = { leads_to_tech = ma_tech_field_artillery_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2010 = {
+		enable_equipments = { ma_field_artillery_2010 }
+		path = { leads_to_tech = ma_tech_field_artillery_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = artillery_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2015 = {
+		enable_equipments = { ma_field_artillery_2015 }
+		path = { leads_to_tech = ma_tech_field_artillery_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = artillery_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2020 = {
+		enable_equipments = { ma_field_artillery_2020 }
+		path = { leads_to_tech = ma_tech_field_artillery_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2025 = {
+		enable_equipments = { ma_field_artillery_2025 }
+		path = { leads_to_tech = ma_tech_field_artillery_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2030 = {
+		enable_equipments = { ma_field_artillery_2030 }
+		path = { leads_to_tech = ma_tech_field_artillery_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = artillery_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2035 = {
+		enable_equipments = { ma_field_artillery_2035 }
+		path = { leads_to_tech = ma_tech_field_artillery_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = artillery_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2040 = {
+		enable_equipments = { ma_field_artillery_2040 }
+		path = { leads_to_tech = ma_tech_field_artillery_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = artillery_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_field_artillery_2045 = {
+		enable_equipments = { ma_field_artillery_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = artillery_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_1990 = {
+		enable_equipments = { ma_sp_artillery_1990 }
+		enable_subunits = { ma_sp_artillery_bn }
+		path = { leads_to_tech = ma_tech_sp_artillery_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = artillery_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_1995 = {
+		enable_equipments = { ma_sp_artillery_1995 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2000 = {
+		enable_equipments = { ma_sp_artillery_2000 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = artillery_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2005 = {
+		enable_equipments = { ma_sp_artillery_2005 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2010 = {
+		enable_equipments = { ma_sp_artillery_2010 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = artillery_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2015 = {
+		enable_equipments = { ma_sp_artillery_2015 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = artillery_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2020 = {
+		enable_equipments = { ma_sp_artillery_2020 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2025 = {
+		enable_equipments = { ma_sp_artillery_2025 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2030 = {
+		enable_equipments = { ma_sp_artillery_2030 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = artillery_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2035 = {
+		enable_equipments = { ma_sp_artillery_2035 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = artillery_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2040 = {
+		enable_equipments = { ma_sp_artillery_2040 }
+		path = { leads_to_tech = ma_tech_sp_artillery_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = artillery_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_sp_artillery_2045 = {
+		enable_equipments = { ma_sp_artillery_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = artillery_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_1990 = {
+		enable_equipments = { ma_air_defense_1990 }
+		enable_subunits = { ma_air_defense_co }
+		path = { leads_to_tech = ma_tech_air_defense_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = artillery_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_1995 = {
+		enable_equipments = { ma_air_defense_1995 }
+		path = { leads_to_tech = ma_tech_air_defense_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = artillery_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2000 = {
+		enable_equipments = { ma_air_defense_2000 }
+		path = { leads_to_tech = ma_tech_air_defense_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = artillery_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2005 = {
+		enable_equipments = { ma_air_defense_2005 }
+		path = { leads_to_tech = ma_tech_air_defense_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = artillery_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2010 = {
+		enable_equipments = { ma_air_defense_2010 }
+		path = { leads_to_tech = ma_tech_air_defense_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = artillery_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2015 = {
+		enable_equipments = { ma_air_defense_2015 }
+		path = { leads_to_tech = ma_tech_air_defense_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = artillery_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2020 = {
+		enable_equipments = { ma_air_defense_2020 }
+		path = { leads_to_tech = ma_tech_air_defense_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = artillery_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2025 = {
+		enable_equipments = { ma_air_defense_2025 }
+		path = { leads_to_tech = ma_tech_air_defense_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = artillery_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2030 = {
+		enable_equipments = { ma_air_defense_2030 }
+		path = { leads_to_tech = ma_tech_air_defense_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = artillery_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2035 = {
+		enable_equipments = { ma_air_defense_2035 }
+		path = { leads_to_tech = ma_tech_air_defense_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = artillery_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2040 = {
+		enable_equipments = { ma_air_defense_2040 }
+		path = { leads_to_tech = ma_tech_air_defense_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = artillery_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_air_defense_2045 = {
+		enable_equipments = { ma_air_defense_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = artillery_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_artillery }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_1990 = {
+		enable_equipments = { ma_helicopter_1990 }
+		enable_subunits = { ma_aviation }
+		path = { leads_to_tech = ma_tech_helicopter_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = support_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_1995 = {
+		enable_equipments = { ma_helicopter_1995 }
+		path = { leads_to_tech = ma_tech_helicopter_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = support_folder position = { x = 3 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2000 = {
+		enable_equipments = { ma_helicopter_2000 }
+		path = { leads_to_tech = ma_tech_helicopter_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = support_folder position = { x = 6 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2005 = {
+		enable_equipments = { ma_helicopter_2005 }
+		path = { leads_to_tech = ma_tech_helicopter_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = support_folder position = { x = 9 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2010 = {
+		enable_equipments = { ma_helicopter_2010 }
+		path = { leads_to_tech = ma_tech_helicopter_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = support_folder position = { x = 12 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2015 = {
+		enable_equipments = { ma_helicopter_2015 }
+		path = { leads_to_tech = ma_tech_helicopter_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = support_folder position = { x = 15 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2020 = {
+		enable_equipments = { ma_helicopter_2020 }
+		path = { leads_to_tech = ma_tech_helicopter_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = support_folder position = { x = 18 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2025 = {
+		enable_equipments = { ma_helicopter_2025 }
+		path = { leads_to_tech = ma_tech_helicopter_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = support_folder position = { x = 21 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2030 = {
+		enable_equipments = { ma_helicopter_2030 }
+		path = { leads_to_tech = ma_tech_helicopter_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = support_folder position = { x = 24 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2035 = {
+		enable_equipments = { ma_helicopter_2035 }
+		path = { leads_to_tech = ma_tech_helicopter_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = support_folder position = { x = 27 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2040 = {
+		enable_equipments = { ma_helicopter_2040 }
+		path = { leads_to_tech = ma_tech_helicopter_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = support_folder position = { x = 30 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_helicopter_2045 = {
+		enable_equipments = { ma_helicopter_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = support_folder position = { x = 33 y = 0 } }
+		categories = { ma_cat_rotorcraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_1990 = {
+		enable_equipments = { ma_carrier_1990 }
+		enable_subunits = { ma_cv }
+		path = { leads_to_tech = ma_tech_carrier_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = naval_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_1995 = {
+		enable_equipments = { ma_carrier_1995 }
+		path = { leads_to_tech = ma_tech_carrier_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = naval_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2000 = {
+		enable_equipments = { ma_carrier_2000 }
+		path = { leads_to_tech = ma_tech_carrier_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = naval_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2005 = {
+		enable_equipments = { ma_carrier_2005 }
+		path = { leads_to_tech = ma_tech_carrier_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = naval_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2010 = {
+		enable_equipments = { ma_carrier_2010 }
+		path = { leads_to_tech = ma_tech_carrier_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = naval_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2015 = {
+		enable_equipments = { ma_carrier_2015 }
+		path = { leads_to_tech = ma_tech_carrier_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = naval_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2020 = {
+		enable_equipments = { ma_carrier_2020 }
+		path = { leads_to_tech = ma_tech_carrier_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = naval_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2025 = {
+		enable_equipments = { ma_carrier_2025 }
+		path = { leads_to_tech = ma_tech_carrier_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = naval_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2030 = {
+		enable_equipments = { ma_carrier_2030 }
+		path = { leads_to_tech = ma_tech_carrier_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = naval_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2035 = {
+		enable_equipments = { ma_carrier_2035 }
+		path = { leads_to_tech = ma_tech_carrier_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = naval_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2040 = {
+		enable_equipments = { ma_carrier_2040 }
+		path = { leads_to_tech = ma_tech_carrier_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = naval_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_2045 = {
+		enable_equipments = { ma_carrier_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = naval_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_1990 = {
+		enable_equipments = { ma_cruiser_1990 }
+		enable_subunits = { ma_ca }
+		path = { leads_to_tech = ma_tech_cruiser_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = naval_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_1995 = {
+		enable_equipments = { ma_cruiser_1995 }
+		path = { leads_to_tech = ma_tech_cruiser_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = naval_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2000 = {
+		enable_equipments = { ma_cruiser_2000 }
+		path = { leads_to_tech = ma_tech_cruiser_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = naval_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2005 = {
+		enable_equipments = { ma_cruiser_2005 }
+		path = { leads_to_tech = ma_tech_cruiser_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = naval_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2010 = {
+		enable_equipments = { ma_cruiser_2010 }
+		path = { leads_to_tech = ma_tech_cruiser_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = naval_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2015 = {
+		enable_equipments = { ma_cruiser_2015 }
+		path = { leads_to_tech = ma_tech_cruiser_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = naval_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2020 = {
+		enable_equipments = { ma_cruiser_2020 }
+		path = { leads_to_tech = ma_tech_cruiser_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = naval_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2025 = {
+		enable_equipments = { ma_cruiser_2025 }
+		path = { leads_to_tech = ma_tech_cruiser_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = naval_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2030 = {
+		enable_equipments = { ma_cruiser_2030 }
+		path = { leads_to_tech = ma_tech_cruiser_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = naval_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2035 = {
+		enable_equipments = { ma_cruiser_2035 }
+		path = { leads_to_tech = ma_tech_cruiser_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = naval_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2040 = {
+		enable_equipments = { ma_cruiser_2040 }
+		path = { leads_to_tech = ma_tech_cruiser_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = naval_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cruiser_2045 = {
+		enable_equipments = { ma_cruiser_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = naval_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_large_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_1990 = {
+		enable_equipments = { ma_destroyer_1990 }
+		enable_subunits = { ma_dd }
+		path = { leads_to_tech = ma_tech_destroyer_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = naval_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_1995 = {
+		enable_equipments = { ma_destroyer_1995 }
+		path = { leads_to_tech = ma_tech_destroyer_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = naval_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2000 = {
+		enable_equipments = { ma_destroyer_2000 }
+		path = { leads_to_tech = ma_tech_destroyer_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = naval_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2005 = {
+		enable_equipments = { ma_destroyer_2005 }
+		path = { leads_to_tech = ma_tech_destroyer_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = naval_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2010 = {
+		enable_equipments = { ma_destroyer_2010 }
+		path = { leads_to_tech = ma_tech_destroyer_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = naval_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2015 = {
+		enable_equipments = { ma_destroyer_2015 }
+		path = { leads_to_tech = ma_tech_destroyer_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = naval_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2020 = {
+		enable_equipments = { ma_destroyer_2020 }
+		path = { leads_to_tech = ma_tech_destroyer_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = naval_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2025 = {
+		enable_equipments = { ma_destroyer_2025 }
+		path = { leads_to_tech = ma_tech_destroyer_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = naval_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2030 = {
+		enable_equipments = { ma_destroyer_2030 }
+		path = { leads_to_tech = ma_tech_destroyer_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = naval_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2035 = {
+		enable_equipments = { ma_destroyer_2035 }
+		path = { leads_to_tech = ma_tech_destroyer_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = naval_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2040 = {
+		enable_equipments = { ma_destroyer_2040 }
+		path = { leads_to_tech = ma_tech_destroyer_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = naval_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_destroyer_2045 = {
+		enable_equipments = { ma_destroyer_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = naval_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_1990 = {
+		enable_equipments = { ma_frigate_1990 }
+		enable_subunits = { ma_ff }
+		path = { leads_to_tech = ma_tech_frigate_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = naval_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_1995 = {
+		enable_equipments = { ma_frigate_1995 }
+		path = { leads_to_tech = ma_tech_frigate_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = naval_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2000 = {
+		enable_equipments = { ma_frigate_2000 }
+		path = { leads_to_tech = ma_tech_frigate_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = naval_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2005 = {
+		enable_equipments = { ma_frigate_2005 }
+		path = { leads_to_tech = ma_tech_frigate_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = naval_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2010 = {
+		enable_equipments = { ma_frigate_2010 }
+		path = { leads_to_tech = ma_tech_frigate_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = naval_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2015 = {
+		enable_equipments = { ma_frigate_2015 }
+		path = { leads_to_tech = ma_tech_frigate_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = naval_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2020 = {
+		enable_equipments = { ma_frigate_2020 }
+		path = { leads_to_tech = ma_tech_frigate_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = naval_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2025 = {
+		enable_equipments = { ma_frigate_2025 }
+		path = { leads_to_tech = ma_tech_frigate_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = naval_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2030 = {
+		enable_equipments = { ma_frigate_2030 }
+		path = { leads_to_tech = ma_tech_frigate_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = naval_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2035 = {
+		enable_equipments = { ma_frigate_2035 }
+		path = { leads_to_tech = ma_tech_frigate_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = naval_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2040 = {
+		enable_equipments = { ma_frigate_2040 }
+		path = { leads_to_tech = ma_tech_frigate_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = naval_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_frigate_2045 = {
+		enable_equipments = { ma_frigate_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = naval_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_small_surface }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_1990 = {
+		enable_equipments = { ma_submarine_1990 }
+		enable_subunits = { ma_ss }
+		path = { leads_to_tech = ma_tech_submarine_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = naval_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_1995 = {
+		enable_equipments = { ma_submarine_1995 }
+		path = { leads_to_tech = ma_tech_submarine_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = naval_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2000 = {
+		enable_equipments = { ma_submarine_2000 }
+		path = { leads_to_tech = ma_tech_submarine_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = naval_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2005 = {
+		enable_equipments = { ma_submarine_2005 }
+		path = { leads_to_tech = ma_tech_submarine_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = naval_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2010 = {
+		enable_equipments = { ma_submarine_2010 }
+		path = { leads_to_tech = ma_tech_submarine_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = naval_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2015 = {
+		enable_equipments = { ma_submarine_2015 }
+		path = { leads_to_tech = ma_tech_submarine_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = naval_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2020 = {
+		enable_equipments = { ma_submarine_2020 }
+		path = { leads_to_tech = ma_tech_submarine_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = naval_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2025 = {
+		enable_equipments = { ma_submarine_2025 }
+		path = { leads_to_tech = ma_tech_submarine_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = naval_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2030 = {
+		enable_equipments = { ma_submarine_2030 }
+		path = { leads_to_tech = ma_tech_submarine_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = naval_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2035 = {
+		enable_equipments = { ma_submarine_2035 }
+		path = { leads_to_tech = ma_tech_submarine_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = naval_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2040 = {
+		enable_equipments = { ma_submarine_2040 }
+		path = { leads_to_tech = ma_tech_submarine_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = naval_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_submarine_2045 = {
+		enable_equipments = { ma_submarine_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = naval_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_submarine }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_1990 = {
+		enable_equipments = { ma_fighter_1990 }
+		enable_subunits = { ma_fighter_wing }
+		path = { leads_to_tech = ma_tech_fighter_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_1995 = {
+		enable_equipments = { ma_fighter_1995 }
+		path = { leads_to_tech = ma_tech_fighter_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2000 = {
+		enable_equipments = { ma_fighter_2000 }
+		path = { leads_to_tech = ma_tech_fighter_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2005 = {
+		enable_equipments = { ma_fighter_2005 }
+		path = { leads_to_tech = ma_tech_fighter_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2010 = {
+		enable_equipments = { ma_fighter_2010 }
+		path = { leads_to_tech = ma_tech_fighter_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2015 = {
+		enable_equipments = { ma_fighter_2015 }
+		path = { leads_to_tech = ma_tech_fighter_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2020 = {
+		enable_equipments = { ma_fighter_2020 }
+		path = { leads_to_tech = ma_tech_fighter_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2025 = {
+		enable_equipments = { ma_fighter_2025 }
+		path = { leads_to_tech = ma_tech_fighter_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2030 = {
+		enable_equipments = { ma_fighter_2030 }
+		path = { leads_to_tech = ma_tech_fighter_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2035 = {
+		enable_equipments = { ma_fighter_2035 }
+		path = { leads_to_tech = ma_tech_fighter_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2040 = {
+		enable_equipments = { ma_fighter_2040 }
+		path = { leads_to_tech = ma_tech_fighter_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_fighter_2045 = {
+		enable_equipments = { ma_fighter_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_1990 = {
+		enable_equipments = { ma_cas_1990 }
+		enable_subunits = { ma_cas_wing }
+		path = { leads_to_tech = ma_tech_cas_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_1995 = {
+		enable_equipments = { ma_cas_1995 }
+		path = { leads_to_tech = ma_tech_cas_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2000 = {
+		enable_equipments = { ma_cas_2000 }
+		path = { leads_to_tech = ma_tech_cas_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2005 = {
+		enable_equipments = { ma_cas_2005 }
+		path = { leads_to_tech = ma_tech_cas_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2010 = {
+		enable_equipments = { ma_cas_2010 }
+		path = { leads_to_tech = ma_tech_cas_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2015 = {
+		enable_equipments = { ma_cas_2015 }
+		path = { leads_to_tech = ma_tech_cas_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2020 = {
+		enable_equipments = { ma_cas_2020 }
+		path = { leads_to_tech = ma_tech_cas_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2025 = {
+		enable_equipments = { ma_cas_2025 }
+		path = { leads_to_tech = ma_tech_cas_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2030 = {
+		enable_equipments = { ma_cas_2030 }
+		path = { leads_to_tech = ma_tech_cas_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2035 = {
+		enable_equipments = { ma_cas_2035 }
+		path = { leads_to_tech = ma_tech_cas_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2040 = {
+		enable_equipments = { ma_cas_2040 }
+		path = { leads_to_tech = ma_tech_cas_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_cas_2045 = {
+		enable_equipments = { ma_cas_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_1990 = {
+		enable_equipments = { ma_bomber_1990 }
+		enable_subunits = { ma_bomber_wing }
+		path = { leads_to_tech = ma_tech_bomber_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_1995 = {
+		enable_equipments = { ma_bomber_1995 }
+		path = { leads_to_tech = ma_tech_bomber_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2000 = {
+		enable_equipments = { ma_bomber_2000 }
+		path = { leads_to_tech = ma_tech_bomber_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2005 = {
+		enable_equipments = { ma_bomber_2005 }
+		path = { leads_to_tech = ma_tech_bomber_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2010 = {
+		enable_equipments = { ma_bomber_2010 }
+		path = { leads_to_tech = ma_tech_bomber_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2015 = {
+		enable_equipments = { ma_bomber_2015 }
+		path = { leads_to_tech = ma_tech_bomber_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2020 = {
+		enable_equipments = { ma_bomber_2020 }
+		path = { leads_to_tech = ma_tech_bomber_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2025 = {
+		enable_equipments = { ma_bomber_2025 }
+		path = { leads_to_tech = ma_tech_bomber_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2030 = {
+		enable_equipments = { ma_bomber_2030 }
+		path = { leads_to_tech = ma_tech_bomber_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2035 = {
+		enable_equipments = { ma_bomber_2035 }
+		path = { leads_to_tech = ma_tech_bomber_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2040 = {
+		enable_equipments = { ma_bomber_2040 }
+		path = { leads_to_tech = ma_tech_bomber_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_bomber_2045 = {
+		enable_equipments = { ma_bomber_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_1990 = {
+		enable_equipments = { ma_transport_plane_1990 }
+		enable_subunits = { ma_transport_wing }
+		path = { leads_to_tech = ma_tech_transport_plane_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_1995 = {
+		enable_equipments = { ma_transport_plane_1995 }
+		path = { leads_to_tech = ma_tech_transport_plane_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2000 = {
+		enable_equipments = { ma_transport_plane_2000 }
+		path = { leads_to_tech = ma_tech_transport_plane_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2005 = {
+		enable_equipments = { ma_transport_plane_2005 }
+		path = { leads_to_tech = ma_tech_transport_plane_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2010 = {
+		enable_equipments = { ma_transport_plane_2010 }
+		path = { leads_to_tech = ma_tech_transport_plane_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2015 = {
+		enable_equipments = { ma_transport_plane_2015 }
+		path = { leads_to_tech = ma_tech_transport_plane_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2020 = {
+		enable_equipments = { ma_transport_plane_2020 }
+		path = { leads_to_tech = ma_tech_transport_plane_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2025 = {
+		enable_equipments = { ma_transport_plane_2025 }
+		path = { leads_to_tech = ma_tech_transport_plane_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2030 = {
+		enable_equipments = { ma_transport_plane_2030 }
+		path = { leads_to_tech = ma_tech_transport_plane_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2035 = {
+		enable_equipments = { ma_transport_plane_2035 }
+		path = { leads_to_tech = ma_tech_transport_plane_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2040 = {
+		enable_equipments = { ma_transport_plane_2040 }
+		path = { leads_to_tech = ma_tech_transport_plane_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_transport_plane_2045 = {
+		enable_equipments = { ma_transport_plane_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_land_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_1990 = {
+		enable_equipments = { ma_carrier_fighter_1990 }
+		enable_subunits = { ma_cv_fighter_wing }
+		path = { leads_to_tech = ma_tech_carrier_fighter_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_1995 = {
+		enable_equipments = { ma_carrier_fighter_1995 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2000 = {
+		enable_equipments = { ma_carrier_fighter_2000 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2005 = {
+		enable_equipments = { ma_carrier_fighter_2005 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2010 = {
+		enable_equipments = { ma_carrier_fighter_2010 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2015 = {
+		enable_equipments = { ma_carrier_fighter_2015 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2020 = {
+		enable_equipments = { ma_carrier_fighter_2020 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2025 = {
+		enable_equipments = { ma_carrier_fighter_2025 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2030 = {
+		enable_equipments = { ma_carrier_fighter_2030 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2035 = {
+		enable_equipments = { ma_carrier_fighter_2035 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2040 = {
+		enable_equipments = { ma_carrier_fighter_2040 }
+		path = { leads_to_tech = ma_tech_carrier_fighter_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_fighter_2045 = {
+		enable_equipments = { ma_carrier_fighter_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_1990 = {
+		enable_equipments = { ma_carrier_attack_1990 }
+		enable_subunits = { ma_cv_attack_wing }
+		path = { leads_to_tech = ma_tech_carrier_attack_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_1995 = {
+		enable_equipments = { ma_carrier_attack_1995 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2000 = {
+		enable_equipments = { ma_carrier_attack_2000 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2005 = {
+		enable_equipments = { ma_carrier_attack_2005 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2010 = {
+		enable_equipments = { ma_carrier_attack_2010 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2015 = {
+		enable_equipments = { ma_carrier_attack_2015 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2020 = {
+		enable_equipments = { ma_carrier_attack_2020 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = air_techs_folder position = { x = 0 y = 12 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2025 = {
+		enable_equipments = { ma_carrier_attack_2025 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = air_techs_folder position = { x = 0 y = 14 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2030 = {
+		enable_equipments = { ma_carrier_attack_2030 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = air_techs_folder position = { x = 0 y = 16 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2035 = {
+		enable_equipments = { ma_carrier_attack_2035 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = air_techs_folder position = { x = 0 y = 18 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2040 = {
+		enable_equipments = { ma_carrier_attack_2040 }
+		path = { leads_to_tech = ma_tech_carrier_attack_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = air_techs_folder position = { x = 0 y = 20 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_carrier_attack_2045 = {
+		enable_equipments = { ma_carrier_attack_2045 }
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = air_techs_folder position = { x = 0 y = 22 } }
+		categories = { ma_cat_carrier_aircraft }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_nuclear_weapons = {
+		enable_building = { building = nuclear_reactor level = 1 }
+		nuclear_production = 1
+		research_cost = 4
+		start_year = 1990
+		folder = { name = electronics_folder position = { x = 0 y = 0 } }
+		categories = { ma_cat_nuclear }
+		ai_will_do = { factor = 0 }
+	}
+}

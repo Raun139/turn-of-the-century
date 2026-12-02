@@ -4,12 +4,12 @@ guiTypes = {
 	containerWindowType = {
 		name = "ma_finance_toggle_window"
 		position = { x = 1100 y = 4 }
-		size = { width = 150 height = 36 }
+		size = { width = 110 height = 30 }
 		clipping = no
 		buttonType = {
 			name = "ma_finance_toggle_button"
 			position = { x = 0 y = 0 }
-			spriteType = "GFX_button_148x34"
+			spriteType = "GFX_ma_fin_toggle"
 			buttonText = "MA_FINANCE_TOGGLE_BUTTON"
 			buttonFont = "hoi_16mbs"
 		}
@@ -19,343 +19,816 @@ guiTypes = {
 	containerWindowType = {
 		name = "ma_finance_window"
 		orientation = center
-		position = { x = -370 y = -310 }
-		size = { width = 740 height = 620 }
+		position = { x = -450 y = -291 }
+		size = { width = 900 height = 582 }
 		moveable = yes
 		clipping = no
 
-		background = {
+		iconType = {
 			name = "ma_fin_bg"
-			quadTextureSprite = "GFX_tiled_window_2b_border"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_ma_fin_bg"
 		}
-
 		instantTextBoxType = {
 			name = "ma_fin_title"
-			position = { x = 20 y = 15 }
+			position = { x = 20 y = 9 }
 			font = "hoi_20bs"
 			text = "MA_FIN_TITLE"
-			maxWidth = 500
+			maxWidth = 600
 			maxHeight = 22
 			format = left
 		}
 		instantTextBoxType = {
 			name = "ma_fin_unit"
-			position = { x = 20 y = 45 }
+			position = { x = 20 y = 33 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_UNIT"
-			maxWidth = 700
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_gdp_label"
-			position = { x = 25 y = 80 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_GDP_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_gdp_value"
-			position = { x = 230 y = 80 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_GDP_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_growth_label"
-			position = { x = 25 y = 105 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_GROWTH_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_growth_value"
-			position = { x = 230 y = 105 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_GROWTH_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_revenue_label"
-			position = { x = 25 y = 145 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_REVENUE_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_revenue_value"
-			position = { x = 230 y = 145 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_REVENUE_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_tax_label"
-			position = { x = 25 y = 170 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_TAX_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_tax_value"
-			position = { x = 230 y = 170 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_TAX_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		buttonType = {
-			name = "ma_fin_tax_down_button"
-			position = { x = 420 y = 163 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_TAX_DOWN_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		buttonType = {
-			name = "ma_fin_tax_up_button"
-			position = { x = 575 y = 163 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_TAX_UP_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		instantTextBoxType = {
-			name = "ma_fin_def_label"
-			position = { x = 25 y = 215 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEF_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_def_value"
-			position = { x = 230 y = 215 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEF_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		buttonType = {
-			name = "ma_fin_def_down_button"
-			position = { x = 420 y = 208 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_DEF_DOWN_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		buttonType = {
-			name = "ma_fin_def_up_button"
-			position = { x = 575 y = 208 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_DEF_UP_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		instantTextBoxType = {
-			name = "ma_fin_civil_label"
-			position = { x = 25 y = 260 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_CIVIL_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_civil_value"
-			position = { x = 230 y = 260 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_CIVIL_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		buttonType = {
-			name = "ma_fin_civil_down_button"
-			position = { x = 420 y = 253 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_CIVIL_DOWN_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		buttonType = {
-			name = "ma_fin_civil_up_button"
-			position = { x = 575 y = 253 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_CIVIL_UP_BUTTON"
-			buttonFont = "hoi_16mbs"
-		}
-		instantTextBoxType = {
-			name = "ma_fin_interest_label"
-			position = { x = 25 y = 300 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_INTEREST_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_interest_value"
-			position = { x = 230 y = 300 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_INTEREST_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_expenditure_label"
-			position = { x = 25 y = 325 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EXPENDITURE_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_expenditure_value"
-			position = { x = 230 y = 325 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EXPENDITURE_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_balance_label"
-			position = { x = 25 y = 355 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_BALANCE_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_balance_value"
-			position = { x = 230 y = 355 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_BALANCE_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_debt_label"
-			position = { x = 25 y = 395 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEBT_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_debt_value"
-			position = { x = 230 y = 395 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEBT_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_debt_ratio_label"
-			position = { x = 25 y = 420 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEBT_RATIO_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_debt_ratio_value"
-			position = { x = 230 y = 420 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_DEBT_RATIO_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_effects_title_label"
-			position = { x = 25 y = 460 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFFECTS_TITLE_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_stability_label"
-			position = { x = 25 y = 485 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_STABILITY_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_stability_value"
-			position = { x = 230 y = 485 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_STABILITY_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_mil_label"
-			position = { x = 25 y = 510 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_MIL_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_mil_value"
-			position = { x = 230 y = 510 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_MIL_VALUE"
-			maxWidth = 180
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_consumer_label"
-			position = { x = 25 y = 535 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_CONSUMER_LABEL"
-			maxWidth = 200
-			maxHeight = 22
-			format = left
-		}
-		instantTextBoxType = {
-			name = "ma_fin_eff_consumer_value"
-			position = { x = 230 y = 535 }
-			font = "hoi_16mbs"
-			text = "MA_FIN_EFF_CONSUMER_VALUE"
-			maxWidth = 180
+			maxWidth = 760
 			maxHeight = 22
 			format = left
 		}
 		buttonType = {
 			name = "ma_fin_close_button"
-			position = { x = 296 y = 570 }
-			spriteType = "GFX_button_148x34"
-			buttonText = "MA_FIN_CLOSE_BUTTON"
-			buttonFont = "hoi_16mbs"
+			position = { x = 860 y = 16 }
+			spriteType = "GFX_ma_fin_btn_close"
+			pdx_tooltip = "MA_FIN_CLOSE_BUTTON"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_economy_header"
+			position = { x = 28 y = 80 }
+			font = "hoi_18mbs"
+			text = "MA_FIN_ECONOMY_HEADER"
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_gdp_label"
+			position = { x = 28 y = 115 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_GDP_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_gdp_value"
+			position = { x = 201 y = 115 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_GDP_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_productivity_label"
+			position = { x = 28 y = 141 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_PRODUCTIVITY_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_productivity_value"
+			position = { x = 201 y = 141 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_PRODUCTIVITY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_growth_label"
+			position = { x = 28 y = 167 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_GROWTH_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_growth_value"
+			position = { x = 201 y = 167 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_GROWTH_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_education_level_label"
+			position = { x = 28 y = 193 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EDUCATION_LEVEL_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_education_level_value"
+			position = { x = 201 y = 193 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EDUCATION_LEVEL_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_revenue_section_header"
+			position = { x = 28 y = 230 }
+			font = "hoi_18mbs"
+			text = "MA_FIN_REVENUE_SECTION_HEADER"
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_personal_label"
+			position = { x = 28 y = 268 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_PERSONAL_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_personal_value"
+			position = { x = 138 y = 268 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_PERSONAL_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_personal_down_button"
+			position = { x = 376 y = 265 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_PERSONAL_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_personal_up_button"
+			position = { x = 406 y = 265 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_PERSONAL_UP_BUTTON"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_corporate_label"
+			position = { x = 28 y = 302 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_CORPORATE_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_corporate_value"
+			position = { x = 138 y = 302 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_CORPORATE_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_corporate_down_button"
+			position = { x = 376 y = 299 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_CORPORATE_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_corporate_up_button"
+			position = { x = 406 y = 299 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_CORPORATE_UP_BUTTON"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_tax_efficiency_label"
+			position = { x = 28 y = 333 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TAX_EFFICIENCY_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_tax_efficiency_value"
+			position = { x = 201 y = 333 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TAX_EFFICIENCY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_revenue_label"
+			position = { x = 28 y = 359 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_REVENUE_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_revenue_value"
+			position = { x = 201 y = 359 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_REVENUE_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_budget_header"
+			position = { x = 28 y = 396 }
+			font = "hoi_18mbs"
+			text = "MA_FIN_BUDGET_HEADER"
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_interest_label"
+			position = { x = 28 y = 431 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_INTEREST_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_interest_value"
+			position = { x = 201 y = 431 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_INTEREST_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_expenditure_label"
+			position = { x = 28 y = 457 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EXPENDITURE_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_expenditure_value"
+			position = { x = 201 y = 457 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EXPENDITURE_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_balance_label"
+			position = { x = 28 y = 483 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_BALANCE_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_balance_value"
+			position = { x = 201 y = 483 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_BALANCE_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_debt_label"
+			position = { x = 28 y = 509 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEBT_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_debt_value"
+			position = { x = 201 y = 509 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEBT_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_debt_ratio_label"
+			position = { x = 28 y = 535 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEBT_RATIO_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_debt_ratio_value"
+			position = { x = 201 y = 535 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEBT_RATIO_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_spending_section_header"
+			position = { x = 470 y = 80 }
+			font = "hoi_18mbs"
+			text = "MA_FIN_SPENDING_SECTION_HEADER"
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_admin_label"
+			position = { x = 470 y = 118 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_ADMIN_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_admin_value"
+			position = { x = 580 y = 118 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_ADMIN_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_admin_down_button"
+			position = { x = 818 y = 115 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_ADMIN_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_admin_up_button"
+			position = { x = 848 y = 115 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_ADMIN_UP_BUTTON"
+		}
+		iconType = {
+			name = "ma_fin_admin_bar"
+			position = { x = 470 y = 145 }
+			spriteType = "GFX_ma_fin_bar"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_admin_effect"
+			position = { x = 632 y = 139 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_ADMIN_EFFECT"
+			maxWidth = 240
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_def_label"
+			position = { x = 470 y = 168 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEF_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_def_value"
+			position = { x = 580 y = 168 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEF_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_def_down_button"
+			position = { x = 818 y = 165 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_DEF_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_def_up_button"
+			position = { x = 848 y = 165 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_DEF_UP_BUTTON"
+		}
+		iconType = {
+			name = "ma_fin_def_bar"
+			position = { x = 470 y = 195 }
+			spriteType = "GFX_ma_fin_bar"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_def_effect"
+			position = { x = 632 y = 189 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_DEF_EFFECT"
+			maxWidth = 240
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_education_label"
+			position = { x = 470 y = 218 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EDUCATION_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_education_value"
+			position = { x = 580 y = 218 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EDUCATION_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_education_down_button"
+			position = { x = 818 y = 215 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_EDUCATION_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_education_up_button"
+			position = { x = 848 y = 215 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_EDUCATION_UP_BUTTON"
+		}
+		iconType = {
+			name = "ma_fin_education_bar"
+			position = { x = 470 y = 245 }
+			spriteType = "GFX_ma_fin_bar"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_education_effect"
+			position = { x = 632 y = 239 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EDUCATION_EFFECT"
+			maxWidth = 240
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_health_label"
+			position = { x = 470 y = 268 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_HEALTH_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_health_value"
+			position = { x = 580 y = 268 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_HEALTH_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_health_down_button"
+			position = { x = 818 y = 265 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_HEALTH_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_health_up_button"
+			position = { x = 848 y = 265 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_HEALTH_UP_BUTTON"
+		}
+		iconType = {
+			name = "ma_fin_health_bar"
+			position = { x = 470 y = 295 }
+			spriteType = "GFX_ma_fin_bar"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_health_effect"
+			position = { x = 632 y = 289 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_HEALTH_EFFECT"
+			maxWidth = 240
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_social_label"
+			position = { x = 470 y = 318 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_SOCIAL_LABEL"
+			maxWidth = 110
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_social_value"
+			position = { x = 580 y = 318 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_SOCIAL_VALUE"
+			maxWidth = 228
+			maxHeight = 22
+			format = left
+		}
+		buttonType = {
+			name = "ma_fin_social_down_button"
+			position = { x = 818 y = 315 }
+			spriteType = "GFX_ma_fin_btn_minus"
+			pdx_tooltip = "MA_FIN_SOCIAL_DOWN_BUTTON"
+		}
+		buttonType = {
+			name = "ma_fin_social_up_button"
+			position = { x = 848 y = 315 }
+			spriteType = "GFX_ma_fin_btn_plus"
+			pdx_tooltip = "MA_FIN_SOCIAL_UP_BUTTON"
+		}
+		iconType = {
+			name = "ma_fin_social_bar"
+			position = { x = 470 y = 345 }
+			spriteType = "GFX_ma_fin_bar"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_social_effect"
+			position = { x = 632 y = 339 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_SOCIAL_EFFECT"
+			maxWidth = 240
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_effects_section_header"
+			position = { x = 470 y = 376 }
+			font = "hoi_18mbs"
+			text = "MA_FIN_EFFECTS_SECTION_HEADER"
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_stability_label"
+			position = { x = 470 y = 411 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_STABILITY_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_stability_value"
+			position = { x = 643 y = 411 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_STABILITY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_pp_label"
+			position = { x = 470 y = 437 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_PP_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_pp_value"
+			position = { x = 643 y = 437 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_PP_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_military_label"
+			position = { x = 470 y = 463 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_MILITARY_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_military_value"
+			position = { x = 643 y = 463 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_MILITARY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_research_label"
+			position = { x = 470 y = 489 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_RESEARCH_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_research_value"
+			position = { x = 643 y = 489 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_RESEARCH_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_population_label"
+			position = { x = 470 y = 515 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_POPULATION_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_population_value"
+			position = { x = 643 y = 515 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_POPULATION_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_consumer_label"
+			position = { x = 470 y = 541 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_CONSUMER_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_eff_consumer_value"
+			position = { x = 643 y = 541 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_EFF_CONSUMER_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+
+		# ---- マウスオーバーの説明（透明な当たり判定） ----
+		iconType = {
+			name = "ma_fin_gdp_hit"
+			position = { x = 28 y = 114 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_GDP_DESC"
+		}
+		iconType = {
+			name = "ma_fin_productivity_hit"
+			position = { x = 28 y = 140 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_PRODUCTIVITY_DESC"
+		}
+		iconType = {
+			name = "ma_fin_growth_hit"
+			position = { x = 28 y = 166 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_GROWTH_DESC"
+		}
+		iconType = {
+			name = "ma_fin_education_level_hit"
+			position = { x = 28 y = 192 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EDUCATION_LEVEL_DESC"
+		}
+		iconType = {
+			name = "ma_fin_personal_hit"
+			position = { x = 28 y = 264 }
+			spriteType = "GFX_ma_fin_hit_tax"
+			pdx_tooltip = "MA_FIN_PERSONAL_DESC"
+		}
+		iconType = {
+			name = "ma_fin_corporate_hit"
+			position = { x = 28 y = 298 }
+			spriteType = "GFX_ma_fin_hit_tax"
+			pdx_tooltip = "MA_FIN_CORPORATE_DESC"
+		}
+		iconType = {
+			name = "ma_fin_tax_efficiency_hit"
+			position = { x = 28 y = 332 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_TAX_EFFICIENCY_DESC"
+		}
+		iconType = {
+			name = "ma_fin_revenue_hit"
+			position = { x = 28 y = 358 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_REVENUE_DESC"
+		}
+		iconType = {
+			name = "ma_fin_interest_hit"
+			position = { x = 28 y = 430 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_INTEREST_DESC"
+		}
+		iconType = {
+			name = "ma_fin_expenditure_hit"
+			position = { x = 28 y = 456 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EXPENDITURE_DESC"
+		}
+		iconType = {
+			name = "ma_fin_balance_hit"
+			position = { x = 28 y = 482 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_BALANCE_DESC"
+		}
+		iconType = {
+			name = "ma_fin_debt_hit"
+			position = { x = 28 y = 508 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_DEBT_DESC"
+		}
+		iconType = {
+			name = "ma_fin_debt_ratio_hit"
+			position = { x = 28 y = 534 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_DEBT_RATIO_DESC"
+		}
+		iconType = {
+			name = "ma_fin_admin_hit"
+			position = { x = 470 y = 114 }
+			spriteType = "GFX_ma_fin_hit_spend"
+			pdx_tooltip = "MA_FIN_ADMIN_DESC"
+		}
+		iconType = {
+			name = "ma_fin_def_hit"
+			position = { x = 470 y = 164 }
+			spriteType = "GFX_ma_fin_hit_spend"
+			pdx_tooltip = "MA_FIN_DEF_DESC"
+		}
+		iconType = {
+			name = "ma_fin_education_hit"
+			position = { x = 470 y = 214 }
+			spriteType = "GFX_ma_fin_hit_spend"
+			pdx_tooltip = "MA_FIN_EDUCATION_DESC"
+		}
+		iconType = {
+			name = "ma_fin_health_hit"
+			position = { x = 470 y = 264 }
+			spriteType = "GFX_ma_fin_hit_spend"
+			pdx_tooltip = "MA_FIN_HEALTH_DESC"
+		}
+		iconType = {
+			name = "ma_fin_social_hit"
+			position = { x = 470 y = 314 }
+			spriteType = "GFX_ma_fin_hit_spend"
+			pdx_tooltip = "MA_FIN_SOCIAL_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_stability_hit"
+			position = { x = 470 y = 410 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_STABILITY_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_pp_hit"
+			position = { x = 470 y = 436 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_PP_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_military_hit"
+			position = { x = 470 y = 462 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_MILITARY_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_research_hit"
+			position = { x = 470 y = 488 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_RESEARCH_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_population_hit"
+			position = { x = 470 y = 514 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_POPULATION_DESC"
+		}
+		iconType = {
+			name = "ma_fin_eff_consumer_hit"
+			position = { x = 470 y = 540 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_EFF_CONSUMER_DESC"
 		}
 	}
 }

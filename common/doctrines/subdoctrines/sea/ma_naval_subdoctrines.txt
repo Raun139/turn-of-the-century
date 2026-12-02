@@ -1,0 +1,32 @@
+# Millennium Age - 軍事システム（自動生成。tools/military_gen/gen.py で再生成できます）
+ma_sea_control = {
+	track = ma_naval_track
+	name = ma_sea_control
+	description = ma_sea_control_desc
+	icon = GFX_doctrine_fleet_in_being_medium
+
+	xp_cost = 50
+	xp_type = navy
+
+	available = { always = yes }
+	ai_will_do = { base = 1 }
+
+	# 効果
+	navy_screen_attack_factor = 0.05
+
+	rewards = {
+		aegis_air_defense = {
+			navy_anti_air_attack_factor = 0.15
+		}
+		anti_ship_missiles = {
+			navy_capital_ship_attack_factor = 0.10
+		}
+		anti_submarine_warfare = {
+			navy_submarine_detection_factor = 0.10
+			convoy_escort_efficiency = 0.10
+		}
+		silent_service = {
+			navy_submarine_attack_factor = 0.10
+		}
+	}
+}

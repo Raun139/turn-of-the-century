@@ -1,0 +1,1 @@
+# Millennium Age: 特殊プロジェクトは使わない（将来追加するかもしれない）。replace_path で中身を空にしている
