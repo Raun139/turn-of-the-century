@@ -1,4 +1,4 @@
-# Millennium Age: バニラの改変コピー。2000年に使わない独立候補の国（1936年のバニラの独立候補139か国）の定義を外した
+# Millennium Age: バニラの改変コピー。2000年に使わない国の定義を外した（1936年のバニラの独立候補139か国と、第二次大戦期の国35か国）
 GER	= "countries/Germany.txt"
 ENG = "countries/United Kingdom.txt"
 SOV = "countries/Soviet Union.txt"
@@ -50,7 +50,6 @@ JAP = "countries/Japan.txt"
 KOR = "countries/Korea.txt"
 LIB = "countries/Liberia.txt"
 MEX = "countries/Mexico.txt"
-MEN = "countries/Mengkukuo.txt"
 NEP = "countries/Nepal.txt"
 NIC = "countries/Nicaragua.txt"
 NZL = "countries/New Zealand.txt"
@@ -81,8 +80,6 @@ JOR = "countries/Jordan.txt"
 SYR = "countries/Syria.txt"
 EGY = "countries/Egypt.txt"
 LBA = "countries/Libya.txt"
-WGR = "countries/West Germany.txt"
-DDR = "countries/East Germany.txt"
 PAL = "countries/Palestine.txt"
 ISR = "countries/Israel.txt"
 VIN = "countries/Vietnam.txt"
@@ -104,7 +101,6 @@ COG = "countries/Congo.txt"
 KEN = "countries/Kenya.txt"
 PAK = "countries/Pakistan.txt"
 BOT = "countries/Botswana.txt"
-MAN = "countries/Manchukou.txt"
 BAH = "countries/Bahamas.txt"
 BAN = "countries/Bangladesh.txt"
 BLZ = "countries/Belize.txt"
@@ -158,7 +154,6 @@ GNB = "countries/Guinea-Bissau.txt"
 SEN = "countries/Senegal.txt"
 GAM = "countries/Gambia.txt"
 NGR = "countries/Niger.txt"
-CSA = "countries/CSA.txt"
 MRT = "countries/Mauritania.txt"
 NMB = "countries/Namibia.txt"
 MLD = "countries/Maldives.txt"
@@ -181,52 +176,24 @@ OCC = "countries/Occitania.txt"
 COR = "countries/Corsica.txt"
 KUR = "countries/Kurdistan.txt"
 TRA = "countries/Transylvania.txt"
-DNZ = "countries/Danzig.txt"
 SIL = "countries/Silesia.txt"
 KSH = "countries/Kashubia.txt"
-DON = "countries/Don Republic.txt"
-KUB = "countries/Kuban Republic.txt"
 SMI = "countries/Sami.txt"
 WLA = "countries/Welsh Argentina.txt"
 CBV = "countries/Cabo Verde.txt"
 KOS	= "countries/Kosovo.txt"
 
 # REICHSKOMMISSARIATS (no cores) (European)
-RKB = "countries/Reichskommisariat Belgien.txt"
-RKN = "countries/Reichskommisariat Niederlande.txt"
-RKG = "countries/Reichskommisariat Norwegen.txt"
-RKU = "countries/Reichskommisariat Ukraine.txt"
-RKO = "countries/Reichskommisariat Ostland.txt"
-RKK = "countries/Reichskommisariat Kaukasien.txt"
-RKT = "countries/Reichskommisariat Turkestan.txt"
-RKM = "countries/Reichskommisariat Moskowien.txt"
-RKL = "countries/Reichskommisariat Urals.txt"
-GEN = "countries/Generalgouvernement.txt"
-RKH = "countries/Bohmen Mahren.txt"
-RKI = "countries/Reichskommisariat Iberien.txt"
-RKC = "countries/Reichskommisariat Balkan.txt"
-RGB = "countries/Reichskommisariat Grossbritannien.txt"
 
 # REICHSKOMMISSARIATS (no cores) (African)
-RKA = "countries/Reichskommisariat Mittelafrika.txt"
-RNA = "countries/Reichskommisariat Nordafrika.txt"
 
 # REICHSKOMMISSARIATS (no cores) (American)
-RKV = "countries/Reichskommisariat Klein Venedig.txt"
-RAN = "countries/Reichskommisariat Anden.txt"
-RCO = "countries/Reichskommisariat Kolumbus.txt"
-RUS = "countries/Reichskommisariat Nordamerika.txt"
 
 # REICHSKOMMISSARIATS (no cores) (Asian)
-RHD = "countries/Reichskommisariat Grosshindustan.txt"
-RAR = "countries/Reichskommisariat Arabien.txt"
-ROA = "countries/Reichskommisariat Ostasien.txt"
-RAA = "countries/Reichskommisariat Australasien.txt"
 
 # AMERINDIAN NATIONS (no starting cores)
 
 # GoE 
-DIP = "countries/Partisans.txt"
 KAS = "countries/Kashmir.txt"
 BHR = "countries/Bahrain.txt"
 
@@ -237,8 +204,6 @@ SNG = "countries/Singapore.txt"
 BRN = "countries/Brunei.txt"
 
 # MUN
-SDL = "countries/Sudetenland.txt"
-RUT = "countries/Ruthenia.txt"
 
 #NOTE: Useful to add a basic default loc entry for each tag in 00_countries.txt so that hovering over a tag will show the tag's name in loc (ie. PAP: "Papal States")
 

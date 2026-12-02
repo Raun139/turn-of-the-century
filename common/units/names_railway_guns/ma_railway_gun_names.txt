@@ -1,0 +1,6 @@
+# Millennium Age: 列車砲の名前の予備（バニラの名前リストは replace_path で外したので、番号名の既定だけ置く）
+RG_COMMON = {
+	type = railway_gun
+
+	fallback_name = "Railway Gun %d"
+}
