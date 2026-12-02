@@ -1,14 +1,99 @@
 guiTypes = {
 
-	# ---- トップバーの開閉ボタン（位置は要調整） ----
+	# ---- トップバー（GDP・債務・格付け・電力と、財政パネルの開閉ボタン。位置は要調整） ----
 	containerWindowType = {
 		name = "ma_finance_toggle_window"
 		position = { x = 1100 y = 4 }
-		size = { width = 110 height = 30 }
+		size = { width = 416 height = 30 }
 		clipping = no
+		iconType = {
+			name = "ma_fin_top_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_ma_fin_top_bg"
+		}
+		iconType = {
+			name = "ma_fin_top_gdp_icon"
+			position = { x = 8 y = 4 }
+			spriteType = "GFX_ma_fin_top_gdp"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_top_gdp"
+			position = { x = 34 y = 7 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TOP_GDP"
+			maxWidth = 76
+			maxHeight = 22
+			format = left
+		}
+		iconType = {
+			name = "ma_fin_top_gdp_hit"
+			position = { x = 6 y = 0 }
+			spriteType = "GFX_ma_fin_top_hit_gdp"
+			pdx_tooltip = "MA_FIN_GDP_DESC"
+		}
+		iconType = {
+			name = "ma_fin_top_debt_icon"
+			position = { x = 116 y = 4 }
+			spriteType = "GFX_ma_fin_top_debt"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_top_debt"
+			position = { x = 142 y = 5 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TOP_DEBT"
+			maxWidth = 42
+			maxHeight = 22
+			format = left
+		}
+		iconType = {
+			name = "ma_fin_top_debt_hit"
+			position = { x = 114 y = 0 }
+			spriteType = "GFX_ma_fin_top_hit_debt"
+			pdx_tooltip = "MA_FIN_DEBT_RATIO_DESC"
+		}
+		iconType = {
+			name = "ma_fin_top_rating_icon"
+			position = { x = 190 y = 4 }
+			spriteType = "GFX_ma_fin_top_rating"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_top_rating"
+			position = { x = 216 y = 5 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TOP_RATING"
+			maxWidth = 34
+			maxHeight = 22
+			format = left
+		}
+		iconType = {
+			name = "ma_fin_top_rating_hit"
+			position = { x = 188 y = 0 }
+			spriteType = "GFX_ma_fin_top_hit_rating"
+			pdx_tooltip = "MA_FIN_RATING_DESC"
+		}
+		iconType = {
+			name = "ma_fin_top_energy_icon"
+			position = { x = 256 y = 4 }
+			spriteType = "GFX_ma_fin_top_energy"
+		}
+		instantTextBoxType = {
+			name = "ma_fin_top_energy"
+			position = { x = 282 y = 5 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_TOP_ENERGY"
+			maxWidth = 42
+			maxHeight = 22
+			format = left
+		}
+		iconType = {
+			name = "ma_fin_top_energy_hit"
+			position = { x = 254 y = 0 }
+			spriteType = "GFX_ma_fin_top_hit_energy"
+			pdx_tooltip = "MA_FIN_ENERGY_DESC"
+		}
 		buttonType = {
 			name = "ma_finance_toggle_button"
-			position = { x = 0 y = 0 }
+			position = { x = 340 y = 0 }
 			spriteType = "GFX_ma_fin_toggle"
 			buttonText = "MA_FINANCE_TOGGLE_BUTTON"
 			buttonFont = "hoi_16mbs"
@@ -19,14 +104,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "ma_finance_window"
 		orientation = center
-		position = { x = -450 y = -301 }
-		size = { width = 900 height = 602 }
+		position = { x = -450 y = -314 }
+		size = { width = 900 height = 628 }
 		moveable = yes
 		clipping = no
 
-		iconType = {
+		background = {
 			name = "ma_fin_bg"
-			position = { x = 0 y = 0 }
 			spriteType = "GFX_ma_fin_bg"
 		}
 		instantTextBoxType = {
@@ -352,6 +436,24 @@ guiTypes = {
 			position = { x = 201 y = 561 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_DEBT_RATIO_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_rating_label"
+			position = { x = 28 y = 587 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_RATING_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_rating_value"
+			position = { x = 201 y = 587 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_RATING_VALUE"
 			maxWidth = 229
 			maxHeight = 22
 			format = left
@@ -787,6 +889,12 @@ guiTypes = {
 			position = { x = 28 y = 560 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_DEBT_RATIO_DESC"
+		}
+		iconType = {
+			name = "ma_fin_rating_hit"
+			position = { x = 28 y = 586 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_RATING_DESC"
 		}
 		iconType = {
 			name = "ma_fin_admin_hit"

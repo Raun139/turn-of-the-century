@@ -33,7 +33,7 @@ set_variable = { ma_education_ratio = 0.055 }
 set_variable = { ma_health_ratio = 0.065 }
 set_variable = { ma_social_ratio = 0.08 }
 set_variable = { ma_debt_ratio_start = 0.55 }
-set_variable = { ma_interest_base = 0.03 }
+add_ideas = ma_reserve_currency # 基軸通貨国（金利 -1%）
 set_variable = { ma_education_start = 60 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）

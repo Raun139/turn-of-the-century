@@ -12,7 +12,6 @@
 #   ma_health_ratio      保険・医療支出/GDP    標準 6%
 #   ma_social_ratio      社会支出/GDP          標準 12%
 #   ma_debt_ratio_start  開始時の債務/GDP
-#   ma_interest_base     基礎金利
 #   ma_education_start   開始時の教育水準（0〜100。省略可）
 #
 # ■ 支出の効き方（ma_finance_spending_curve）
@@ -29,6 +28,13 @@
 # ■ 教育水準（0〜100）はゆっくり動く値
 #   目標値 = 構造的な値 + 教育支出の効果 × 50
 #   毎月、目標値との差の2%ずつ近づく。研究速度と生産性成長率に効く
+#
+# ■ 金利 = 基礎金利 3%（全国共通）+ 国民精神などの補正（独自modifier ma_interest_rate）+ 格付けによる上乗せ
+#
+# ■ 信用格付け（ma_credit_rating: 8=AAA 7=AA 6=A 5=BBB 4=BB 3=B 2=CCC 1=D）
+#   判定の点 = 8 - 減点（債務残高・財政赤字・成長率・安定度・戦争・利払いの重さ・経済の発展度）
+#   毎月判定の点を計算し、四半期ごとに1段階だけ近づける
+#   上乗せ: AAA 0 / AA 0.25% / A 0.5% / BBB 1.5% / BB 3% / B 4.5% / CCC 6% / D 10%
 #
 # 注意: HOI4 の変数は小数3桁までなので「掛けてから割る」順で計算する。
 ###############################################################
@@ -116,7 +122,6 @@ ma_finance_init = {
 	if = { limit = { NOT = { has_variable = ma_education_ratio } }  set_variable = { ma_education_ratio = 0.04 } }
 	if = { limit = { NOT = { has_variable = ma_health_ratio } }     set_variable = { ma_health_ratio = 0.04 } }
 	if = { limit = { NOT = { has_variable = ma_social_ratio } }     set_variable = { ma_social_ratio = 0.06 } }
-	if = { limit = { NOT = { has_variable = ma_interest_base } }    set_variable = { ma_interest_base = 0.04 } }
 	if = { limit = { NOT = { has_variable = ma_debt_ratio_start } } set_variable = { ma_debt_ratio_start = 0.4 } }
 
 	# 開始GDPから生産性を逆算
@@ -157,6 +162,12 @@ ma_finance_init = {
 
 	add_dynamic_modifier = { modifier = ma_national_finance }
 	set_country_flag = ma_finance_initialized
+	# 開始時の格付けは判定どおりにする（四半期ごとの1段階ずつの動きはその後から）
+	set_variable = { ma_credit_rating = 8 }
+	set_variable = { ma_rating_counter = 0 }
+	ma_finance_calc = yes
+	ma_finance_rating_score = yes
+	set_variable = { ma_credit_rating = ma_rating_target }
 	ma_finance_calc = yes
 }
 
@@ -273,13 +284,13 @@ ma_finance_calc = {
 		divide_variable = { ma_debt_ratio = ma_gdp }
 	}
 
-	# 金利 = 基礎金利 + max(0, 債務比率 - 0.9) × 0.02
-	set_temp_variable = { ma_t = ma_debt_ratio }
-	subtract_from_temp_variable = { ma_t = 0.9 }
-	clamp_temp_variable = { var = ma_t min = 0 max = 3 }
-	multiply_temp_variable = { ma_t = 0.02 }
-	set_variable = { ma_interest_rate = ma_interest_base }
-	add_to_variable = { ma_interest_rate = ma_t }
+	# 金利 = 基礎金利 3%（全国共通）+ 国民精神などの補正 + 格付けによる上乗せ
+	set_variable = { ma_interest_mod = modifier@ma_interest_rate }
+	ma_finance_rating_premium = yes
+	set_variable = { ma_interest_rate = 0.03 }
+	add_to_variable = { ma_interest_rate = ma_interest_mod }
+	add_to_variable = { ma_interest_rate = ma_rating_premium }
+	clamp_variable = { var = ma_interest_rate min = 0.002 max = 0.3 }
 	set_variable = { ma_interest = ma_debt }
 	multiply_variable = { ma_interest = ma_interest_rate }
 
@@ -414,6 +425,110 @@ ma_finance_display = {
 	divide_variable = { ma_d_social_spend_t = 1000 }
 }
 
+# 格付けによる金利の上乗せ → ma_rating_premium
+ma_finance_rating_premium = {
+	if = { limit = { check_variable = { ma_credit_rating > 7.5 } } set_variable = { ma_rating_premium = 0 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 6.5 } } set_variable = { ma_rating_premium = 0.0025 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 5.5 } } set_variable = { ma_rating_premium = 0.005 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 4.5 } } set_variable = { ma_rating_premium = 0.015 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 3.5 } } set_variable = { ma_rating_premium = 0.03 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 2.5 } } set_variable = { ma_rating_premium = 0.045 } }
+	else_if = { limit = { check_variable = { ma_credit_rating > 1.5 } } set_variable = { ma_rating_premium = 0.06 } }
+	else = { set_variable = { ma_rating_premium = 0.10 } }
+}
+
+# 格付けの判定の点 → ma_rating_target（1〜8）。減点の内訳は表示用に保持
+ma_finance_rating_score = {
+	# 債務残高（対GDP）: 100%超 -1、160%超 -2、220%超 -3、300%超 -4
+	set_variable = { ma_rating_pen_debt = 0 }
+	if = { limit = { check_variable = { ma_debt_ratio > 3.0 } } set_variable = { ma_rating_pen_debt = 4 } }
+	else_if = { limit = { check_variable = { ma_debt_ratio > 2.2 } } set_variable = { ma_rating_pen_debt = 3 } }
+	else_if = { limit = { check_variable = { ma_debt_ratio > 1.6 } } set_variable = { ma_rating_pen_debt = 2 } }
+	else_if = { limit = { check_variable = { ma_debt_ratio > 1.0 } } set_variable = { ma_rating_pen_debt = 1 } }
+
+	# 財政赤字（対GDP）: 5%超 -1、9%超 -2、13%超 -3
+	set_temp_variable = { ma_t = 0 }
+	if = {
+		limit = { check_variable = { ma_gdp > 0 } }
+		set_temp_variable = { ma_t = ma_balance }
+		divide_temp_variable = { ma_t = ma_gdp }
+	}
+	set_variable = { ma_rating_pen_deficit = 0 }
+	if = { limit = { check_variable = { ma_t < -0.13 } } set_variable = { ma_rating_pen_deficit = 3 } }
+	else_if = { limit = { check_variable = { ma_t < -0.09 } } set_variable = { ma_rating_pen_deficit = 2 } }
+	else_if = { limit = { check_variable = { ma_t < -0.05 } } set_variable = { ma_rating_pen_deficit = 1 } }
+
+	# 成長率がマイナス -1
+	set_variable = { ma_rating_pen_growth = 0 }
+	if = { limit = { check_variable = { ma_growth < 0 } } set_variable = { ma_rating_pen_growth = 1 } }
+
+	# 安定度: 40%未満 -1、20%未満 -2
+	set_variable = { ma_rating_pen_stability = 0 }
+	set_temp_variable = { ma_t = stability }
+	if = { limit = { check_variable = { ma_t < 0.2 } } set_variable = { ma_rating_pen_stability = 2 } }
+	else_if = { limit = { check_variable = { ma_t < 0.4 } } set_variable = { ma_rating_pen_stability = 1 } }
+
+	# 戦争中 -1
+	set_variable = { ma_rating_pen_war = 0 }
+	if = { limit = { has_war = yes } set_variable = { ma_rating_pen_war = 1 } }
+
+	# 利払いが歳入の25%超 -1
+	set_variable = { ma_rating_pen_interest = 0 }
+	if = {
+		limit = { check_variable = { ma_revenue > 0 } }
+		set_temp_variable = { ma_t = ma_interest }
+		divide_temp_variable = { ma_t = ma_revenue }
+		if = { limit = { check_variable = { ma_t > 0.25 } } set_variable = { ma_rating_pen_interest = 1 } }
+	}
+
+	# 経済の発展度（最も進んだ国との生産性の比）: 30%未満 -1、12%未満 -2
+	set_variable = { ma_rating_pen_dev = 0 }
+	if = {
+		limit = { check_variable = { global.ma_frontier_productivity > 0 } }
+		set_temp_variable = { ma_t = ma_productivity }
+		divide_temp_variable = { ma_t = global.ma_frontier_productivity }
+		if = { limit = { check_variable = { ma_t < 0.12 } } set_variable = { ma_rating_pen_dev = 2 } }
+		else_if = { limit = { check_variable = { ma_t < 0.3 } } set_variable = { ma_rating_pen_dev = 1 } }
+	}
+
+	set_variable = { ma_rating_target = 8 }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_debt }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_deficit }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_growth }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_stability }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_war }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_interest }
+	subtract_from_variable = { ma_rating_target = ma_rating_pen_dev }
+	clamp_variable = { var = ma_rating_target min = 1 max = 8 }
+}
+
+# 毎月: 判定の点を更新し、四半期ごとに格付けを1段階だけ近づける
+ma_finance_rating_monthly = {
+	ma_finance_rating_score = yes
+	add_to_variable = { ma_rating_counter = 1 }
+	if = {
+		limit = { check_variable = { ma_rating_counter > 2.5 } }
+		set_variable = { ma_rating_counter = 0 }
+		if = {
+			limit = { check_variable = { ma_rating_target > ma_credit_rating } }
+			add_to_variable = { ma_credit_rating = 1 }
+			if = { limit = { is_ai = no } country_event = ma_finance.3 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_rating_target < ma_credit_rating } }
+			subtract_from_variable = { ma_credit_rating = 1 }
+			if = {
+				limit = { check_variable = { ma_credit_rating < 1.5 } }
+				country_event = ma_finance.5
+			}
+			else_if = {
+				limit = { is_ai = no }
+				country_event = ma_finance.4
+			}
+		}
+	}
+}
+
 # 頭脳流出・資本流出の判定
 ma_finance_flight_checks = {
 	# 個人税 60% 超: 毎月 (税率 - 60%)×2 の確率で頭脳流出（65%なら月10%）
@@ -454,6 +569,15 @@ ma_finance_monthly = {
 		limit = { NOT = { has_country_flag = ma_finance_initialized } }
 		ma_finance_init = yes
 	}
+	# 格付けを導入する前のセーブデータ向け: 格付けがなければ判定どおりに設定する
+	if = {
+		limit = { NOT = { has_variable = ma_credit_rating } }
+		set_variable = { ma_credit_rating = 8 }
+		set_variable = { ma_rating_counter = 0 }
+		ma_finance_calc = yes
+		ma_finance_rating_score = yes
+		set_variable = { ma_credit_rating = ma_rating_target }
+	}
 
 	# 生産性: += 生産性 × 成長率 / 12
 	set_temp_variable = { ma_t = ma_productivity }
@@ -479,4 +603,5 @@ ma_finance_monthly = {
 	clamp_variable = { var = ma_debt min = 0 max = 2000000 }
 
 	ma_finance_flight_checks = yes
+	ma_finance_rating_monthly = yes
 }

@@ -139,3 +139,73 @@ defined_text = {
 		localization_key = MA_FIN_AMT_SOCIAL_SPEND_B
 	}
 }
+
+# 信用格付け（8=AAA … 1=D）
+defined_text = {
+	name = ma_fin_rating_letter
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 7.5 } }
+		localization_key = MA_FIN_RATING_AAA
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 6.5 } }
+		localization_key = MA_FIN_RATING_AA
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 5.5 } }
+		localization_key = MA_FIN_RATING_A
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 4.5 } }
+		localization_key = MA_FIN_RATING_BBB
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 3.5 } }
+		localization_key = MA_FIN_RATING_BB
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 2.5 } }
+		localization_key = MA_FIN_RATING_B
+	}
+	text = {
+		trigger = { check_variable = { ma_credit_rating > 1.5 } }
+		localization_key = MA_FIN_RATING_CCC
+	}
+	text = {
+		localization_key = MA_FIN_RATING_D
+	}
+}
+defined_text = {
+	name = ma_fin_rating_target_letter
+	text = {
+		trigger = { check_variable = { ma_rating_target > 7.5 } }
+		localization_key = MA_FIN_RATING_AAA
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 6.5 } }
+		localization_key = MA_FIN_RATING_AA
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 5.5 } }
+		localization_key = MA_FIN_RATING_A
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 4.5 } }
+		localization_key = MA_FIN_RATING_BBB
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 3.5 } }
+		localization_key = MA_FIN_RATING_BB
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 2.5 } }
+		localization_key = MA_FIN_RATING_B
+	}
+	text = {
+		trigger = { check_variable = { ma_rating_target > 1.5 } }
+		localization_key = MA_FIN_RATING_CCC
+	}
+	text = {
+		localization_key = MA_FIN_RATING_D
+	}
+}

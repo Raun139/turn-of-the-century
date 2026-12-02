@@ -1,0 +1,9 @@
+# Millennium Age: 国家財政の独自modifier（スクリプトから modifier@<名前> で読む）
+
+# 国債の金利の補正（基礎金利 3% に足す）。国民精神などで使う。プラスが不利
+ma_interest_rate = {
+	color_type = bad
+	value_type = percentage
+	precision = 1
+	category = country
+}

@@ -40,4 +40,40 @@ spriteTypes = {
 		name = "GFX_ma_fin_hit_spend"
 		texturefile = "gfx/interface/ma_finance/ma_fin_hit_spend.dds"
 	}
+	spriteType = {
+		name = "GFX_ma_fin_top_bg"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_bg.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_gdp"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_gdp.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_hit_gdp"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_hit_gdp.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_debt"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_debt.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_hit_debt"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_hit_debt.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_rating"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_rating.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_hit_rating"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_hit_rating.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_energy"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_energy.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_fin_top_hit_energy"
+		texturefile = "gfx/interface/ma_finance/ma_fin_top_hit_energy.dds"
+	}
 }

@@ -32,7 +32,7 @@ set_variable = { ma_education_ratio = 0.04 }
 set_variable = { ma_health_ratio = 0.06 }
 set_variable = { ma_social_ratio = 0.13 }
 set_variable = { ma_debt_ratio_start = 1.35 }
-set_variable = { ma_interest_base = 0.01 }
+add_ideas = ma_domestic_bond_holding # 国債の国内保有（金利 -2%）
 set_variable = { ma_education_start = 65 }
 # デフレ不況（2000年1月から4年間。景気回復のイベントに置き換えてもよい）
 add_timed_idea = { idea = ma_deflation_recession days = 1461 }

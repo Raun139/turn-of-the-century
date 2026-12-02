@@ -9,6 +9,30 @@ ideas = {
 				research_speed_factor = -0.05
 			}
 		}
+		# 基軸通貨: 国債の金利 -1%（アメリカ）
+		ma_reserve_currency = {
+			removal_cost = -1
+			modifier = {
+				ma_interest_rate = -0.01
+			}
+		}
+		# 国債の国内保有: 国債の大半を国内の銀行・年金・家計が持つ。金利 -2%（日本）
+		ma_domestic_bond_holding = {
+			removal_cost = -1
+			modifier = {
+				ma_interest_rate = -0.02
+			}
+		}
+		# 債務危機: 格付けが D になると付く（2年間）
+		ma_debt_crisis = {
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.20
+				consumer_goods_factor = 0.05
+				ma_interest_rate = 0.02
+			}
+		}
 		# デフレ不況（日本の開始時など）: 生産性成長率 -1%（スクリプト側で処理）
 		ma_deflation_recession = {
 			removal_cost = -1

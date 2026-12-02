@@ -27,3 +27,59 @@ country_event = {
 		custom_effect_tooltip = ma_finance_growth_penalty_tt
 	}
 }
+
+# 格上げ（プレイヤーへの通知）
+country_event = {
+	id = ma_finance.3
+	title = ma_finance.3.t
+	desc = ma_finance.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_finance.3.a
+	}
+}
+
+# 格下げ（プレイヤーへの通知）
+country_event = {
+	id = ma_finance.4
+	title = ma_finance.4.t
+	desc = ma_finance.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = ma_finance.4.a
+	}
+}
+
+# 債務危機（格付けが D に）
+country_event = {
+	id = ma_finance.5
+	title = ma_finance.5.t
+	desc = ma_finance.5.d
+	is_triggered_only = yes
+
+	# 緊縮財政: 増税と社会支出の削減で信用を取り戻す
+	option = {
+		name = ma_finance.5.a
+		ai_chance = { factor = 70 }
+		add_timed_idea = { idea = ma_debt_crisis days = 730 }
+		add_to_variable = { ma_personal_tax = 0.03 }
+		clamp_variable = { var = ma_personal_tax min = 0 max = 0.80 }
+		subtract_from_variable = { ma_social_ratio = 0.02 }
+		clamp_variable = { var = ma_social_ratio min = 0 max = 0.30 }
+		custom_effect_tooltip = ma_finance.5.a_tt
+		ma_finance_calc = yes
+	}
+	# 債務再編: 債務の3割を減らすが、国内が大きく混乱する
+	option = {
+		name = ma_finance.5.b
+		ai_chance = { factor = 30 }
+		add_timed_idea = { idea = ma_debt_crisis days = 730 }
+		multiply_variable = { ma_debt = 0.7 }
+		add_stability = -0.15
+		add_political_power = -100
+		custom_effect_tooltip = ma_finance.5.b_tt
+		ma_finance_calc = yes
+	}
+}
