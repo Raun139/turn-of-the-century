@@ -8,7 +8,7 @@ tags={
 	"National Focuses"
 	"Technologies"
 }
-name="Millennium Age"
+name="Turn of the Century: A 2000 Start Mod"
 replace_path="history/states"
 replace_path="history/countries"
 replace_path="common/units"
