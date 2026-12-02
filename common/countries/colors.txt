@@ -684,3 +684,8 @@ VAN = {
 
 
 
+
+ART = {
+	color = rgb { 150 70 110 }
+	color_ui = rgb { 150 70 110 }
+}

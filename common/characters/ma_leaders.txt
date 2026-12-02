@@ -170,4 +170,17 @@ characters = {
 			id = -1
 		}
 	}
+	ART_arkadi_ghukasyan = {
+		name = ART_arkadi_ghukasyan
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ART/Portrait_ART_arkadi_ghukasyan.dds"
+			}
+		}
+		country_leader = {
+			ideology = dominant_party_rule
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
 }

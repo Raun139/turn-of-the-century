@@ -103,3 +103,7 @@
  STATE_1091:0 "West Bank"
  VICTORY_POINTS_4088:0 "Gaza"
  VICTORY_POINTS_7107:0 "Ramallah"
+ STATE_1092:0 "Nakhchivan"
+ STATE_1093:0 "Nagorno-Karabakh"
+ VICTORY_POINTS_6997:0 "Nakhchivan"
+ VICTORY_POINTS_1610:0 "Stepanakert"

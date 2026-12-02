@@ -1,0 +1,16 @@
+state = {
+	id = 1092
+	name = "STATE_1092"
+	manpower = 365000
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = AZR
+		victory_points = { 6997 1 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = AZR
+	}
+	provinces = { 6997 }
+}
