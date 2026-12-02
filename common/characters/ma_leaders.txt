@@ -1,0 +1,100 @@
+# Millennium Age: 主要国の2000年1月時点の指導者（国家元首または政府首班）。
+# 肖像画は未設定（汎用の表示）。recruit_character は history/countries の各国ファイルの ma_leaders ブロックで行う。
+characters = {
+	USA_bill_clinton = {
+		name = USA_bill_clinton
+		country_leader = {
+			ideology = social_liberalism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	ENG_tony_blair = {
+		name = ENG_tony_blair
+		country_leader = {
+			ideology = third_way
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	FRA_jacques_chirac = {
+		name = FRA_jacques_chirac
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	GER_gerhard_schroeder = {
+		name = GER_gerhard_schroeder
+		country_leader = {
+			ideology = third_way
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	ITA_massimo_dalema = {
+		name = ITA_massimo_dalema
+		country_leader = {
+			ideology = third_way
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	JAP_keizo_obuchi = {
+		name = JAP_keizo_obuchi
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	KOR_kim_dae_jung = {
+		name = KOR_kim_dae_jung
+		country_leader = {
+			ideology = social_liberalism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	SOV_vladimir_putin = {
+		name = SOV_vladimir_putin
+		country_leader = {
+			ideology = dominant_party_rule
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	PRC_jiang_zemin = {
+		name = PRC_jiang_zemin
+		country_leader = {
+			ideology = chinese_socialism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	RAJ_atal_bihari_vajpayee = {
+		name = RAJ_atal_bihari_vajpayee
+		country_leader = {
+			ideology = national_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	TUR_bulent_ecevit = {
+		name = TUR_bulent_ecevit
+		country_leader = {
+			ideology = democratic_socialism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	PER_ali_khamenei = {
+		name = PER_ali_khamenei
+		country_leader = {
+			ideology = theocracy
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+}

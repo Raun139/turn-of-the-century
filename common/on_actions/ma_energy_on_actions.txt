@@ -4,11 +4,11 @@ on_actions = {
 			if = {
 				limit = { NOT = { has_global_flag = ma_energy_started } }
 				set_global_flag = ma_energy_started
-				ma_energy_add_gas_deposits = yes
+				random_country = { ma_energy_add_gas_deposits = yes }	# 国のスコープが必要
 				every_country = {
 					ma_energy_init = yes
 				}
-				ma_energy_set_nuclear_flags = yes
+				random_country = { ma_energy_set_nuclear_flags = yes }
 			}
 		}
 	}

@@ -1,0 +1,7 @@
+﻿l_english:
+ # Millennium Age: バニラと同じキーなので replace に置いて確実に上書きする
+ authoritarian:0 "Authoritarianism"
+ centrism:0 "Centrism"
+ centrism_desc:0 ""
+ FACTION_NAME_COMMUNIST_1:0 "Socialist Friendship Alliance"
+ FACTION_NAME_COMMUNIST_2:0 "People's Mutual Assistance Treaty Organization"

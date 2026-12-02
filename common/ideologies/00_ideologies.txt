@@ -44,7 +44,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0.3
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -95,7 +94,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0.3
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -146,7 +144,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0.3
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -197,7 +194,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -246,7 +242,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -295,7 +290,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {
@@ -345,7 +339,6 @@ ideologies = {
 			lend_lease_tension = 0
 			send_volunteers_tension = 0
 			guarantee_tension = 0
-			take_states_cost_factor = 1.0
 		}
 
 		faction_modifiers = {

@@ -108,3 +108,7 @@ set_technology = {
 add_ideas = ma_volunteer_army
 add_ideas = ma_nuclear_deterrent
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders.txt）
+recruit_character = USA_bill_clinton
+# <<< ma_leaders

@@ -1,0 +1,24 @@
+# Millennium Age: 仮の汎用国家方針ツリー
+# バニラの国家方針は replace_path で外した。ツリーが1つもないと不具合が出るおそれがあるので、
+# default = yes の空に近いツリーを1つ置いておく。中身は今後作る。
+focus_tree = {
+	id = ma_generic_focus
+	country = {
+		factor = 1
+	}
+	default = yes
+	reset_on_civilwar = no
+
+	focus = {
+		id = ma_focus_placeholder
+		icon = GFX_goal_unknown
+		x = 0
+		y = 0
+		cost = 10
+		available = {
+			always = no
+		}
+		completion_reward = {
+		}
+	}
+}

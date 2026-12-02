@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # Millennium Age: 雑多な追加ローカライズ（エラー修正で追加）
+ modifier_experience_gain_ma_ca_combat_factor:0 "巡洋艦の戦闘で得る経験値"
+ modifier_experience_gain_ma_ca_mission_factor:0 "巡洋艦の任務で得る経験値"
+ modifier_experience_gain_ma_ca_training_factor:0 "巡洋艦の訓練で得る経験値"
+ modifier_experience_gain_ma_cv_combat_factor:0 "空母の戦闘で得る経験値"
+ modifier_experience_gain_ma_cv_mission_factor:0 "空母の任務で得る経験値"
+ modifier_experience_gain_ma_cv_training_factor:0 "空母の訓練で得る経験値"
+ modifier_experience_gain_ma_dd_combat_factor:0 "駆逐艦の戦闘で得る経験値"
+ modifier_experience_gain_ma_dd_mission_factor:0 "駆逐艦の任務で得る経験値"
+ modifier_experience_gain_ma_dd_training_factor:0 "駆逐艦の訓練で得る経験値"
+ modifier_experience_gain_ma_ff_combat_factor:0 "フリゲートの戦闘で得る経験値"
+ modifier_experience_gain_ma_ff_mission_factor:0 "フリゲートの任務で得る経験値"
+ modifier_experience_gain_ma_ff_training_factor:0 "フリゲートの訓練で得る経験値"
+ modifier_experience_gain_ma_ss_combat_factor:0 "潜水艦の戦闘で得る経験値"
+ modifier_experience_gain_ma_ss_mission_factor:0 "潜水艦の任務で得る経験値"
+ modifier_experience_gain_ma_ss_training_factor:0 "潜水艦の訓練で得る経験値"

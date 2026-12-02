@@ -1328,9 +1328,6 @@ technologies = {
 		is_special_project_tech = yes
 
 		
-		guided_missile = { 
-			air_range = 0.25
-		}
 
 		#rocket_artillery = {
 		#	soft_attack = 0.1
@@ -1346,9 +1343,6 @@ technologies = {
 		#}
 		category_rocket_artillery = {
 			soft_attack = 0.1
-		}
-		rocket_battery = {
-			soft_attack = 0.05
 		}
 
 		research_cost = 1
@@ -1442,18 +1436,6 @@ technologies = {
 		
 
 		
-		rocket_artillery = {
-			soft_attack = 0.05
-		}
-		rocket_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		mot_rocket_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		motorized_rocket_brigade = {
-			soft_attack = 0.05
-		}
 		
 	#	path = {
 	#		leads_to_tech = advanced_rocket_engines 
@@ -1485,15 +1467,6 @@ technologies = {
 		
 
 		
-		rocket_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		mot_rocket_artillery_brigade = {
-			soft_attack = 0.05
-		}
-		motorized_rocket_brigade = {
-			soft_attack = 0.05
-		}
 		
 		research_cost = 1.5
 		start_year = 1946

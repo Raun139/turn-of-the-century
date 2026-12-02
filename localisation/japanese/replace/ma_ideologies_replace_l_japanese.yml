@@ -1,0 +1,7 @@
+﻿l_japanese:
+ # Millennium Age: バニラと同じキーなので replace に置いて確実に上書きする
+ authoritarian:0 "権威主義"
+ centrism:0 "中道主義"
+ centrism_desc:0 ""
+ FACTION_NAME_COMMUNIST_1:0 "社会主義友好同盟"
+ FACTION_NAME_COMMUNIST_2:0 "人民相互援助条約機構"

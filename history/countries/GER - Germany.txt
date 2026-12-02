@@ -104,3 +104,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders.txt）
+recruit_character = GER_gerhard_schroeder
+# <<< ma_leaders

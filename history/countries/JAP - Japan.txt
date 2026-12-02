@@ -102,3 +102,7 @@ set_technology = {
 }
 add_ideas = ma_volunteer_army
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders.txt）
+recruit_character = JAP_keizo_obuchi
+# <<< ma_leaders

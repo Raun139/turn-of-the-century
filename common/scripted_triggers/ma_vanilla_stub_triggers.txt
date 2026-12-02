@@ -1,0 +1,27 @@
+# Millennium Age: バニラの国別 scripted trigger を空ファイルで無効化したが、
+# 残したバニラの汎用ファイル（00_on_actions、Generic.txt、diplomacy_scripted_triggers、襲撃、経済法など）から
+# 参照されているものだけ、ここで代わりに定義する。
+
+# 中国（このmodでは PRC＝中華人民共和国、CHI＝台湾）
+is_literally_china = {
+	original_tag = PRC
+}
+# 1930年代の中国の軍閥。2000年には存在しない
+is_chinese_warlord = {
+	always = no
+}
+
+# 1930年代ドイツのメフォ手形・占領地の段階
+GER_has_mefo_bills = { always = no }
+GER_occupied_states_level_0 = { always = no }
+GER_occupied_states_level_1 = { always = no }
+GER_occupied_states_level_2 = { always = no }
+GER_occupied_states_level_3 = { always = no }
+GER_occupied_states_level_4 = { always = no }
+GER_occupied_states_level_5 = { always = no }
+
+# DLC（Arms Against Tyranny）のデンマーク
+DEN_aat = { always = no }
+# 1930年代アメリカ議会・フィリピン
+congress_high_support_trigger = { always = no }
+PHI_SEA = { always = no }

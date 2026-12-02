@@ -1,0 +1,153 @@
+# Millennium Age: バニラに名前リストがない小国の人名（指導者・将軍の自動生成用）。仮の一覧
+# 北朝鮮（NKO）は韓国（KOR）の一覧を流用
+
+ATG = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Bird Lovell Baldwin Lake Benjamin }
+}
+
+GRD = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Bishop Gairy Brathwaite Mitchell Fedon }
+}
+
+LCA = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Compton Anthony Lewis Chastanet Louisy Pierre }
+}
+
+DMA = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Charles Douglas Skerrit Christian Savarin Joseph }
+}
+
+BRB = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Arthur Sandiford Barrow Adams Mottley Haynes Worrell }
+}
+
+MRS = {
+	male = {
+		names = { Anerood Navin Paul Ramgoolam Pravind Seewoosagur Jean Pierre Ashok Rajesh Vishnu Gaetan Michel Cassam Alan Xavier Kailash Raj Satish Dev }
+	}
+	female = {
+		names = { Marie Anne Lalita Priya Sheila Shirin Sylvie Nathalie Indira Leela Monique Danielle }
+	}
+	surnames = { Jugnauth Ramgoolam Berenger Duval Bheenick Purryag Uteem Boolell Collendavelloo Gungapersad Lam Ng Fokeer Ramdin Hossen Labelle Moutou }
+}
+
+SEY = {
+	male = {
+		names = { "France-Albert" James Danny Joseph Patrick Ralph "Jean-Paul" Marc Michel Andre Wavel Bernard Guy Philippe }
+	}
+	female = {
+		names = { Marie Anne Bernadette Sylvette Flory Jeanne Simone "Marie-Louise" Rose }
+	}
+	surnames = { Rene Mancham Michel Faure Ramkalawan Pillay Adam Hoareau Belmont Dogley Lionnet Payet Morel Larue Delorie }
+}
+
+COM = {
+	male = {
+		names = { Ahmed Azali Mohamed Said Abdallah Ali Taki Ibrahim Hamada Saandi Houmed Moussa Youssouf Ikililou Djaffar }
+	}
+	female = {
+		names = { Fatima Zainaba Hadidja Mariama Echati Moinaecha Saida Amina Sitti }
+	}
+	surnames = { Abdallah Assoumani Djohar Taki Halidi Sambi Dhoinine Bacar Ahmed Mohamed Saandi "Mzé" Soilihi }
+}
+
+STP = {
+	male = {
+		names = { Miguel Manuel Fradique Patrice Evaristo Guilherme Carlos Gabriel Rafael Leonel Jorge Joaquim "Tomé" }
+	}
+	female = {
+		names = { Maria Ana Alda Elsa "Graça" Celmira Isabel Fernanda }
+	}
+	surnames = { Trovoada "Pinto da Costa" "de Menezes" Carvalho Vaz "Graça" Fortes Neves Bandeira Pereira "Espírito Santo" Ramos }
+}
+
+SWZ = {
+	male = {
+		names = { Mswati Sobhuza Barnabas Obed Sibusiso Themba Jabulani Mandla Sipho Bongani Vusi Lomvula Mabandla Prince }
+	}
+	female = {
+		names = { Ntombi Thandi Nomsa Lindiwe Zanele Busisiwe Phindile Sibongile }
+	}
+	surnames = { Dlamini Mabuza Shongwe Simelane Nkambule Masilela Hlophe Mamba Maseko Nxumalo Ngwenya Magagula }
+}
+
+KIR = {
+	male = {
+		names = { Teburoro Ieremia Anote Taneti Tinian Baraniko Ruiti Banuera Teatao Kaitu Tetaua Iotebwa }
+	}
+	female = {
+		names = { Tekarei Teretia Taoaba Nei Rereua Kaboua }
+	}
+	surnames = { Tito Tabai Tong Maamau Mamau Tebuke Moanibuka Tioti Kiritome Teiwaki Ruatu }
+}
+
+TUV = {
+	male = {
+		names = { Ionatana Bikenibeu Kausea Saufatu Toaripi Apisai Maatia Enele Kamuta Taukelina Faimalaga Koloa }
+	}
+	female = {
+		names = { Pelenike Fusi Seluka Malia Lose Telesia Afelee }
+	}
+	surnames = { Ionatana Paeniu Natano Sopoaga Toafa Ielemia Latasi Puapua Italeli Kofe Tausi }
+}
+
+NRU = {
+	male = {
+		names = { Bernard Rene Kinza Ludwig Marcus Ludwig David Lionel Sprent Hammer Riddell Shadlog }
+	}
+	female = {
+		names = { Charmaine Ruby Valdon Ludwina Vicki }
+	}
+	surnames = { Dowiyogo Harris Clodumar Scotty Stephen Waqa Adeang Aingimea Detenamo Kun Dabwido DeRoburt }
+}
+
+MHL = {
+	male = {
+		names = { Imata Kessai Litokwa Christopher Amatlain Tony Jurelang Hilda Tommy Carl David Casten Alvin }
+	}
+	female = {
+		names = { Hilda Daisy Evelyn Bilimon Neijon }
+	}
+	surnames = { Kabua Note Tomeing Loeak Zackhras Heine Jacklick Nemra deBrum Kilma Matthew Silk }
+}
+
+NKO = {
+	male = {
+		names = { ""Hee-Seok"" ""Jae-Hoon"" ""Shin-Woo"" Sang Gun Kwang Woong Chul Hyuk ""Yoon-Gi"" ""Han-gyeol"" }
+	}
+	female = {
+		names = { ""Ae-jung"" Bora ""Chae-won"" ""Hye-ja"" ""Ji-young"" ""Seong-ja"" Sora ""Yeo-jin"" ""Kyung-hee"" }
+	}
+	surnames = { Kim Cho Lee Park Jeong Choe Jang Yun Rim Ryu Gang }
+	callsigns = { }
+}

@@ -1,0 +1,8 @@
+ma_gas
+ma_power_coal
+ma_power_gas
+ma_power_oil
+ma_power_nuclear
+ma_power_hydro
+ma_power_renewable
+ma_interest_rate

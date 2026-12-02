@@ -1,4 +1,4 @@
-﻿# Millennium Age: バニラのコピー。兵役法の判定を ma_ の兵役法に置き換え（tools/military_gen では生成しない手作業の上書き）
+# Millennium Age: バニラのコピー。兵役法の判定を ma_ の兵役法に置き換え（tools/military_gen では生成しない手作業の上書き）
 has_unsupported_economic_law = {
 	if = {
 		limit = {

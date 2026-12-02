@@ -1,0 +1,17 @@
+﻿l_english:
+ # Millennium Age: misc localisation added while fixing errors
+ modifier_experience_gain_ma_ca_combat_factor:0 "Cruiser Combat Experience Gain"
+ modifier_experience_gain_ma_ca_mission_factor:0 "Cruiser Mission Experience Gain"
+ modifier_experience_gain_ma_ca_training_factor:0 "Cruiser Training Experience Gain"
+ modifier_experience_gain_ma_cv_combat_factor:0 "Carrier Combat Experience Gain"
+ modifier_experience_gain_ma_cv_mission_factor:0 "Carrier Mission Experience Gain"
+ modifier_experience_gain_ma_cv_training_factor:0 "Carrier Training Experience Gain"
+ modifier_experience_gain_ma_dd_combat_factor:0 "Destroyer Combat Experience Gain"
+ modifier_experience_gain_ma_dd_mission_factor:0 "Destroyer Mission Experience Gain"
+ modifier_experience_gain_ma_dd_training_factor:0 "Destroyer Training Experience Gain"
+ modifier_experience_gain_ma_ff_combat_factor:0 "Frigate Combat Experience Gain"
+ modifier_experience_gain_ma_ff_mission_factor:0 "Frigate Mission Experience Gain"
+ modifier_experience_gain_ma_ff_training_factor:0 "Frigate Training Experience Gain"
+ modifier_experience_gain_ma_ss_combat_factor:0 "Submarine Combat Experience Gain"
+ modifier_experience_gain_ma_ss_mission_factor:0 "Submarine Mission Experience Gain"
+ modifier_experience_gain_ma_ss_training_factor:0 "Submarine Training Experience Gain"

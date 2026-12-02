@@ -1,0 +1,10 @@
+# Millennium Age: バニラの国別 scripted effect を空ファイルで無効化したが、
+# 残したバニラの汎用ファイル（00_on_actions、Generic.txt、経済法）から呼ばれているものだけ、
+# 何もしない効果として定義する。
+GER_remove_mefo_bills = { }
+GER_add_mefo_bills_penalty = { }
+GER_reduce_mefo_bills_penalty = { }
+GER_setup_faction_wide_aoe_effects_from = { }
+warlord_rule_all_parties = { }
+CHI_set_ally_strat_on_current_leader = { }
+USA_congress_large_opposition = { }
