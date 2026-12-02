@@ -1,0 +1,99 @@
+# Millennium Age: 発電所（energy-design.md）
+# 電力はスクリプト（ma_energy_update）で段階×電力として数える / country_resource_<燃料>: 段階あたりの燃料消費（マイナス）
+buildings = {
+
+	ma_power_coal = {
+		base_cost = 6000
+		icon_frame = 10
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		country_modifiers = {
+			modifiers = {
+				country_resource_coal = -8
+			}
+		}
+		level_cap = {
+			state_max = 4
+			shares_slots = no
+		}
+	}
+
+	ma_power_gas = {
+		base_cost = 4500
+		icon_frame = 14
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		country_modifiers = {
+			modifiers = {
+				country_resource_ma_gas = -8
+			}
+		}
+		level_cap = {
+			state_max = 4
+			shares_slots = no
+		}
+	}
+
+	ma_power_oil = {
+		base_cost = 4500
+		icon_frame = 10
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		country_modifiers = {
+			modifiers = {
+				country_resource_oil = -8
+			}
+		}
+		level_cap = {
+			state_max = 3
+			shares_slots = no
+		}
+	}
+
+	ma_power_nuclear = {
+		base_cost = 40000
+		icon_frame = 27
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		is_buildable = no	# ディシジョンで建設する
+		level_cap = {
+			state_max = 2
+			shares_slots = no
+		}
+	}
+
+	ma_power_hydro = {
+		base_cost = 20000
+		icon_frame = 25
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		is_buildable = no	# ディシジョンで建設する
+		level_cap = {
+			state_max = 2
+			shares_slots = no
+		}
+	}
+
+	ma_power_renewable = {
+		base_cost = 7000
+		icon_frame = 31
+		show_on_map = 0
+		value = 3
+		show_modifier = yes
+		infrastructure_construction_effect = yes
+		level_cap = {
+			state_max = 5
+			shares_slots = no
+		}
+	}
+}

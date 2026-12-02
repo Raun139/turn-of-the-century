@@ -19,8 +19,8 @@ guiTypes = {
 	containerWindowType = {
 		name = "ma_finance_window"
 		orientation = center
-		position = { x = -450 y = -291 }
-		size = { width = 900 height = 582 }
+		position = { x = -450 y = -301 }
+		size = { width = 900 height = 602 }
 		moveable = yes
 		clipping = no
 
@@ -135,8 +135,26 @@ guiTypes = {
 			format = left
 		}
 		instantTextBoxType = {
+			name = "ma_fin_energy_label"
+			position = { x = 28 y = 219 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_ENERGY_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_energy_value"
+			position = { x = 201 y = 219 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_ENERGY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
 			name = "ma_fin_revenue_section_header"
-			position = { x = 28 y = 230 }
+			position = { x = 28 y = 256 }
 			font = "hoi_18mbs"
 			text = "MA_FIN_REVENUE_SECTION_HEADER"
 			maxWidth = 300
@@ -145,7 +163,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_personal_label"
-			position = { x = 28 y = 268 }
+			position = { x = 28 y = 294 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_PERSONAL_LABEL"
 			maxWidth = 110
@@ -154,7 +172,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_personal_value"
-			position = { x = 138 y = 268 }
+			position = { x = 138 y = 294 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_PERSONAL_VALUE"
 			maxWidth = 228
@@ -163,19 +181,19 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "ma_fin_personal_down_button"
-			position = { x = 376 y = 265 }
+			position = { x = 376 y = 291 }
 			spriteType = "GFX_ma_fin_btn_minus"
 			pdx_tooltip = "MA_FIN_PERSONAL_DOWN_BUTTON"
 		}
 		buttonType = {
 			name = "ma_fin_personal_up_button"
-			position = { x = 406 y = 265 }
+			position = { x = 406 y = 291 }
 			spriteType = "GFX_ma_fin_btn_plus"
 			pdx_tooltip = "MA_FIN_PERSONAL_UP_BUTTON"
 		}
 		instantTextBoxType = {
 			name = "ma_fin_corporate_label"
-			position = { x = 28 y = 302 }
+			position = { x = 28 y = 328 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_CORPORATE_LABEL"
 			maxWidth = 110
@@ -184,7 +202,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_corporate_value"
-			position = { x = 138 y = 302 }
+			position = { x = 138 y = 328 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_CORPORATE_VALUE"
 			maxWidth = 228
@@ -193,19 +211,19 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "ma_fin_corporate_down_button"
-			position = { x = 376 y = 299 }
+			position = { x = 376 y = 325 }
 			spriteType = "GFX_ma_fin_btn_minus"
 			pdx_tooltip = "MA_FIN_CORPORATE_DOWN_BUTTON"
 		}
 		buttonType = {
 			name = "ma_fin_corporate_up_button"
-			position = { x = 406 y = 299 }
+			position = { x = 406 y = 325 }
 			spriteType = "GFX_ma_fin_btn_plus"
 			pdx_tooltip = "MA_FIN_CORPORATE_UP_BUTTON"
 		}
 		instantTextBoxType = {
 			name = "ma_fin_tax_efficiency_label"
-			position = { x = 28 y = 333 }
+			position = { x = 28 y = 359 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_TAX_EFFICIENCY_LABEL"
 			maxWidth = 170
@@ -214,7 +232,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_tax_efficiency_value"
-			position = { x = 201 y = 333 }
+			position = { x = 201 y = 359 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_TAX_EFFICIENCY_VALUE"
 			maxWidth = 229
@@ -223,7 +241,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_revenue_label"
-			position = { x = 28 y = 359 }
+			position = { x = 28 y = 385 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_REVENUE_LABEL"
 			maxWidth = 170
@@ -232,7 +250,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_revenue_value"
-			position = { x = 201 y = 359 }
+			position = { x = 201 y = 385 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_REVENUE_VALUE"
 			maxWidth = 229
@@ -241,7 +259,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_budget_header"
-			position = { x = 28 y = 396 }
+			position = { x = 28 y = 422 }
 			font = "hoi_18mbs"
 			text = "MA_FIN_BUDGET_HEADER"
 			maxWidth = 300
@@ -250,7 +268,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_interest_label"
-			position = { x = 28 y = 431 }
+			position = { x = 28 y = 457 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_INTEREST_LABEL"
 			maxWidth = 170
@@ -259,7 +277,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_interest_value"
-			position = { x = 201 y = 431 }
+			position = { x = 201 y = 457 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_INTEREST_VALUE"
 			maxWidth = 229
@@ -268,7 +286,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_expenditure_label"
-			position = { x = 28 y = 457 }
+			position = { x = 28 y = 483 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_EXPENDITURE_LABEL"
 			maxWidth = 170
@@ -277,7 +295,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_expenditure_value"
-			position = { x = 201 y = 457 }
+			position = { x = 201 y = 483 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_EXPENDITURE_VALUE"
 			maxWidth = 229
@@ -286,7 +304,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_balance_label"
-			position = { x = 28 y = 483 }
+			position = { x = 28 y = 509 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_BALANCE_LABEL"
 			maxWidth = 170
@@ -295,7 +313,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_balance_value"
-			position = { x = 201 y = 483 }
+			position = { x = 201 y = 509 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_BALANCE_VALUE"
 			maxWidth = 229
@@ -304,7 +322,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_debt_label"
-			position = { x = 28 y = 509 }
+			position = { x = 28 y = 535 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_DEBT_LABEL"
 			maxWidth = 170
@@ -313,7 +331,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_debt_value"
-			position = { x = 201 y = 509 }
+			position = { x = 201 y = 535 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_DEBT_VALUE"
 			maxWidth = 229
@@ -322,7 +340,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_debt_ratio_label"
-			position = { x = 28 y = 535 }
+			position = { x = 28 y = 561 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_DEBT_RATIO_LABEL"
 			maxWidth = 170
@@ -331,7 +349,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_debt_ratio_value"
-			position = { x = 201 y = 535 }
+			position = { x = 201 y = 561 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_DEBT_RATIO_VALUE"
 			maxWidth = 229
@@ -711,56 +729,62 @@ guiTypes = {
 			pdx_tooltip = "MA_FIN_EDUCATION_LEVEL_DESC"
 		}
 		iconType = {
+			name = "ma_fin_energy_hit"
+			position = { x = 28 y = 218 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_ENERGY_DESC"
+		}
+		iconType = {
 			name = "ma_fin_personal_hit"
-			position = { x = 28 y = 264 }
+			position = { x = 28 y = 290 }
 			spriteType = "GFX_ma_fin_hit_tax"
 			pdx_tooltip = "MA_FIN_PERSONAL_DESC"
 		}
 		iconType = {
 			name = "ma_fin_corporate_hit"
-			position = { x = 28 y = 298 }
+			position = { x = 28 y = 324 }
 			spriteType = "GFX_ma_fin_hit_tax"
 			pdx_tooltip = "MA_FIN_CORPORATE_DESC"
 		}
 		iconType = {
 			name = "ma_fin_tax_efficiency_hit"
-			position = { x = 28 y = 332 }
+			position = { x = 28 y = 358 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_TAX_EFFICIENCY_DESC"
 		}
 		iconType = {
 			name = "ma_fin_revenue_hit"
-			position = { x = 28 y = 358 }
+			position = { x = 28 y = 384 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_REVENUE_DESC"
 		}
 		iconType = {
 			name = "ma_fin_interest_hit"
-			position = { x = 28 y = 430 }
+			position = { x = 28 y = 456 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_INTEREST_DESC"
 		}
 		iconType = {
 			name = "ma_fin_expenditure_hit"
-			position = { x = 28 y = 456 }
+			position = { x = 28 y = 482 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_EXPENDITURE_DESC"
 		}
 		iconType = {
 			name = "ma_fin_balance_hit"
-			position = { x = 28 y = 482 }
+			position = { x = 28 y = 508 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_BALANCE_DESC"
 		}
 		iconType = {
 			name = "ma_fin_debt_hit"
-			position = { x = 28 y = 508 }
+			position = { x = 28 y = 534 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_DEBT_DESC"
 		}
 		iconType = {
 			name = "ma_fin_debt_ratio_hit"
-			position = { x = 28 y = 534 }
+			position = { x = 28 y = 560 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_DEBT_RATIO_DESC"
 		}

@@ -1,0 +1,38 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = ma_energy_started } }
+				set_global_flag = ma_energy_started
+				ma_energy_add_gas_deposits = yes
+				every_country = {
+					ma_energy_init = yes
+				}
+				ma_energy_set_nuclear_flags = yes
+			}
+		}
+	}
+
+	# 国ごとに毎週: 充足率と罰則
+	on_weekly = {
+		effect = {
+			if = {
+				limit = { has_country_flag = ma_energy_initialized }
+				ma_energy_weekly = yes
+			}
+		}
+	}
+
+	# 国ごとに毎月: 発電所の集計・燃料不足・AIの建設
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { has_country_flag = ma_energy_initialized } }
+				ma_energy_init = yes
+			}
+			else = {
+				ma_energy_update = yes
+			}
+		}
+	}
+}

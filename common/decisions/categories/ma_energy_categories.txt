@@ -1,0 +1,10 @@
+ma_energy_category = {
+	icon = generic_economy
+	visible = {
+		OR = {
+			has_country_flag = ma_civil_nuclear
+			any_owned_state = { has_state_flag = ma_hydro_site }
+		}
+	}
+	priority = 50
+}

@@ -1,0 +1,10 @@
+# Millennium Age: 追加の資源
+# 資源を増やしたら NDefines.NAI.MIN_FACTORIES_TO_WANT_TO_IMPORT の配列も更新すること
+resources = {
+	# 天然ガス: ガス火力発電所の燃料
+	ma_gas = {
+		icon_frame = 8
+		cic = 0.125
+		convoys = 0.1
+	}
+}

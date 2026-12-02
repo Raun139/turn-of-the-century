@@ -1,0 +1,866 @@
+###############################################################
+# Millennium Age - 電力システム（energy-design.md）
+# 工場1つ＝電力1。電力は発電所（州の建物）が生む。燃料は発電所が消費する
+#
+# 発電所（段階あたり）
+#   ma_power_coal       電力  4  燃料 coal 8     上限 4/州
+#   ma_power_gas        電力  4  燃料 ma_gas 8   上限 4/州
+#   ma_power_oil        電力  4  燃料 oil 8      上限 3/州
+#   ma_power_nuclear    電力 12  燃料 なし         上限 2/州
+#   ma_power_hydro      電力  5  燃料 なし         上限 2/州
+#   ma_power_renewable  電力  2  燃料 なし         上限 5/州
+#
+# 国の変数
+#   ma_mix_<種類>        開始時の電源構成（割合）
+#   ma_power_levels_<種類> 発電所の段階の合計（毎月更新）
+#   ma_power_supply      発電量（燃料不足を反映）    ma_power_demand  需要（工場数）
+#   ma_energy_ratio      充足率（バニラの energy_ratio。毎月更新、財政が使う）
+#   ma_energy_fuel_penalty 燃料不足による発電効率の低下（energy_gain_factor に渡す）
+###############################################################
+
+# 開始時の電源構成
+ma_energy_set_mix = {
+	if = {
+		limit = { original_tag = USA }
+		set_variable = { ma_mix_coal = 0.52 }
+		set_variable = { ma_mix_gas = 0.16 }
+		set_variable = { ma_mix_oil = 0.03 }
+		set_variable = { ma_mix_nuclear = 0.2 }
+		set_variable = { ma_mix_hydro = 0.07 }
+		set_variable = { ma_mix_renewable = 0.02 }
+	}
+	else_if = {
+		limit = { original_tag = JAP }
+		set_variable = { ma_mix_coal = 0.22 }
+		set_variable = { ma_mix_gas = 0.26 }
+		set_variable = { ma_mix_oil = 0.13 }
+		set_variable = { ma_mix_nuclear = 0.31 }
+		set_variable = { ma_mix_hydro = 0.08 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = PRC }
+		set_variable = { ma_mix_coal = 0.78 }
+		set_variable = { ma_mix_gas = 0.01 }
+		set_variable = { ma_mix_oil = 0.03 }
+		set_variable = { ma_mix_nuclear = 0.01 }
+		set_variable = { ma_mix_hydro = 0.17 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = GER }
+		set_variable = { ma_mix_coal = 0.52 }
+		set_variable = { ma_mix_gas = 0.09 }
+		set_variable = { ma_mix_oil = 0.01 }
+		set_variable = { ma_mix_nuclear = 0.3 }
+		set_variable = { ma_mix_hydro = 0.04 }
+		set_variable = { ma_mix_renewable = 0.04 }
+	}
+	else_if = {
+		limit = { original_tag = FRA }
+		set_variable = { ma_mix_coal = 0.06 }
+		set_variable = { ma_mix_gas = 0.02 }
+		set_variable = { ma_mix_oil = 0.02 }
+		set_variable = { ma_mix_nuclear = 0.77 }
+		set_variable = { ma_mix_hydro = 0.13 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = SOV }
+		set_variable = { ma_mix_coal = 0.19 }
+		set_variable = { ma_mix_gas = 0.42 }
+		set_variable = { ma_mix_oil = 0.05 }
+		set_variable = { ma_mix_nuclear = 0.15 }
+		set_variable = { ma_mix_hydro = 0.19 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = ENG }
+		set_variable = { ma_mix_coal = 0.32 }
+		set_variable = { ma_mix_gas = 0.39 }
+		set_variable = { ma_mix_oil = 0.02 }
+		set_variable = { ma_mix_nuclear = 0.23 }
+		set_variable = { ma_mix_hydro = 0.02 }
+		set_variable = { ma_mix_renewable = 0.02 }
+	}
+	else_if = {
+		limit = { original_tag = RAJ }
+		set_variable = { ma_mix_coal = 0.7 }
+		set_variable = { ma_mix_gas = 0.09 }
+		set_variable = { ma_mix_oil = 0.05 }
+		set_variable = { ma_mix_nuclear = 0.03 }
+		set_variable = { ma_mix_hydro = 0.13 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = ITA }
+		set_variable = { ma_mix_coal = 0.11 }
+		set_variable = { ma_mix_gas = 0.38 }
+		set_variable = { ma_mix_oil = 0.31 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.17 }
+		set_variable = { ma_mix_renewable = 0.03 }
+	}
+	else_if = {
+		limit = { original_tag = KOR }
+		set_variable = { ma_mix_coal = 0.38 }
+		set_variable = { ma_mix_gas = 0.1 }
+		set_variable = { ma_mix_oil = 0.12 }
+		set_variable = { ma_mix_nuclear = 0.39 }
+		set_variable = { ma_mix_hydro = 0.01 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = CAN }
+		set_variable = { ma_mix_coal = 0.19 }
+		set_variable = { ma_mix_gas = 0.05 }
+		set_variable = { ma_mix_oil = 0.02 }
+		set_variable = { ma_mix_nuclear = 0.12 }
+		set_variable = { ma_mix_hydro = 0.62 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = BRA }
+		set_variable = { ma_mix_coal = 0.03 }
+		set_variable = { ma_mix_gas = 0.01 }
+		set_variable = { ma_mix_oil = 0.04 }
+		set_variable = { ma_mix_nuclear = 0.01 }
+		set_variable = { ma_mix_hydro = 0.88 }
+		set_variable = { ma_mix_renewable = 0.03 }
+	}
+	else_if = {
+		limit = { original_tag = SAU }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.45 }
+		set_variable = { ma_mix_oil = 0.55 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = PER }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.7 }
+		set_variable = { ma_mix_oil = 0.2 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.1 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = SPR }
+		set_variable = { ma_mix_coal = 0.36 }
+		set_variable = { ma_mix_gas = 0.09 }
+		set_variable = { ma_mix_oil = 0.1 }
+		set_variable = { ma_mix_nuclear = 0.28 }
+		set_variable = { ma_mix_hydro = 0.13 }
+		set_variable = { ma_mix_renewable = 0.04 }
+	}
+	else_if = {
+		limit = { original_tag = AST }
+		set_variable = { ma_mix_coal = 0.8 }
+		set_variable = { ma_mix_gas = 0.1 }
+		set_variable = { ma_mix_oil = 0.01 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.08 }
+		set_variable = { ma_mix_renewable = 0.01 }
+	}
+	else_if = {
+		limit = { original_tag = MEX }
+		set_variable = { ma_mix_coal = 0.09 }
+		set_variable = { ma_mix_gas = 0.2 }
+		set_variable = { ma_mix_oil = 0.47 }
+		set_variable = { ma_mix_nuclear = 0.04 }
+		set_variable = { ma_mix_hydro = 0.17 }
+		set_variable = { ma_mix_renewable = 0.03 }
+	}
+	else_if = {
+		limit = { original_tag = UKR }
+		set_variable = { ma_mix_coal = 0.29 }
+		set_variable = { ma_mix_gas = 0.18 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0.45 }
+		set_variable = { ma_mix_hydro = 0.08 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = TUR }
+		set_variable = { ma_mix_coal = 0.31 }
+		set_variable = { ma_mix_gas = 0.37 }
+		set_variable = { ma_mix_oil = 0.07 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.25 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = POL }
+		set_variable = { ma_mix_coal = 0.96 }
+		set_variable = { ma_mix_gas = 0.01 }
+		set_variable = { ma_mix_oil = 0.01 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.02 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = CHI }
+		set_variable = { ma_mix_coal = 0.5 }
+		set_variable = { ma_mix_gas = 0.1 }
+		set_variable = { ma_mix_oil = 0.12 }
+		set_variable = { ma_mix_nuclear = 0.22 }
+		set_variable = { ma_mix_hydro = 0.06 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = SWE }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0 }
+		set_variable = { ma_mix_oil = 0.03 }
+		set_variable = { ma_mix_nuclear = 0.39 }
+		set_variable = { ma_mix_hydro = 0.54 }
+		set_variable = { ma_mix_renewable = 0.04 }
+	}
+	else_if = {
+		limit = { original_tag = NOR }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.01 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.99 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = SAF }
+		set_variable = { ma_mix_coal = 0.92 }
+		set_variable = { ma_mix_gas = 0 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0.07 }
+		set_variable = { ma_mix_hydro = 0.01 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = INS }
+		set_variable = { ma_mix_coal = 0.37 }
+		set_variable = { ma_mix_gas = 0.27 }
+		set_variable = { ma_mix_oil = 0.2 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.1 }
+		set_variable = { ma_mix_renewable = 0.06 }
+	}
+	else_if = {
+		limit = { original_tag = EGY }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.55 }
+		set_variable = { ma_mix_oil = 0.25 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.2 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = ARG }
+		set_variable = { ma_mix_coal = 0.02 }
+		set_variable = { ma_mix_gas = 0.52 }
+		set_variable = { ma_mix_oil = 0.04 }
+		set_variable = { ma_mix_nuclear = 0.07 }
+		set_variable = { ma_mix_hydro = 0.35 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = HOL }
+		set_variable = { ma_mix_coal = 0.28 }
+		set_variable = { ma_mix_gas = 0.58 }
+		set_variable = { ma_mix_oil = 0.04 }
+		set_variable = { ma_mix_nuclear = 0.04 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0.06 }
+	}
+	else_if = {
+		limit = { original_tag = BEL }
+		set_variable = { ma_mix_coal = 0.15 }
+		set_variable = { ma_mix_gas = 0.24 }
+		set_variable = { ma_mix_oil = 0.02 }
+		set_variable = { ma_mix_nuclear = 0.58 }
+		set_variable = { ma_mix_hydro = 0.01 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = SWI }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0 }
+		set_variable = { ma_mix_oil = 0.02 }
+		set_variable = { ma_mix_nuclear = 0.38 }
+		set_variable = { ma_mix_hydro = 0.58 }
+		set_variable = { ma_mix_renewable = 0.02 }
+	}
+	else_if = {
+		limit = { original_tag = CZE }
+		set_variable = { ma_mix_coal = 0.75 }
+		set_variable = { ma_mix_gas = 0.05 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0.19 }
+		set_variable = { ma_mix_hydro = 0.01 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = PAK }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.33 }
+		set_variable = { ma_mix_oil = 0.39 }
+		set_variable = { ma_mix_nuclear = 0.02 }
+		set_variable = { ma_mix_hydro = 0.26 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = VEN }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.2 }
+		set_variable = { ma_mix_oil = 0.07 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.73 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = QAT }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 1.0 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = KUW }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.25 }
+		set_variable = { ma_mix_oil = 0.75 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = UAE }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.95 }
+		set_variable = { ma_mix_oil = 0.05 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = ALG }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0.96 }
+		set_variable = { ma_mix_oil = 0.03 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.01 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = IRQ }
+		set_variable = { ma_mix_coal = 0 }
+		set_variable = { ma_mix_gas = 0 }
+		set_variable = { ma_mix_oil = 0.95 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.05 }
+		set_variable = { ma_mix_renewable = 0 }
+	}
+	else_if = {
+		limit = { original_tag = ISR }
+		set_variable = { ma_mix_coal = 0.75 }
+		set_variable = { ma_mix_gas = 0 }
+		set_variable = { ma_mix_oil = 0.24 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0 }
+		set_variable = { ma_mix_renewable = 0.01 }
+	}
+	else_if = {
+		limit = { original_tag = FIN }
+		set_variable = { ma_mix_coal = 0.22 }
+		set_variable = { ma_mix_gas = 0.14 }
+		set_variable = { ma_mix_oil = 0 }
+		set_variable = { ma_mix_nuclear = 0.32 }
+		set_variable = { ma_mix_hydro = 0.21 }
+		set_variable = { ma_mix_renewable = 0.11 }
+	}
+	else = {
+		# 表にない国: 自国の資源から決める
+		set_variable = { ma_mix_coal = 0.3 }
+		set_variable = { ma_mix_gas = 0.2 }
+		set_variable = { ma_mix_oil = 0.4 }
+		set_variable = { ma_mix_nuclear = 0 }
+		set_variable = { ma_mix_hydro = 0.1 }
+		set_variable = { ma_mix_renewable = 0 }
+		if = {
+			limit = { any_owned_state = { has_resources_amount = { resource = coal amount > 9 } } }
+			set_variable = { ma_mix_coal = 0.6 }
+			set_variable = { ma_mix_oil = 0.1 }
+		}
+		else_if = {
+			limit = { any_owned_state = { has_resources_amount = { resource = ma_gas amount > 9 } } }
+			set_variable = { ma_mix_gas = 0.6 }
+			set_variable = { ma_mix_coal = 0.1 }
+			set_variable = { ma_mix_oil = 0.2 }
+		}
+	}
+}
+
+# 需要（工場数）→ temp ma_e_demand
+ma_energy_count_demand = {
+	set_temp_variable = { ma_e_demand = num_of_civilian_factories }
+	add_to_temp_variable = { ma_e_demand = num_of_military_factories }
+	add_to_temp_variable = { ma_e_demand = num_of_naval_factories }
+}
+
+# 開始時の発電所の配置（国ごとに1回）
+ma_energy_init = {
+	ma_energy_set_mix = yes
+	ma_energy_count_demand = yes
+	# 必要な電力 = 需要 - 基本の発電量
+	set_temp_variable = { ma_e_target = ma_e_demand }
+	subtract_from_temp_variable = { ma_e_target = 0 }
+	clamp_temp_variable = { var = ma_e_target min = 0 max = 100000 }
+	set_temp_variable = { ma_need_coal = ma_e_target }
+	multiply_temp_variable = { ma_need_coal = ma_mix_coal }
+	divide_temp_variable = { ma_need_coal = 4 }
+	add_to_temp_variable = { ma_need_coal = 0.499 }
+	round_temp_variable = ma_need_coal
+	set_temp_variable = { ma_need_gas = ma_e_target }
+	multiply_temp_variable = { ma_need_gas = ma_mix_gas }
+	divide_temp_variable = { ma_need_gas = 4 }
+	add_to_temp_variable = { ma_need_gas = 0.499 }
+	round_temp_variable = ma_need_gas
+	set_temp_variable = { ma_need_oil = ma_e_target }
+	multiply_temp_variable = { ma_need_oil = ma_mix_oil }
+	divide_temp_variable = { ma_need_oil = 4 }
+	add_to_temp_variable = { ma_need_oil = 0.499 }
+	round_temp_variable = ma_need_oil
+	set_temp_variable = { ma_need_nuclear = ma_e_target }
+	multiply_temp_variable = { ma_need_nuclear = ma_mix_nuclear }
+	divide_temp_variable = { ma_need_nuclear = 12 }
+	add_to_temp_variable = { ma_need_nuclear = 0.499 }
+	round_temp_variable = ma_need_nuclear
+	set_temp_variable = { ma_need_hydro = ma_e_target }
+	multiply_temp_variable = { ma_need_hydro = ma_mix_hydro }
+	divide_temp_variable = { ma_need_hydro = 5 }
+	add_to_temp_variable = { ma_need_hydro = 0.499 }
+	round_temp_variable = ma_need_hydro
+	set_temp_variable = { ma_need_renewable = ma_e_target }
+	multiply_temp_variable = { ma_need_renewable = ma_mix_renewable }
+	divide_temp_variable = { ma_need_renewable = 2 }
+	add_to_temp_variable = { ma_need_renewable = 0.499 }
+	round_temp_variable = ma_need_renewable
+	# 水力は適地がないと置けないので、置ききれなかった分は石炭・石油に回す（下で処理）
+	# --- 石炭火力発電所 ---
+	every_controlled_state = {
+		limit = { has_resources_amount = { resource = coal amount > 0 } }
+		set_temp_variable = { ma_lv = building_level@ma_power_coal }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_coal > 0 }
+				check_variable = { ma_lv < 4 }
+			}
+			add_building_construction = { type = ma_power_coal level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_coal = 1 }
+		}
+	}
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_coal }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_coal > 0 }
+				check_variable = { ma_lv < 4 }
+			}
+			add_building_construction = { type = ma_power_coal level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_coal = 1 }
+		}
+	}
+	# --- ガス火力発電所 ---
+	every_controlled_state = {
+		limit = { has_resources_amount = { resource = ma_gas amount > 0 } }
+		set_temp_variable = { ma_lv = building_level@ma_power_gas }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_gas > 0 }
+				check_variable = { ma_lv < 4 }
+			}
+			add_building_construction = { type = ma_power_gas level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_gas = 1 }
+		}
+	}
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_gas }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_gas > 0 }
+				check_variable = { ma_lv < 4 }
+			}
+			add_building_construction = { type = ma_power_gas level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_gas = 1 }
+		}
+	}
+	# --- 石油火力発電所 ---
+	every_controlled_state = {
+		limit = { has_resources_amount = { resource = oil amount > 0 } }
+		set_temp_variable = { ma_lv = building_level@ma_power_oil }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_oil > 0 }
+				check_variable = { ma_lv < 3 }
+			}
+			add_building_construction = { type = ma_power_oil level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_oil = 1 }
+		}
+	}
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_oil }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_oil > 0 }
+				check_variable = { ma_lv < 3 }
+			}
+			add_building_construction = { type = ma_power_oil level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_oil = 1 }
+		}
+	}
+	# --- 原子力発電所 ---
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_nuclear }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_nuclear > 0 }
+				check_variable = { ma_lv < 2 }
+			}
+			add_building_construction = { type = ma_power_nuclear level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_nuclear = 1 }
+		}
+	}
+	# --- 水力発電所 ---
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_hydro }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_hydro > 0 }
+				check_variable = { ma_lv < 2 }
+			}
+			add_building_construction = { type = ma_power_hydro level = 1 instant_build = yes }
+			set_state_flag = ma_hydro_site
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_hydro = 1 }
+		}
+	}
+	# --- 再生可能エネルギー発電所 ---
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_renewable }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_renewable > 0 }
+				check_variable = { ma_lv < 5 }
+			}
+			add_building_construction = { type = ma_power_renewable level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_renewable = 1 }
+		}
+	}
+	# 置ききれなかった分（州が少ない国など）は、電力の量を合わせて石炭火力で埋める
+	set_temp_variable = { ma_left = 0 }
+	set_temp_variable = { ma_t = ma_need_coal }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_t = ma_need_gas }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_t = ma_need_oil }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_t = ma_need_nuclear }
+	multiply_temp_variable = { ma_t = 12 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_t = ma_need_hydro }
+	multiply_temp_variable = { ma_t = 5 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_t = ma_need_renewable }
+	multiply_temp_variable = { ma_t = 2 }
+	add_to_temp_variable = { ma_left = ma_t }
+	set_temp_variable = { ma_need_coal = ma_left }
+	divide_temp_variable = { ma_need_coal = 4 }
+	add_to_temp_variable = { ma_need_coal = 0.499 }
+	round_temp_variable = ma_need_coal
+	every_controlled_state = {
+		set_temp_variable = { ma_lv = building_level@ma_power_coal }
+		while_loop_effect = {
+			limit = {
+				check_variable = { ma_need_coal > 0 }
+				check_variable = { ma_lv < 4 }
+			}
+			add_building_construction = { type = ma_power_coal level = 1 instant_build = yes }
+			add_to_temp_variable = { ma_lv = 1 }
+			subtract_from_temp_variable = { ma_need_coal = 1 }
+		}
+	}
+
+	if = {
+		limit = { check_variable = { ma_mix_nuclear > 0 } }
+		set_country_flag = ma_civil_nuclear
+	}
+
+	set_variable = { ma_energy_ratio = 1 }
+	set_variable = { ma_mod_power_civ = 0 }
+	set_variable = { ma_mod_power_mil = 0 }
+	set_variable = { ma_mod_power_nav = 0 }
+	add_dynamic_modifier = { modifier = ma_energy_power }
+	set_country_flag = ma_energy_initialized
+	ma_energy_update = yes
+	ma_energy_weekly = yes
+}
+
+# 原子力を建てられる国（2000年に商業用原子炉を運転していた国）
+ma_energy_set_nuclear_flags = {
+	if = { limit = { country_exists = USA } USA = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = FRA } FRA = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = JAP } JAP = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = GER } GER = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SOV } SOV = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = ENG } ENG = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = KOR } KOR = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = CAN } CAN = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = UKR } UKR = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SWE } SWE = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SPR } SPR = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = BEL } BEL = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = CHI } CHI = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SWI } SWI = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = FIN } FIN = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = CZE } CZE = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SLO } SLO = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SLV } SLV = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = HUN } HUN = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = BUL } BUL = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = ROM } ROM = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = ARG } ARG = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = BRA } BRA = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = MEX } MEX = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = SAF } SAF = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = RAJ } RAJ = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = PAK } PAK = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = PRC } PRC = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = LIT } LIT = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = ARM } ARM = { set_country_flag = ma_civil_nuclear } }
+	if = { limit = { country_exists = HOL } HOL = { set_country_flag = ma_civil_nuclear } }
+}
+
+# 天然ガスの埋蔵（開始時に1回）
+ma_energy_add_gas_deposits = {
+	add_resource = { type = ma_gas amount = 150 state = 824 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 60 state = 516 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 20 state = 581 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 15 state = 582 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 10 state = 236 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 90 state = 375 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 60 state = 371 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 30 state = 374 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 20 state = 381 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 60 state = 470 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 50 state = 765 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 45 state = 412 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 15 state = 413 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 40 state = 859 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 8 state = 656 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 8 state = 1014 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 40 state = 110 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 40 state = 36 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 50 state = 136 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 50 state = 513 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 10 state = 663 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 40 state = 584 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 30 state = 585 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 10 state = 229 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 40 state = 1055 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 30 state = 333 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 10 state = 1023 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 20 state = 552 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 20 state = 558 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 15 state = 691 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 25 state = 477 show_state_in_tooltip = no }
+	add_resource = { type = ma_gas amount = 25 state = 512 show_state_in_tooltip = no }
+}
+
+# 毎月の更新（国のスコープ）: 発電所の集計と燃料不足。重い処理（州をまわる）は月1回にまとめる
+ma_energy_update = {
+	# 発電所の段階を数える（支配している州。爆撃で壊れた段階は数えない）
+	set_variable = { ma_power_levels_coal = 0 }
+	set_variable = { ma_power_levels_gas = 0 }
+	set_variable = { ma_power_levels_oil = 0 }
+	set_variable = { ma_power_levels_nuclear = 0 }
+	set_variable = { ma_power_levels_hydro = 0 }
+	set_variable = { ma_power_levels_renewable = 0 }
+	every_controlled_state = {
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_coal }
+		CONTROLLER = { add_to_variable = { ma_power_levels_coal = ma_t } }
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_gas }
+		CONTROLLER = { add_to_variable = { ma_power_levels_gas = ma_t } }
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_oil }
+		CONTROLLER = { add_to_variable = { ma_power_levels_oil = ma_t } }
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_nuclear }
+		CONTROLLER = { add_to_variable = { ma_power_levels_nuclear = ma_t } }
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_hydro }
+		CONTROLLER = { add_to_variable = { ma_power_levels_hydro = ma_t } }
+		set_temp_variable = { ma_t = non_damaged_building_level@ma_power_renewable }
+		CONTROLLER = { add_to_variable = { ma_power_levels_renewable = ma_t } }
+	}
+
+	# 名目の発電量
+	set_variable = { ma_power_nominal = 0 }
+	set_temp_variable = { ma_t = ma_power_levels_coal }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_variable = { ma_power_nominal = ma_t }
+	set_temp_variable = { ma_t = ma_power_levels_gas }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_variable = { ma_power_nominal = ma_t }
+	set_temp_variable = { ma_t = ma_power_levels_oil }
+	multiply_temp_variable = { ma_t = 4 }
+	add_to_variable = { ma_power_nominal = ma_t }
+	set_temp_variable = { ma_t = ma_power_levels_nuclear }
+	multiply_temp_variable = { ma_t = 12 }
+	add_to_variable = { ma_power_nominal = ma_t }
+	set_temp_variable = { ma_t = ma_power_levels_hydro }
+	multiply_temp_variable = { ma_t = 5 }
+	add_to_variable = { ma_power_nominal = ma_t }
+	set_temp_variable = { ma_t = ma_power_levels_renewable }
+	multiply_temp_variable = { ma_t = 2 }
+	add_to_variable = { ma_power_nominal = ma_t }
+
+	# 燃料不足: 燃料の余りがマイナスなら、足りない分の火力発電所を止めたものとして扱う
+	set_variable = { ma_power_lost = 0 }
+	set_temp_variable = { ma_t = resource@coal }
+	if = {
+		limit = { check_variable = { ma_t < 0 } }
+		multiply_temp_variable = { ma_t = -1 }
+		divide_temp_variable = { ma_t = 8 }
+		clamp_temp_variable = { var = ma_t min = 0 max = ma_power_levels_coal }
+		multiply_temp_variable = { ma_t = 4 }
+		add_to_variable = { ma_power_lost = ma_t }
+	}
+	set_temp_variable = { ma_t = resource@ma_gas }
+	if = {
+		limit = { check_variable = { ma_t < 0 } }
+		multiply_temp_variable = { ma_t = -1 }
+		divide_temp_variable = { ma_t = 8 }
+		clamp_temp_variable = { var = ma_t min = 0 max = ma_power_levels_gas }
+		multiply_temp_variable = { ma_t = 4 }
+		add_to_variable = { ma_power_lost = ma_t }
+	}
+	set_temp_variable = { ma_t = resource@oil }
+	if = {
+		limit = { check_variable = { ma_t < 0 } }
+		multiply_temp_variable = { ma_t = -1 }
+		divide_temp_variable = { ma_t = 8 }
+		clamp_temp_variable = { var = ma_t min = 0 max = ma_power_levels_oil }
+		multiply_temp_variable = { ma_t = 4 }
+		add_to_variable = { ma_power_lost = ma_t }
+	}
+	set_variable = { ma_power_supply = ma_power_nominal }
+	subtract_from_variable = { ma_power_supply = ma_power_lost }
+	clamp_variable = { var = ma_power_supply min = 0 max = 100000 }
+
+	# AI: 電力が足りなければ発電所を1つ建てる（120日に1回まで）
+	if = {
+		limit = {
+			is_ai = yes
+			check_variable = { ma_energy_ratio < 0.98 }
+			NOT = { has_country_flag = ma_energy_ai_building }
+		}
+		ma_energy_ai_build = yes
+	}
+}
+
+# 毎週の更新（国のスコープ）: 充足率と罰則。軽い計算だけ
+#   充足率 = 発電量 / 需要（工場数）
+#   罰則はバニラの「電力あり／なし」の出力の差に合わせる（民需 5→4、軍需 4.5→3.5、造船所 2.5→2.0）
+#     民需工場の建設速度 -20% × 不足率、軍需工場の出力 -22.2% × 不足率、造船所の出力 -20% × 不足率
+ma_energy_weekly = {
+	ma_energy_count_demand = yes
+	set_variable = { ma_power_demand = ma_e_demand }
+	set_temp_variable = { ma_r = 1 }
+	if = {
+		limit = { check_variable = { ma_power_demand > 0 } }
+		set_temp_variable = { ma_r = ma_power_supply }
+		divide_temp_variable = { ma_r = ma_power_demand }
+	}
+	clamp_temp_variable = { var = ma_r min = 0 max = 1 }
+	# 前回とほとんど変わらなければ、補正を書き換えない（動的modifierの再計算を減らす）
+	set_temp_variable = { ma_d = ma_r }
+	subtract_from_temp_variable = { ma_d = ma_energy_ratio }
+	if = {
+		limit = {
+			OR = {
+				check_variable = { ma_d > 0.004 }
+				check_variable = { ma_d < -0.004 }
+			}
+		}
+		set_variable = { ma_energy_ratio = ma_r }
+		set_temp_variable = { ma_short = 1 }
+		subtract_from_temp_variable = { ma_short = ma_r }
+		set_variable = { ma_mod_power_civ = ma_short }
+		multiply_variable = { ma_mod_power_civ = -0.2 }
+		set_variable = { ma_mod_power_mil = ma_short }
+		multiply_variable = { ma_mod_power_mil = -0.222 }
+		set_variable = { ma_mod_power_nav = ma_short }
+		multiply_variable = { ma_mod_power_nav = -0.2 }
+	}
+}
+
+# AIの発電所の建設: 燃料に余りのあるものを優先
+ma_energy_ai_build = {
+	set_country_flag = { flag = ma_energy_ai_building days = 120 value = 1 }
+	set_temp_variable = { ma_t_coal = resource@coal }
+	set_temp_variable = { ma_t_gas = resource@ma_gas }
+	set_temp_variable = { ma_t_oil = resource@oil }
+	if = {
+		limit = { check_variable = { ma_t_gas > 7 } }
+		ma_energy_ai_queue_gas = yes
+	}
+	else_if = {
+		limit = { check_variable = { ma_t_coal > 7 } }
+		ma_energy_ai_queue_coal = yes
+	}
+	else_if = {
+		limit = { check_variable = { ma_t_oil > 15 } }
+		ma_energy_ai_queue_oil = yes
+	}
+	else_if = {
+		limit = { date > 2010.1.1 }
+		ma_energy_ai_queue_renewable = yes
+	}
+	else = {
+		ma_energy_ai_queue_coal = yes
+	}
+}
+ma_energy_ai_queue_coal = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_coal < 4 } }
+		add_building_construction = { type = ma_power_coal level = 1 }
+	}
+}
+ma_energy_ai_queue_gas = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_gas < 4 } }
+		add_building_construction = { type = ma_power_gas level = 1 }
+	}
+}
+ma_energy_ai_queue_oil = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_oil < 3 } }
+		add_building_construction = { type = ma_power_oil level = 1 }
+	}
+}
+ma_energy_ai_queue_renewable = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_renewable < 5 } }
+		add_building_construction = { type = ma_power_renewable level = 1 }
+	}
+}

@@ -1,0 +1,72 @@
+ma_energy_category = {
+	ma_build_nuclear_plant = {
+		icon = generic_construction
+		visible = { has_country_flag = ma_civil_nuclear }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ma_build_nuclear_plant_available_tt
+				any_owned_state = {
+					is_controlled_by = ROOT
+					
+					check_variable = { building_level@ma_power_nuclear < 2 }
+				}
+			}
+		}
+		cost = 75
+		days_remove = 1460
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			add_to_variable = { ma_debt = 60 }
+			custom_effect_tooltip = ma_build_nuclear_plant_cost_tt
+		}
+		remove_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					
+					check_variable = { building_level@ma_power_nuclear < 2 }
+				}
+				add_building_construction = { type = ma_power_nuclear level = 1 instant_build = yes }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 0 check_variable = { ma_energy_ratio > 0.97 } }
+		}
+	}
+	ma_build_hydro_plant = {
+		icon = generic_construction
+		visible = { any_owned_state = { has_state_flag = ma_hydro_site } }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ma_build_hydro_plant_available_tt
+				any_owned_state = {
+					is_controlled_by = ROOT
+					has_state_flag = ma_hydro_site
+					check_variable = { building_level@ma_power_hydro < 2 }
+				}
+			}
+		}
+		cost = 50
+		days_remove = 1095
+		fire_only_once = no
+		days_re_enable = 0
+		complete_effect = {
+			add_to_variable = { ma_debt = 30 }
+			custom_effect_tooltip = ma_build_hydro_plant_cost_tt
+		}
+		remove_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					has_state_flag = ma_hydro_site
+					check_variable = { building_level@ma_power_hydro < 2 }
+				}
+				add_building_construction = { type = ma_power_hydro level = 1 instant_build = yes }
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 0 check_variable = { ma_energy_ratio > 0.97 } }
+		}
+	}
+}

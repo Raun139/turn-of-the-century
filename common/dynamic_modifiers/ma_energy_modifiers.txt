@@ -1,0 +1,8 @@
+# 電力不足: 充足率に応じて工場の出力を下げる（ma_energy_weekly で計算）
+ma_energy_power = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	production_speed_buildings_factor = ma_mod_power_civ
+	industrial_capacity_factory = ma_mod_power_mil
+	industrial_capacity_dockyard = ma_mod_power_nav
+}
