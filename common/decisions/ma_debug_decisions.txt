@@ -1,0 +1,20 @@
+# Turn of the Century: デバッグ用の決定（-debug で起動したときだけ表示）
+# 宣戦布告の通知：AI国が史実にない戦争を始めていないかを確かめるため
+ma_debug_category = {
+	ma_debug_war_news_on = {
+		icon = generic_research
+		visible = { is_debug = yes NOT = { has_global_flag = ma_debug_war_news } }
+		cost = 0
+		fire_only_once = no
+		complete_effect = { set_global_flag = ma_debug_war_news }
+		ai_will_do = { factor = 0 }
+	}
+	ma_debug_war_news_off = {
+		icon = generic_research
+		visible = { is_debug = yes has_global_flag = ma_debug_war_news }
+		cost = 0
+		fire_only_once = no
+		complete_effect = { clr_global_flag = ma_debug_war_news }
+		ai_will_do = { factor = 0 }
+	}
+}

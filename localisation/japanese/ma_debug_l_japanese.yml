@@ -1,0 +1,11 @@
+﻿l_japanese:
+ ma_debug_category:0 "デバッグ"
+ ma_debug_category_desc:0 "デバッグモード（-debug）で起動したときだけ表示される、開発用の決定です。"
+ ma_debug_war_news_on:0 "宣戦布告を通知する"
+ ma_debug_war_news_on_desc:0 "どこかの国が宣戦布告するたびに、通知のイベントを出します。game.log にも「MA_DEBUG war declared」の行が残ります。AI国が史実にない戦争を始めていないかの確認に使います。"
+ ma_debug_war_news_off:0 "宣戦布告の通知をやめる"
+ ma_debug_war_news_off_desc:0 "宣戦布告の通知を止めます。"
+ ma_debug.1.t:0 "デバッグ: 宣戦布告"
+ ma_debug.1.d:0 "[GetDateText]\n\n[ma_dbg_war_attacker.GetNameDefCap]（[ma_dbg_war_attacker.GetTag]）が [ma_dbg_war_defender.GetNameDefCap]（[ma_dbg_war_defender.GetTag]）に宣戦布告した。"
+ ma_debug.1.a:0 "確認した"
+ ma_debug.1.b:0 "以後の通知を止める"

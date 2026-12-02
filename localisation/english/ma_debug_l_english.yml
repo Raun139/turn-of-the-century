@@ -1,0 +1,11 @@
+﻿l_english:
+ ma_debug_category:0 "Debug"
+ ma_debug_category_desc:0 "Development decisions, shown only when the game is started in debug mode (-debug)."
+ ma_debug_war_news_on:0 "Notify war declarations"
+ ma_debug_war_news_on_desc:0 "Shows a notification event whenever any country declares war. A \"MA_DEBUG war declared\" line is also written to game.log. Used to check that AI countries do not start unhistorical wars."
+ ma_debug_war_news_off:0 "Stop war declaration notifications"
+ ma_debug_war_news_off_desc:0 "Stops the war declaration notifications."
+ ma_debug.1.t:0 "Debug: War Declared"
+ ma_debug.1.d:0 "[GetDateText]\n\n[ma_dbg_war_attacker.GetNameDefCap] ([ma_dbg_war_attacker.GetTag]) has declared war on [ma_dbg_war_defender.GetNameDefCap] ([ma_dbg_war_defender.GetTag])."
+ ma_debug.1.a:0 "Noted"
+ ma_debug.1.b:0 "Stop further notifications"

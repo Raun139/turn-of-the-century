@@ -1,0 +1,18 @@
+# Turn of the Century: デバッグ用の通知
+on_actions = {
+	# ROOT が宣戦布告した国、FROM が相手
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = { has_global_flag = ma_debug_war_news }
+				save_global_event_target_as = ma_dbg_war_attacker
+				FROM = { save_global_event_target_as = ma_dbg_war_defender }
+				log = "[GetDateText] MA_DEBUG war declared: [Root.GetTag] ([Root.GetName]) -> [From.GetTag] ([From.GetName])"
+				every_country = {
+					limit = { is_ai = no }
+					country_event = { id = ma_debug.1 }
+				}
+			}
+		}
+	}
+}

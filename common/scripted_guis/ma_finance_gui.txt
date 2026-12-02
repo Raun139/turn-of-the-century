@@ -38,87 +38,162 @@ scripted_gui = {
 			ma_fin_social_bar = { frame = ma_bar_social }
 		}
 
+		# 税・支出の変更には政治力が要る（増税・支出削減は高く、減税・支出増は安い）。政治力の基本獲得は1日2なので、税5%の改革（150）≒ バニラの経済法1回分
 		effects = {
 			ma_fin_close_button_click = {
 				clr_country_flag = ma_finance_open
 			}
 
 			ma_fin_personal_down_button_click = {
-				subtract_from_variable = { ma_personal_tax = 0.01 }
-				clamp_variable = { var = ma_personal_tax min = 0 max = 0.8 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_personal_tax > 0.005 } has_political_power > 14.99 }
+					add_political_power = -15
+					subtract_from_variable = { ma_personal_tax = 0.01 }
+					clamp_variable = { var = ma_personal_tax min = 0 max = 0.8 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_personal_up_button_click = {
-				add_to_variable = { ma_personal_tax = 0.01 }
-				clamp_variable = { var = ma_personal_tax min = 0 max = 0.8 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_personal_tax < 0.795 } has_political_power > 29.99 }
+					add_political_power = -30
+					add_to_variable = { ma_personal_tax = 0.01 }
+					clamp_variable = { var = ma_personal_tax min = 0 max = 0.8 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_corporate_down_button_click = {
-				subtract_from_variable = { ma_corporate_tax = 0.01 }
-				clamp_variable = { var = ma_corporate_tax min = 0 max = 0.5 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_corporate_tax > 0.005 } has_political_power > 11.99 }
+					add_political_power = -12
+					subtract_from_variable = { ma_corporate_tax = 0.01 }
+					clamp_variable = { var = ma_corporate_tax min = 0 max = 0.5 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_corporate_up_button_click = {
-				add_to_variable = { ma_corporate_tax = 0.01 }
-				clamp_variable = { var = ma_corporate_tax min = 0 max = 0.5 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_corporate_tax < 0.495 } has_political_power > 24.99 }
+					add_political_power = -25
+					add_to_variable = { ma_corporate_tax = 0.01 }
+					clamp_variable = { var = ma_corporate_tax min = 0 max = 0.5 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_admin_down_button_click = {
-				subtract_from_variable = { ma_admin_ratio = 0.005 }
-				clamp_variable = { var = ma_admin_ratio min = 0 max = 0.15 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_admin_ratio > 0.0025 } has_political_power > 14.99 }
+					add_political_power = -15
+					subtract_from_variable = { ma_admin_ratio = 0.005 }
+					clamp_variable = { var = ma_admin_ratio min = 0 max = 0.15 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_admin_up_button_click = {
-				add_to_variable = { ma_admin_ratio = 0.005 }
-				clamp_variable = { var = ma_admin_ratio min = 0 max = 0.15 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_admin_ratio < 0.1475 } has_political_power > 4.99 }
+					add_political_power = -5
+					add_to_variable = { ma_admin_ratio = 0.005 }
+					clamp_variable = { var = ma_admin_ratio min = 0 max = 0.15 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_def_down_button_click = {
-				subtract_from_variable = { ma_defense_ratio = 0.005 }
-				clamp_variable = { var = ma_defense_ratio min = 0 max = 0.1 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_defense_ratio > 0.0025 } has_political_power > 14.99 }
+					add_political_power = -15
+					subtract_from_variable = { ma_defense_ratio = 0.005 }
+					clamp_variable = { var = ma_defense_ratio min = 0 max = 0.1 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_def_up_button_click = {
-				add_to_variable = { ma_defense_ratio = 0.005 }
-				clamp_variable = { var = ma_defense_ratio min = 0 max = 0.1 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_defense_ratio < 0.0975 } has_political_power > 4.99 }
+					add_political_power = -5
+					add_to_variable = { ma_defense_ratio = 0.005 }
+					clamp_variable = { var = ma_defense_ratio min = 0 max = 0.1 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_education_down_button_click = {
-				subtract_from_variable = { ma_education_ratio = 0.005 }
-				clamp_variable = { var = ma_education_ratio min = 0 max = 0.12 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_education_ratio > 0.0025 } has_political_power > 14.99 }
+					add_political_power = -15
+					subtract_from_variable = { ma_education_ratio = 0.005 }
+					clamp_variable = { var = ma_education_ratio min = 0 max = 0.12 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_education_up_button_click = {
-				add_to_variable = { ma_education_ratio = 0.005 }
-				clamp_variable = { var = ma_education_ratio min = 0 max = 0.12 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_education_ratio < 0.1175 } has_political_power > 4.99 }
+					add_political_power = -5
+					add_to_variable = { ma_education_ratio = 0.005 }
+					clamp_variable = { var = ma_education_ratio min = 0 max = 0.12 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_health_down_button_click = {
-				subtract_from_variable = { ma_health_ratio = 0.005 }
-				clamp_variable = { var = ma_health_ratio min = 0 max = 0.15 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_health_ratio > 0.0025 } has_political_power > 14.99 }
+					add_political_power = -15
+					subtract_from_variable = { ma_health_ratio = 0.005 }
+					clamp_variable = { var = ma_health_ratio min = 0 max = 0.15 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_health_up_button_click = {
-				add_to_variable = { ma_health_ratio = 0.005 }
-				clamp_variable = { var = ma_health_ratio min = 0 max = 0.15 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_health_ratio < 0.1475 } has_political_power > 4.99 }
+					add_political_power = -5
+					add_to_variable = { ma_health_ratio = 0.005 }
+					clamp_variable = { var = ma_health_ratio min = 0 max = 0.15 }
+					ma_finance_calc = yes
+				}
 			}
 
 			ma_fin_social_down_button_click = {
-				subtract_from_variable = { ma_social_ratio = 0.01 }
-				clamp_variable = { var = ma_social_ratio min = 0 max = 0.3 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_social_ratio > 0.005 } has_political_power > 29.99 }
+					add_political_power = -30
+					subtract_from_variable = { ma_social_ratio = 0.01 }
+					clamp_variable = { var = ma_social_ratio min = 0 max = 0.3 }
+					ma_finance_calc = yes
+				}
 			}
 			ma_fin_social_up_button_click = {
-				add_to_variable = { ma_social_ratio = 0.01 }
-				clamp_variable = { var = ma_social_ratio min = 0 max = 0.3 }
-				ma_finance_calc = yes
+				if = {
+					limit = { check_variable = { ma_social_ratio < 0.295 } has_political_power > 9.99 }
+					add_political_power = -10
+					add_to_variable = { ma_social_ratio = 0.01 }
+					clamp_variable = { var = ma_social_ratio min = 0 max = 0.3 }
+					ma_finance_calc = yes
+				}
 			}
+		}
+
+		# 政治力が足りないとき・上限下限のときはボタンを押せない
+		triggers = {
+			ma_fin_personal_down_button_click_enabled = { check_variable = { ma_personal_tax > 0.005 } has_political_power > 14.99 }
+			ma_fin_personal_up_button_click_enabled = { check_variable = { ma_personal_tax < 0.795 } has_political_power > 29.99 }
+			ma_fin_corporate_down_button_click_enabled = { check_variable = { ma_corporate_tax > 0.005 } has_political_power > 11.99 }
+			ma_fin_corporate_up_button_click_enabled = { check_variable = { ma_corporate_tax < 0.495 } has_political_power > 24.99 }
+			ma_fin_admin_down_button_click_enabled = { check_variable = { ma_admin_ratio > 0.0025 } has_political_power > 14.99 }
+			ma_fin_admin_up_button_click_enabled = { check_variable = { ma_admin_ratio < 0.1475 } has_political_power > 4.99 }
+			ma_fin_def_down_button_click_enabled = { check_variable = { ma_defense_ratio > 0.0025 } has_political_power > 14.99 }
+			ma_fin_def_up_button_click_enabled = { check_variable = { ma_defense_ratio < 0.0975 } has_political_power > 4.99 }
+			ma_fin_education_down_button_click_enabled = { check_variable = { ma_education_ratio > 0.0025 } has_political_power > 14.99 }
+			ma_fin_education_up_button_click_enabled = { check_variable = { ma_education_ratio < 0.1175 } has_political_power > 4.99 }
+			ma_fin_health_down_button_click_enabled = { check_variable = { ma_health_ratio > 0.0025 } has_political_power > 14.99 }
+			ma_fin_health_up_button_click_enabled = { check_variable = { ma_health_ratio < 0.1475 } has_political_power > 4.99 }
+			ma_fin_social_down_button_click_enabled = { check_variable = { ma_social_ratio > 0.005 } has_political_power > 29.99 }
+			ma_fin_social_up_button_click_enabled = { check_variable = { ma_social_ratio < 0.295 } has_political_power > 9.99 }
 		}
 	}
 }

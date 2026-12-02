@@ -1,0 +1,19 @@
+# Turn of the Century: デバッグ用のイベント
+add_namespace = ma_debug
+
+# 宣戦布告の通知（グローバルイベントターゲット ma_dbg_war_attacker / ma_dbg_war_defender。同じ日に複数の宣戦があると最後のものが表示される。正確な記録は game.log）
+country_event = {
+	id = ma_debug.1
+	title = ma_debug.1.t
+	desc = ma_debug.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = ma_debug.1.a
+	}
+	option = {
+		name = ma_debug.1.b
+		clr_global_flag = ma_debug_war_news
+	}
+}

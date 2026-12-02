@@ -1,0 +1,7 @@
+# Turn of the Century: デバッグ用の決定（-debug で起動したときだけ表示）
+ma_debug_category = {
+	icon = generic_research
+	visible = { is_debug = yes }
+	allowed = { always = yes }
+	priority = 1000
+}
