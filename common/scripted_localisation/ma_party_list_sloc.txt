@@ -1,3 +1,4 @@
+# 自動生成：tools/parties/gen_party_sloc.py（手で直さず、政党名を変えたらこれを再実行する）
 defined_text = {
 	name = MA_GetPartyRow
 	text = {
@@ -73,6 +74,514 @@ defined_text = {
 		localization_key = TUR_conservative_party
 	}
 	text = {
+		trigger = { tag = ALB }
+		localization_key = ALB_conservative_party
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = AUS_conservative_party
+	}
+	text = {
+		trigger = { tag = BEL }
+		localization_key = BEL_conservative_party
+	}
+	text = {
+		trigger = { tag = BUL }
+		localization_key = BUL_conservative_party
+	}
+	text = {
+		trigger = { tag = CRO }
+		localization_key = CRO_conservative_party
+	}
+	text = {
+		trigger = { tag = CYP }
+		localization_key = CYP_conservative_party
+	}
+	text = {
+		trigger = { tag = CZE }
+		localization_key = CZE_conservative_party
+	}
+	text = {
+		trigger = { tag = DEN }
+		localization_key = DEN_conservative_party
+	}
+	text = {
+		trigger = { tag = EST }
+		localization_key = EST_conservative_party
+	}
+	text = {
+		trigger = { tag = FIN }
+		localization_key = FIN_conservative_party
+	}
+	text = {
+		trigger = { tag = GRE }
+		localization_key = GRE_conservative_party
+	}
+	text = {
+		trigger = { tag = HOL }
+		localization_key = HOL_conservative_party
+	}
+	text = {
+		trigger = { tag = HUN }
+		localization_key = HUN_conservative_party
+	}
+	text = {
+		trigger = { tag = ICE }
+		localization_key = ICE_conservative_party
+	}
+	text = {
+		trigger = { tag = IRE }
+		localization_key = IRE_conservative_party
+	}
+	text = {
+		trigger = { tag = LAT }
+		localization_key = LAT_conservative_party
+	}
+	text = {
+		trigger = { tag = LIT }
+		localization_key = LIT_conservative_party
+	}
+	text = {
+		trigger = { tag = LUX }
+		localization_key = LUX_conservative_party
+	}
+	text = {
+		trigger = { tag = MAC }
+		localization_key = MAC_conservative_party
+	}
+	text = {
+		trigger = { tag = MLT }
+		localization_key = MLT_conservative_party
+	}
+	text = {
+		trigger = { tag = MOL }
+		localization_key = MOL_conservative_party
+	}
+	text = {
+		trigger = { tag = NOR }
+		localization_key = NOR_conservative_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_conservative_party
+	}
+	text = {
+		trigger = { tag = POR }
+		localization_key = POR_conservative_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_conservative_party
+	}
+	text = {
+		trigger = { tag = SLO }
+		localization_key = SLO_conservative_party
+	}
+	text = {
+		trigger = { tag = SLV }
+		localization_key = SLV_conservative_party
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = SPR_conservative_party
+	}
+	text = {
+		trigger = { tag = SWE }
+		localization_key = SWE_conservative_party
+	}
+	text = {
+		trigger = { tag = SWI }
+		localization_key = SWI_conservative_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_conservative_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_conservative_party
+	}
+	text = {
+		trigger = { tag = BOS }
+		localization_key = BOS_conservative_party
+	}
+	text = {
+		trigger = { tag = GEO }
+		localization_key = GEO_conservative_party
+	}
+	text = {
+		trigger = { tag = ARM }
+		localization_key = ARM_conservative_party
+	}
+	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_conservative_party
+	}
+	text = {
+		trigger = { tag = AFG }
+		localization_key = AFG_conservative_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_conservative_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_conservative_party
+	}
+	text = {
+		trigger = { tag = LBA }
+		localization_key = LBA_conservative_party
+	}
+	text = {
+		trigger = { tag = SUD }
+		localization_key = SUD_conservative_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_conservative_party
+	}
+	text = {
+		trigger = { tag = CHI }
+		localization_key = CHI_conservative_party
+	}
+	text = {
+		trigger = { tag = MON }
+		localization_key = MON_conservative_party
+	}
+	text = {
+		trigger = { tag = CAM }
+		localization_key = CAM_conservative_party
+	}
+	text = {
+		trigger = { tag = SIA }
+		localization_key = SIA_conservative_party
+	}
+	text = {
+		trigger = { tag = MAL }
+		localization_key = MAL_conservative_party
+	}
+	text = {
+		trigger = { tag = SNG }
+		localization_key = SNG_conservative_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_conservative_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_conservative_party
+	}
+	text = {
+		trigger = { tag = BAN }
+		localization_key = BAN_conservative_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_conservative_party
+	}
+	text = {
+		trigger = { tag = SRL }
+		localization_key = SRL_conservative_party
+	}
+	text = {
+		trigger = { tag = PAK }
+		localization_key = PAK_conservative_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_conservative_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_conservative_party
+	}
+	text = {
+		trigger = { tag = TML }
+		localization_key = TML_conservative_party
+	}
+	text = {
+		trigger = { tag = AST }
+		localization_key = AST_conservative_party
+	}
+	text = {
+		trigger = { tag = NZL }
+		localization_key = NZL_conservative_party
+	}
+	text = {
+		trigger = { tag = PNG }
+		localization_key = PNG_conservative_party
+	}
+	text = {
+		trigger = { tag = FIJ }
+		localization_key = FIJ_conservative_party
+	}
+	text = {
+		trigger = { tag = SOL }
+		localization_key = SOL_conservative_party
+	}
+	text = {
+		trigger = { tag = VAN }
+		localization_key = VAN_conservative_party
+	}
+	text = {
+		trigger = { tag = SAM }
+		localization_key = SAM_conservative_party
+	}
+	text = {
+		trigger = { tag = KIR }
+		localization_key = KIR_conservative_party
+	}
+	text = {
+		trigger = { tag = MHL }
+		localization_key = MHL_conservative_party
+	}
+	text = {
+		trigger = { tag = FSM }
+		localization_key = FSM_conservative_party
+	}
+	text = {
+		trigger = { tag = PLU }
+		localization_key = PLU_conservative_party
+	}
+	text = {
+		trigger = { tag = NRU }
+		localization_key = NRU_conservative_party
+	}
+	text = {
+		trigger = { tag = TUV }
+		localization_key = TUV_conservative_party
+	}
+	text = {
+		trigger = { tag = CAN }
+		localization_key = CAN_conservative_party
+	}
+	text = {
+		trigger = { tag = MEX }
+		localization_key = MEX_conservative_party
+	}
+	text = {
+		trigger = { tag = GUA }
+		localization_key = GUA_conservative_party
+	}
+	text = {
+		trigger = { tag = BLZ }
+		localization_key = BLZ_conservative_party
+	}
+	text = {
+		trigger = { tag = HON }
+		localization_key = HON_conservative_party
+	}
+	text = {
+		trigger = { tag = ELS }
+		localization_key = ELS_conservative_party
+	}
+	text = {
+		trigger = { tag = NIC }
+		localization_key = NIC_conservative_party
+	}
+	text = {
+		trigger = { tag = COS }
+		localization_key = COS_conservative_party
+	}
+	text = {
+		trigger = { tag = PAN }
+		localization_key = PAN_conservative_party
+	}
+	text = {
+		trigger = { tag = CUB }
+		localization_key = CUB_conservative_party
+	}
+	text = {
+		trigger = { tag = DOM }
+		localization_key = DOM_conservative_party
+	}
+	text = {
+		trigger = { tag = HAI }
+		localization_key = HAI_conservative_party
+	}
+	text = {
+		trigger = { tag = JAM }
+		localization_key = JAM_conservative_party
+	}
+	text = {
+		trigger = { tag = BAH }
+		localization_key = BAH_conservative_party
+	}
+	text = {
+		trigger = { tag = BRB }
+		localization_key = BRB_conservative_party
+	}
+	text = {
+		trigger = { tag = TRI }
+		localization_key = TRI_conservative_party
+	}
+	text = {
+		trigger = { tag = DMA }
+		localization_key = DMA_conservative_party
+	}
+	text = {
+		trigger = { tag = GRD }
+		localization_key = GRD_conservative_party
+	}
+	text = {
+		trigger = { tag = LCA }
+		localization_key = LCA_conservative_party
+	}
+	text = {
+		trigger = { tag = VCT }
+		localization_key = VCT_conservative_party
+	}
+	text = {
+		trigger = { tag = GYA }
+		localization_key = GYA_conservative_party
+	}
+	text = {
+		trigger = { tag = SUR }
+		localization_key = SUR_conservative_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_conservative_party
+	}
+	text = {
+		trigger = { tag = VEN }
+		localization_key = VEN_conservative_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_conservative_party
+	}
+	text = {
+		trigger = { tag = PRU }
+		localization_key = PRU_conservative_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_conservative_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_conservative_party
+	}
+	text = {
+		trigger = { tag = PAR }
+		localization_key = PAR_conservative_party
+	}
+	text = {
+		trigger = { tag = URG }
+		localization_key = URG_conservative_party
+	}
+	text = {
+		trigger = { tag = ARG }
+		localization_key = ARG_conservative_party
+	}
+	text = {
+		trigger = { tag = CHL }
+		localization_key = CHL_conservative_party
+	}
+	text = {
+		trigger = { tag = SAF }
+		localization_key = SAF_conservative_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_conservative_party
+	}
+	text = {
+		trigger = { tag = SWZ }
+		localization_key = SWZ_conservative_party
+	}
+	text = {
+		trigger = { tag = BOT }
+		localization_key = BOT_conservative_party
+	}
+	text = {
+		trigger = { tag = NMB }
+		localization_key = NMB_conservative_party
+	}
+	text = {
+		trigger = { tag = ZAM }
+		localization_key = ZAM_conservative_party
+	}
+	text = {
+		trigger = { tag = MLW }
+		localization_key = MLW_conservative_party
+	}
+	text = {
+		trigger = { tag = MZB }
+		localization_key = MZB_conservative_party
+	}
+	text = {
+		trigger = { tag = MAD }
+		localization_key = MAD_conservative_party
+	}
+	text = {
+		trigger = { tag = TZN }
+		localization_key = TZN_conservative_party
+	}
+	text = {
+		trigger = { tag = KEN }
+		localization_key = KEN_conservative_party
+	}
+	text = {
+		trigger = { tag = CAR }
+		localization_key = CAR_conservative_party
+	}
+	text = {
+		trigger = { tag = NGA }
+		localization_key = NGA_conservative_party
+	}
+	text = {
+		trigger = { tag = NGR }
+		localization_key = NGR_conservative_party
+	}
+	text = {
+		trigger = { tag = MLI }
+		localization_key = MLI_conservative_party
+	}
+	text = {
+		trigger = { tag = GNB }
+		localization_key = GNB_conservative_party
+	}
+	text = {
+		trigger = { tag = SIE }
+		localization_key = SIE_conservative_party
+	}
+	text = {
+		trigger = { tag = IVO }
+		localization_key = IVO_conservative_party
+	}
+	text = {
+		trigger = { tag = GHA }
+		localization_key = GHA_conservative_party
+	}
+	text = {
+		trigger = { tag = DAH }
+		localization_key = DAH_conservative_party
+	}
+	text = {
+		trigger = { tag = CBV }
+		localization_key = CBV_conservative_party
+	}
+	text = {
+		trigger = { tag = STP }
+		localization_key = STP_conservative_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_conservative_party
+	}
+	text = {
+		trigger = { tag = MRS }
+		localization_key = MRS_conservative_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_conservative_party
+	}
+	text = {
 		localization_key = conservative
 	}
 }
@@ -124,6 +633,622 @@ defined_text = {
 		localization_key = PER_liberal_party
 	}
 	text = {
+		trigger = { tag = ALB }
+		localization_key = ALB_liberal_party
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = AUS_liberal_party
+	}
+	text = {
+		trigger = { tag = BEL }
+		localization_key = BEL_liberal_party
+	}
+	text = {
+		trigger = { tag = BUL }
+		localization_key = BUL_liberal_party
+	}
+	text = {
+		trigger = { tag = CRO }
+		localization_key = CRO_liberal_party
+	}
+	text = {
+		trigger = { tag = CYP }
+		localization_key = CYP_liberal_party
+	}
+	text = {
+		trigger = { tag = CZE }
+		localization_key = CZE_liberal_party
+	}
+	text = {
+		trigger = { tag = DEN }
+		localization_key = DEN_liberal_party
+	}
+	text = {
+		trigger = { tag = EST }
+		localization_key = EST_liberal_party
+	}
+	text = {
+		trigger = { tag = FIN }
+		localization_key = FIN_liberal_party
+	}
+	text = {
+		trigger = { tag = GRE }
+		localization_key = GRE_liberal_party
+	}
+	text = {
+		trigger = { tag = HOL }
+		localization_key = HOL_liberal_party
+	}
+	text = {
+		trigger = { tag = HUN }
+		localization_key = HUN_liberal_party
+	}
+	text = {
+		trigger = { tag = ICE }
+		localization_key = ICE_liberal_party
+	}
+	text = {
+		trigger = { tag = IRE }
+		localization_key = IRE_liberal_party
+	}
+	text = {
+		trigger = { tag = LAT }
+		localization_key = LAT_liberal_party
+	}
+	text = {
+		trigger = { tag = LIT }
+		localization_key = LIT_liberal_party
+	}
+	text = {
+		trigger = { tag = LUX }
+		localization_key = LUX_liberal_party
+	}
+	text = {
+		trigger = { tag = MAC }
+		localization_key = MAC_liberal_party
+	}
+	text = {
+		trigger = { tag = MLT }
+		localization_key = MLT_liberal_party
+	}
+	text = {
+		trigger = { tag = MOL }
+		localization_key = MOL_liberal_party
+	}
+	text = {
+		trigger = { tag = NOR }
+		localization_key = NOR_liberal_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_liberal_party
+	}
+	text = {
+		trigger = { tag = POR }
+		localization_key = POR_liberal_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_liberal_party
+	}
+	text = {
+		trigger = { tag = SLO }
+		localization_key = SLO_liberal_party
+	}
+	text = {
+		trigger = { tag = SLV }
+		localization_key = SLV_liberal_party
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = SPR_liberal_party
+	}
+	text = {
+		trigger = { tag = SWE }
+		localization_key = SWE_liberal_party
+	}
+	text = {
+		trigger = { tag = SWI }
+		localization_key = SWI_liberal_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_liberal_party
+	}
+	text = {
+		trigger = { tag = BLR }
+		localization_key = BLR_liberal_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_liberal_party
+	}
+	text = {
+		trigger = { tag = BOS }
+		localization_key = BOS_liberal_party
+	}
+	text = {
+		trigger = { tag = GEO }
+		localization_key = GEO_liberal_party
+	}
+	text = {
+		trigger = { tag = ARM }
+		localization_key = ARM_liberal_party
+	}
+	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_liberal_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_liberal_party
+	}
+	text = {
+		trigger = { tag = JOR }
+		localization_key = JOR_liberal_party
+	}
+	text = {
+		trigger = { tag = IRQ }
+		localization_key = IRQ_liberal_party
+	}
+	text = {
+		trigger = { tag = SYR }
+		localization_key = SYR_liberal_party
+	}
+	text = {
+		trigger = { tag = SAU }
+		localization_key = SAU_liberal_party
+	}
+	text = {
+		trigger = { tag = KUW }
+		localization_key = KUW_liberal_party
+	}
+	text = {
+		trigger = { tag = BHR }
+		localization_key = BHR_liberal_party
+	}
+	text = {
+		trigger = { tag = YEM }
+		localization_key = YEM_liberal_party
+	}
+	text = {
+		trigger = { tag = EGY }
+		localization_key = EGY_liberal_party
+	}
+	text = {
+		trigger = { tag = TUN }
+		localization_key = TUN_liberal_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_liberal_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_liberal_party
+	}
+	text = {
+		trigger = { tag = MRT }
+		localization_key = MRT_liberal_party
+	}
+	text = {
+		trigger = { tag = SUD }
+		localization_key = SUD_liberal_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_liberal_party
+	}
+	text = {
+		trigger = { tag = CHI }
+		localization_key = CHI_liberal_party
+	}
+	text = {
+		trigger = { tag = MON }
+		localization_key = MON_liberal_party
+	}
+	text = {
+		trigger = { tag = CAM }
+		localization_key = CAM_liberal_party
+	}
+	text = {
+		trigger = { tag = SIA }
+		localization_key = SIA_liberal_party
+	}
+	text = {
+		trigger = { tag = MAL }
+		localization_key = MAL_liberal_party
+	}
+	text = {
+		trigger = { tag = SNG }
+		localization_key = SNG_liberal_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_liberal_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_liberal_party
+	}
+	text = {
+		trigger = { tag = BRN }
+		localization_key = BRN_liberal_party
+	}
+	text = {
+		trigger = { tag = BRM }
+		localization_key = BRM_liberal_party
+	}
+	text = {
+		trigger = { tag = BHU }
+		localization_key = BHU_liberal_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_liberal_party
+	}
+	text = {
+		trigger = { tag = SRL }
+		localization_key = SRL_liberal_party
+	}
+	text = {
+		trigger = { tag = MLD }
+		localization_key = MLD_liberal_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_liberal_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_liberal_party
+	}
+	text = {
+		trigger = { tag = TML }
+		localization_key = TML_liberal_party
+	}
+	text = {
+		trigger = { tag = AST }
+		localization_key = AST_liberal_party
+	}
+	text = {
+		trigger = { tag = NZL }
+		localization_key = NZL_liberal_party
+	}
+	text = {
+		trigger = { tag = PNG }
+		localization_key = PNG_liberal_party
+	}
+	text = {
+		trigger = { tag = FIJ }
+		localization_key = FIJ_liberal_party
+	}
+	text = {
+		trigger = { tag = SOL }
+		localization_key = SOL_liberal_party
+	}
+	text = {
+		trigger = { tag = VAN }
+		localization_key = VAN_liberal_party
+	}
+	text = {
+		trigger = { tag = SAM }
+		localization_key = SAM_liberal_party
+	}
+	text = {
+		trigger = { tag = MHL }
+		localization_key = MHL_liberal_party
+	}
+	text = {
+		trigger = { tag = FSM }
+		localization_key = FSM_liberal_party
+	}
+	text = {
+		trigger = { tag = PLU }
+		localization_key = PLU_liberal_party
+	}
+	text = {
+		trigger = { tag = NRU }
+		localization_key = NRU_liberal_party
+	}
+	text = {
+		trigger = { tag = TUV }
+		localization_key = TUV_liberal_party
+	}
+	text = {
+		trigger = { tag = CAN }
+		localization_key = CAN_liberal_party
+	}
+	text = {
+		trigger = { tag = MEX }
+		localization_key = MEX_liberal_party
+	}
+	text = {
+		trigger = { tag = GUA }
+		localization_key = GUA_liberal_party
+	}
+	text = {
+		trigger = { tag = HON }
+		localization_key = HON_liberal_party
+	}
+	text = {
+		trigger = { tag = ELS }
+		localization_key = ELS_liberal_party
+	}
+	text = {
+		trigger = { tag = NIC }
+		localization_key = NIC_liberal_party
+	}
+	text = {
+		trigger = { tag = COS }
+		localization_key = COS_liberal_party
+	}
+	text = {
+		trigger = { tag = PAN }
+		localization_key = PAN_liberal_party
+	}
+	text = {
+		trigger = { tag = CUB }
+		localization_key = CUB_liberal_party
+	}
+	text = {
+		trigger = { tag = DOM }
+		localization_key = DOM_liberal_party
+	}
+	text = {
+		trigger = { tag = HAI }
+		localization_key = HAI_liberal_party
+	}
+	text = {
+		trigger = { tag = JAM }
+		localization_key = JAM_liberal_party
+	}
+	text = {
+		trigger = { tag = BAH }
+		localization_key = BAH_liberal_party
+	}
+	text = {
+		trigger = { tag = TRI }
+		localization_key = TRI_liberal_party
+	}
+	text = {
+		trigger = { tag = ATG }
+		localization_key = ATG_liberal_party
+	}
+	text = {
+		trigger = { tag = DMA }
+		localization_key = DMA_liberal_party
+	}
+	text = {
+		trigger = { tag = GRD }
+		localization_key = GRD_liberal_party
+	}
+	text = {
+		trigger = { tag = VCT }
+		localization_key = VCT_liberal_party
+	}
+	text = {
+		trigger = { tag = GYA }
+		localization_key = GYA_liberal_party
+	}
+	text = {
+		trigger = { tag = SUR }
+		localization_key = SUR_liberal_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_liberal_party
+	}
+	text = {
+		trigger = { tag = VEN }
+		localization_key = VEN_liberal_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_liberal_party
+	}
+	text = {
+		trigger = { tag = PRU }
+		localization_key = PRU_liberal_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_liberal_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_liberal_party
+	}
+	text = {
+		trigger = { tag = PAR }
+		localization_key = PAR_liberal_party
+	}
+	text = {
+		trigger = { tag = URG }
+		localization_key = URG_liberal_party
+	}
+	text = {
+		trigger = { tag = ARG }
+		localization_key = ARG_liberal_party
+	}
+	text = {
+		trigger = { tag = SAF }
+		localization_key = SAF_liberal_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_liberal_party
+	}
+	text = {
+		trigger = { tag = ANG }
+		localization_key = ANG_liberal_party
+	}
+	text = {
+		trigger = { tag = SWZ }
+		localization_key = SWZ_liberal_party
+	}
+	text = {
+		trigger = { tag = BOT }
+		localization_key = BOT_liberal_party
+	}
+	text = {
+		trigger = { tag = NMB }
+		localization_key = NMB_liberal_party
+	}
+	text = {
+		trigger = { tag = ZIM }
+		localization_key = ZIM_liberal_party
+	}
+	text = {
+		trigger = { tag = ZAM }
+		localization_key = ZAM_liberal_party
+	}
+	text = {
+		trigger = { tag = MLW }
+		localization_key = MLW_liberal_party
+	}
+	text = {
+		trigger = { tag = MAD }
+		localization_key = MAD_liberal_party
+	}
+	text = {
+		trigger = { tag = TZN }
+		localization_key = TZN_liberal_party
+	}
+	text = {
+		trigger = { tag = KEN }
+		localization_key = KEN_liberal_party
+	}
+	text = {
+		trigger = { tag = UGA }
+		localization_key = UGA_liberal_party
+	}
+	text = {
+		trigger = { tag = RWA }
+		localization_key = RWA_liberal_party
+	}
+	text = {
+		trigger = { tag = COG }
+		localization_key = COG_liberal_party
+	}
+	text = {
+		trigger = { tag = RCG }
+		localization_key = RCG_liberal_party
+	}
+	text = {
+		trigger = { tag = GAB }
+		localization_key = GAB_liberal_party
+	}
+	text = {
+		trigger = { tag = EQG }
+		localization_key = EQG_liberal_party
+	}
+	text = {
+		trigger = { tag = CMR }
+		localization_key = CMR_liberal_party
+	}
+	text = {
+		trigger = { tag = CAR }
+		localization_key = CAR_liberal_party
+	}
+	text = {
+		trigger = { tag = CHA }
+		localization_key = CHA_liberal_party
+	}
+	text = {
+		trigger = { tag = NGA }
+		localization_key = NGA_liberal_party
+	}
+	text = {
+		trigger = { tag = NGR }
+		localization_key = NGR_liberal_party
+	}
+	text = {
+		trigger = { tag = MLI }
+		localization_key = MLI_liberal_party
+	}
+	text = {
+		trigger = { tag = VOL }
+		localization_key = VOL_liberal_party
+	}
+	text = {
+		trigger = { tag = SEN }
+		localization_key = SEN_liberal_party
+	}
+	text = {
+		trigger = { tag = GAM }
+		localization_key = GAM_liberal_party
+	}
+	text = {
+		trigger = { tag = GNB }
+		localization_key = GNB_liberal_party
+	}
+	text = {
+		trigger = { tag = GNA }
+		localization_key = GNA_liberal_party
+	}
+	text = {
+		trigger = { tag = SIE }
+		localization_key = SIE_liberal_party
+	}
+	text = {
+		trigger = { tag = LIB }
+		localization_key = LIB_liberal_party
+	}
+	text = {
+		trigger = { tag = IVO }
+		localization_key = IVO_liberal_party
+	}
+	text = {
+		trigger = { tag = GHA }
+		localization_key = GHA_liberal_party
+	}
+	text = {
+		trigger = { tag = TOG }
+		localization_key = TOG_liberal_party
+	}
+	text = {
+		trigger = { tag = DAH }
+		localization_key = DAH_liberal_party
+	}
+	text = {
+		trigger = { tag = CBV }
+		localization_key = CBV_liberal_party
+	}
+	text = {
+		trigger = { tag = STP }
+		localization_key = STP_liberal_party
+	}
+	text = {
+		trigger = { tag = ETH }
+		localization_key = ETH_liberal_party
+	}
+	text = {
+		trigger = { tag = ERI }
+		localization_key = ERI_liberal_party
+	}
+	text = {
+		trigger = { tag = DJI }
+		localization_key = DJI_liberal_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_liberal_party
+	}
+	text = {
+		trigger = { tag = MRS }
+		localization_key = MRS_liberal_party
+	}
+	text = {
+		trigger = { tag = SEY }
+		localization_key = SEY_liberal_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_liberal_party
+	}
+	text = {
 		localization_key = liberal
 	}
 }
@@ -167,6 +1292,558 @@ defined_text = {
 		localization_key = TUR_social_democrat_party
 	}
 	text = {
+		trigger = { tag = ALB }
+		localization_key = ALB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = AUS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BEL }
+		localization_key = BEL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BUL }
+		localization_key = BUL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CRO }
+		localization_key = CRO_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CYP }
+		localization_key = CYP_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CZE }
+		localization_key = CZE_social_democrat_party
+	}
+	text = {
+		trigger = { tag = DEN }
+		localization_key = DEN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = EST }
+		localization_key = EST_social_democrat_party
+	}
+	text = {
+		trigger = { tag = FIN }
+		localization_key = FIN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GRE }
+		localization_key = GRE_social_democrat_party
+	}
+	text = {
+		trigger = { tag = HOL }
+		localization_key = HOL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = HUN }
+		localization_key = HUN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ICE }
+		localization_key = ICE_social_democrat_party
+	}
+	text = {
+		trigger = { tag = IRE }
+		localization_key = IRE_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LAT }
+		localization_key = LAT_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LIT }
+		localization_key = LIT_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LUX }
+		localization_key = LUX_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MAC }
+		localization_key = MAC_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MLT }
+		localization_key = MLT_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MOL }
+		localization_key = MOL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NOR }
+		localization_key = NOR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = POR }
+		localization_key = POR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SLO }
+		localization_key = SLO_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SLV }
+		localization_key = SLV_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = SPR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SWE }
+		localization_key = SWE_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SWI }
+		localization_key = SWI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BLR }
+		localization_key = BLR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BOS }
+		localization_key = BOS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GEO }
+		localization_key = GEO_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ARM }
+		localization_key = ARM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = YEM }
+		localization_key = YEM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = EGY }
+		localization_key = EGY_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TUN }
+		localization_key = TUN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CHI }
+		localization_key = CHI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MON }
+		localization_key = MON_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SIA }
+		localization_key = SIA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MAL }
+		localization_key = MAL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SNG }
+		localization_key = SNG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BAN }
+		localization_key = BAN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SRL }
+		localization_key = SRL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PAK }
+		localization_key = PAK_social_democrat_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_social_democrat_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = UZB }
+		localization_key = UZB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TML }
+		localization_key = TML_social_democrat_party
+	}
+	text = {
+		trigger = { tag = AST }
+		localization_key = AST_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NZL }
+		localization_key = NZL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PNG }
+		localization_key = PNG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = FIJ }
+		localization_key = FIJ_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SOL }
+		localization_key = SOL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = VAN }
+		localization_key = VAN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SAM }
+		localization_key = SAM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = KIR }
+		localization_key = KIR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CAN }
+		localization_key = CAN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MEX }
+		localization_key = MEX_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GUA }
+		localization_key = GUA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BLZ }
+		localization_key = BLZ_social_democrat_party
+	}
+	text = {
+		trigger = { tag = HON }
+		localization_key = HON_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ELS }
+		localization_key = ELS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NIC }
+		localization_key = NIC_social_democrat_party
+	}
+	text = {
+		trigger = { tag = COS }
+		localization_key = COS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PAN }
+		localization_key = PAN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = DOM }
+		localization_key = DOM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = HAI }
+		localization_key = HAI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = JAM }
+		localization_key = JAM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BRB }
+		localization_key = BRB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TRI }
+		localization_key = TRI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ATG }
+		localization_key = ATG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = DMA }
+		localization_key = DMA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GRD }
+		localization_key = GRD_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LCA }
+		localization_key = LCA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = VCT }
+		localization_key = VCT_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GYA }
+		localization_key = GYA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SUR }
+		localization_key = SUR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = VEN }
+		localization_key = VEN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_social_democrat_party
+	}
+	text = {
+		trigger = { tag = PRU }
+		localization_key = PRU_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = URG }
+		localization_key = URG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ARG }
+		localization_key = ARG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CHL }
+		localization_key = CHL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SAF }
+		localization_key = SAF_social_democrat_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ANG }
+		localization_key = ANG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SWZ }
+		localization_key = SWZ_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BOT }
+		localization_key = BOT_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NMB }
+		localization_key = NMB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ZIM }
+		localization_key = ZIM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ZAM }
+		localization_key = ZAM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MLW }
+		localization_key = MLW_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MZB }
+		localization_key = MZB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MAD }
+		localization_key = MAD_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TZN }
+		localization_key = TZN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = KEN }
+		localization_key = KEN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = UGA }
+		localization_key = UGA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = RWA }
+		localization_key = RWA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = BRD }
+		localization_key = BRD_social_democrat_party
+	}
+	text = {
+		trigger = { tag = COG }
+		localization_key = COG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = RCG }
+		localization_key = RCG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GAB }
+		localization_key = GAB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = EQG }
+		localization_key = EQG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CMR }
+		localization_key = CMR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CAR }
+		localization_key = CAR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CHA }
+		localization_key = CHA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = NGR }
+		localization_key = NGR_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MLI }
+		localization_key = MLI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = VOL }
+		localization_key = VOL_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SEN }
+		localization_key = SEN_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GNB }
+		localization_key = GNB_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GNA }
+		localization_key = GNA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = IVO }
+		localization_key = IVO_social_democrat_party
+	}
+	text = {
+		trigger = { tag = GHA }
+		localization_key = GHA_social_democrat_party
+	}
+	text = {
+		trigger = { tag = TOG }
+		localization_key = TOG_social_democrat_party
+	}
+	text = {
+		trigger = { tag = DAH }
+		localization_key = DAH_social_democrat_party
+	}
+	text = {
+		trigger = { tag = CBV }
+		localization_key = CBV_social_democrat_party
+	}
+	text = {
+		trigger = { tag = STP }
+		localization_key = STP_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ETH }
+		localization_key = ETH_social_democrat_party
+	}
+	text = {
+		trigger = { tag = DJI }
+		localization_key = DJI_social_democrat_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_social_democrat_party
+	}
+	text = {
+		trigger = { tag = MRS }
+		localization_key = MRS_social_democrat_party
+	}
+	text = {
+		trigger = { tag = SEY }
+		localization_key = SEY_social_democrat_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_social_democrat_party
+	}
+	text = {
 		localization_key = social_democrat
 	}
 }
@@ -206,6 +1883,398 @@ defined_text = {
 		localization_key = TUR_nationalist_party
 	}
 	text = {
+		trigger = { tag = ALB }
+		localization_key = ALB_nationalist_party
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = AUS_nationalist_party
+	}
+	text = {
+		trigger = { tag = BEL }
+		localization_key = BEL_nationalist_party
+	}
+	text = {
+		trigger = { tag = BUL }
+		localization_key = BUL_nationalist_party
+	}
+	text = {
+		trigger = { tag = CRO }
+		localization_key = CRO_nationalist_party
+	}
+	text = {
+		trigger = { tag = CYP }
+		localization_key = CYP_nationalist_party
+	}
+	text = {
+		trigger = { tag = CZE }
+		localization_key = CZE_nationalist_party
+	}
+	text = {
+		trigger = { tag = DEN }
+		localization_key = DEN_nationalist_party
+	}
+	text = {
+		trigger = { tag = EST }
+		localization_key = EST_nationalist_party
+	}
+	text = {
+		trigger = { tag = FIN }
+		localization_key = FIN_nationalist_party
+	}
+	text = {
+		trigger = { tag = GRE }
+		localization_key = GRE_nationalist_party
+	}
+	text = {
+		trigger = { tag = HOL }
+		localization_key = HOL_nationalist_party
+	}
+	text = {
+		trigger = { tag = HUN }
+		localization_key = HUN_nationalist_party
+	}
+	text = {
+		trigger = { tag = IRE }
+		localization_key = IRE_nationalist_party
+	}
+	text = {
+		trigger = { tag = LAT }
+		localization_key = LAT_nationalist_party
+	}
+	text = {
+		trigger = { tag = LIT }
+		localization_key = LIT_nationalist_party
+	}
+	text = {
+		trigger = { tag = LUX }
+		localization_key = LUX_nationalist_party
+	}
+	text = {
+		trigger = { tag = MAC }
+		localization_key = MAC_nationalist_party
+	}
+	text = {
+		trigger = { tag = MOL }
+		localization_key = MOL_nationalist_party
+	}
+	text = {
+		trigger = { tag = NOR }
+		localization_key = NOR_nationalist_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_nationalist_party
+	}
+	text = {
+		trigger = { tag = POR }
+		localization_key = POR_nationalist_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_nationalist_party
+	}
+	text = {
+		trigger = { tag = SLO }
+		localization_key = SLO_nationalist_party
+	}
+	text = {
+		trigger = { tag = SLV }
+		localization_key = SLV_nationalist_party
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = SPR_nationalist_party
+	}
+	text = {
+		trigger = { tag = SWI }
+		localization_key = SWI_nationalist_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_nationalist_party
+	}
+	text = {
+		trigger = { tag = BLR }
+		localization_key = BLR_nationalist_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_nationalist_party
+	}
+	text = {
+		trigger = { tag = BOS }
+		localization_key = BOS_nationalist_party
+	}
+	text = {
+		trigger = { tag = ARM }
+		localization_key = ARM_nationalist_party
+	}
+	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_nationalist_party
+	}
+	text = {
+		trigger = { tag = AFG }
+		localization_key = AFG_nationalist_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_nationalist_party
+	}
+	text = {
+		trigger = { tag = JOR }
+		localization_key = JOR_nationalist_party
+	}
+	text = {
+		trigger = { tag = IRQ }
+		localization_key = IRQ_nationalist_party
+	}
+	text = {
+		trigger = { tag = SYR }
+		localization_key = SYR_nationalist_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_nationalist_party
+	}
+	text = {
+		trigger = { tag = YEM }
+		localization_key = YEM_nationalist_party
+	}
+	text = {
+		trigger = { tag = EGY }
+		localization_key = EGY_nationalist_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_nationalist_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_nationalist_party
+	}
+	text = {
+		trigger = { tag = SUD }
+		localization_key = SUD_nationalist_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_nationalist_party
+	}
+	text = {
+		trigger = { tag = CHI }
+		localization_key = CHI_nationalist_party
+	}
+	text = {
+		trigger = { tag = CAM }
+		localization_key = CAM_nationalist_party
+	}
+	text = {
+		trigger = { tag = SIA }
+		localization_key = SIA_nationalist_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_nationalist_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_nationalist_party
+	}
+	text = {
+		trigger = { tag = BRM }
+		localization_key = BRM_nationalist_party
+	}
+	text = {
+		trigger = { tag = BHU }
+		localization_key = BHU_nationalist_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_nationalist_party
+	}
+	text = {
+		trigger = { tag = SRL }
+		localization_key = SRL_nationalist_party
+	}
+	text = {
+		trigger = { tag = PAK }
+		localization_key = PAK_nationalist_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_nationalist_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_nationalist_party
+	}
+	text = {
+		trigger = { tag = UZB }
+		localization_key = UZB_nationalist_party
+	}
+	text = {
+		trigger = { tag = TML }
+		localization_key = TML_nationalist_party
+	}
+	text = {
+		trigger = { tag = AST }
+		localization_key = AST_nationalist_party
+	}
+	text = {
+		trigger = { tag = NZL }
+		localization_key = NZL_nationalist_party
+	}
+	text = {
+		trigger = { tag = PNG }
+		localization_key = PNG_nationalist_party
+	}
+	text = {
+		trigger = { tag = FIJ }
+		localization_key = FIJ_nationalist_party
+	}
+	text = {
+		trigger = { tag = SOL }
+		localization_key = SOL_nationalist_party
+	}
+	text = {
+		trigger = { tag = VAN }
+		localization_key = VAN_nationalist_party
+	}
+	text = {
+		trigger = { tag = CAN }
+		localization_key = CAN_nationalist_party
+	}
+	text = {
+		trigger = { tag = GUA }
+		localization_key = GUA_nationalist_party
+	}
+	text = {
+		trigger = { tag = ELS }
+		localization_key = ELS_nationalist_party
+	}
+	text = {
+		trigger = { tag = NIC }
+		localization_key = NIC_nationalist_party
+	}
+	text = {
+		trigger = { tag = SUR }
+		localization_key = SUR_nationalist_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_nationalist_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_nationalist_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_nationalist_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_nationalist_party
+	}
+	text = {
+		trigger = { tag = PAR }
+		localization_key = PAR_nationalist_party
+	}
+	text = {
+		trigger = { tag = ARG }
+		localization_key = ARG_nationalist_party
+	}
+	text = {
+		trigger = { tag = SAF }
+		localization_key = SAF_nationalist_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_nationalist_party
+	}
+	text = {
+		trigger = { tag = ANG }
+		localization_key = ANG_nationalist_party
+	}
+	text = {
+		trigger = { tag = TZN }
+		localization_key = TZN_nationalist_party
+	}
+	text = {
+		trigger = { tag = KEN }
+		localization_key = KEN_nationalist_party
+	}
+	text = {
+		trigger = { tag = UGA }
+		localization_key = UGA_nationalist_party
+	}
+	text = {
+		trigger = { tag = RWA }
+		localization_key = RWA_nationalist_party
+	}
+	text = {
+		trigger = { tag = BRD }
+		localization_key = BRD_nationalist_party
+	}
+	text = {
+		trigger = { tag = COG }
+		localization_key = COG_nationalist_party
+	}
+	text = {
+		trigger = { tag = CMR }
+		localization_key = CMR_nationalist_party
+	}
+	text = {
+		trigger = { tag = CAR }
+		localization_key = CAR_nationalist_party
+	}
+	text = {
+		trigger = { tag = CHA }
+		localization_key = CHA_nationalist_party
+	}
+	text = {
+		trigger = { tag = NGA }
+		localization_key = NGA_nationalist_party
+	}
+	text = {
+		trigger = { tag = NGR }
+		localization_key = NGR_nationalist_party
+	}
+	text = {
+		trigger = { tag = MLI }
+		localization_key = MLI_nationalist_party
+	}
+	text = {
+		trigger = { tag = SIE }
+		localization_key = SIE_nationalist_party
+	}
+	text = {
+		trigger = { tag = LIB }
+		localization_key = LIB_nationalist_party
+	}
+	text = {
+		trigger = { tag = ETH }
+		localization_key = ETH_nationalist_party
+	}
+	text = {
+		trigger = { tag = ERI }
+		localization_key = ERI_nationalist_party
+	}
+	text = {
+		trigger = { tag = SOM }
+		localization_key = SOM_nationalist_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_nationalist_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_nationalist_party
+	}
+	text = {
 		localization_key = nationalist
 	}
 }
@@ -241,6 +2310,310 @@ defined_text = {
 		localization_key = RAJ_communist_party
 	}
 	text = {
+		trigger = { tag = ALB }
+		localization_key = ALB_communist_party
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = AUS_communist_party
+	}
+	text = {
+		trigger = { tag = BEL }
+		localization_key = BEL_communist_party
+	}
+	text = {
+		trigger = { tag = BUL }
+		localization_key = BUL_communist_party
+	}
+	text = {
+		trigger = { tag = CRO }
+		localization_key = CRO_communist_party
+	}
+	text = {
+		trigger = { tag = CYP }
+		localization_key = CYP_communist_party
+	}
+	text = {
+		trigger = { tag = CZE }
+		localization_key = CZE_communist_party
+	}
+	text = {
+		trigger = { tag = DEN }
+		localization_key = DEN_communist_party
+	}
+	text = {
+		trigger = { tag = EST }
+		localization_key = EST_communist_party
+	}
+	text = {
+		trigger = { tag = FIN }
+		localization_key = FIN_communist_party
+	}
+	text = {
+		trigger = { tag = GRE }
+		localization_key = GRE_communist_party
+	}
+	text = {
+		trigger = { tag = HOL }
+		localization_key = HOL_communist_party
+	}
+	text = {
+		trigger = { tag = HUN }
+		localization_key = HUN_communist_party
+	}
+	text = {
+		trigger = { tag = ICE }
+		localization_key = ICE_communist_party
+	}
+	text = {
+		trigger = { tag = IRE }
+		localization_key = IRE_communist_party
+	}
+	text = {
+		trigger = { tag = LAT }
+		localization_key = LAT_communist_party
+	}
+	text = {
+		trigger = { tag = LIT }
+		localization_key = LIT_communist_party
+	}
+	text = {
+		trigger = { tag = LUX }
+		localization_key = LUX_communist_party
+	}
+	text = {
+		trigger = { tag = MOL }
+		localization_key = MOL_communist_party
+	}
+	text = {
+		trigger = { tag = NOR }
+		localization_key = NOR_communist_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_communist_party
+	}
+	text = {
+		trigger = { tag = POR }
+		localization_key = POR_communist_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_communist_party
+	}
+	text = {
+		trigger = { tag = SLO }
+		localization_key = SLO_communist_party
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = SPR_communist_party
+	}
+	text = {
+		trigger = { tag = SWE }
+		localization_key = SWE_communist_party
+	}
+	text = {
+		trigger = { tag = SWI }
+		localization_key = SWI_communist_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_communist_party
+	}
+	text = {
+		trigger = { tag = BLR }
+		localization_key = BLR_communist_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_communist_party
+	}
+	text = {
+		trigger = { tag = GEO }
+		localization_key = GEO_communist_party
+	}
+	text = {
+		trigger = { tag = ARM }
+		localization_key = ARM_communist_party
+	}
+	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_communist_party
+	}
+	text = {
+		trigger = { tag = AFG }
+		localization_key = AFG_communist_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_communist_party
+	}
+	text = {
+		trigger = { tag = JOR }
+		localization_key = JOR_communist_party
+	}
+	text = {
+		trigger = { tag = IRQ }
+		localization_key = IRQ_communist_party
+	}
+	text = {
+		trigger = { tag = SYR }
+		localization_key = SYR_communist_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_communist_party
+	}
+	text = {
+		trigger = { tag = TUN }
+		localization_key = TUN_communist_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_communist_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_communist_party
+	}
+	text = {
+		trigger = { tag = SUD }
+		localization_key = SUD_communist_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_communist_party
+	}
+	text = {
+		trigger = { tag = NKO }
+		localization_key = NKO_communist_party
+	}
+	text = {
+		trigger = { tag = MON }
+		localization_key = MON_communist_party
+	}
+	text = {
+		trigger = { tag = VIN }
+		localization_key = VIN_communist_party
+	}
+	text = {
+		trigger = { tag = LAO }
+		localization_key = LAO_communist_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_communist_party
+	}
+	text = {
+		trigger = { tag = BRM }
+		localization_key = BRM_communist_party
+	}
+	text = {
+		trigger = { tag = BAN }
+		localization_key = BAN_communist_party
+	}
+	text = {
+		trigger = { tag = BHU }
+		localization_key = BHU_communist_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_communist_party
+	}
+	text = {
+		trigger = { tag = SRL }
+		localization_key = SRL_communist_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_communist_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_communist_party
+	}
+	text = {
+		trigger = { tag = TAJ }
+		localization_key = TAJ_communist_party
+	}
+	text = {
+		trigger = { tag = AST }
+		localization_key = AST_communist_party
+	}
+	text = {
+		trigger = { tag = NZL }
+		localization_key = NZL_communist_party
+	}
+	text = {
+		trigger = { tag = CAN }
+		localization_key = CAN_communist_party
+	}
+	text = {
+		trigger = { tag = MEX }
+		localization_key = MEX_communist_party
+	}
+	text = {
+		trigger = { tag = CUB }
+		localization_key = CUB_communist_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_communist_party
+	}
+	text = {
+		trigger = { tag = VEN }
+		localization_key = VEN_communist_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_communist_party
+	}
+	text = {
+		trigger = { tag = PRU }
+		localization_key = PRU_communist_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_communist_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_communist_party
+	}
+	text = {
+		trigger = { tag = ARG }
+		localization_key = ARG_communist_party
+	}
+	text = {
+		trigger = { tag = CHL }
+		localization_key = CHL_communist_party
+	}
+	text = {
+		trigger = { tag = SAF }
+		localization_key = SAF_communist_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_communist_party
+	}
+	text = {
+		trigger = { tag = MAD }
+		localization_key = MAD_communist_party
+	}
+	text = {
+		trigger = { tag = SEN }
+		localization_key = SEN_communist_party
+	}
+	text = {
+		trigger = { tag = DAH }
+		localization_key = DAH_communist_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_communist_party
+	}
+	text = {
 		localization_key = communist
 	}
 }
@@ -256,6 +2629,134 @@ defined_text = {
 		localization_key = PER_islamist_party
 	}
 	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_islamist_party
+	}
+	text = {
+		trigger = { tag = AFG }
+		localization_key = AFG_islamist_party
+	}
+	text = {
+		trigger = { tag = ISR }
+		localization_key = ISR_islamist_party
+	}
+	text = {
+		trigger = { tag = JOR }
+		localization_key = JOR_islamist_party
+	}
+	text = {
+		trigger = { tag = IRQ }
+		localization_key = IRQ_islamist_party
+	}
+	text = {
+		trigger = { tag = SYR }
+		localization_key = SYR_islamist_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_islamist_party
+	}
+	text = {
+		trigger = { tag = SAU }
+		localization_key = SAU_islamist_party
+	}
+	text = {
+		trigger = { tag = KUW }
+		localization_key = KUW_islamist_party
+	}
+	text = {
+		trigger = { tag = BHR }
+		localization_key = BHR_islamist_party
+	}
+	text = {
+		trigger = { tag = YEM }
+		localization_key = YEM_islamist_party
+	}
+	text = {
+		trigger = { tag = EGY }
+		localization_key = EGY_islamist_party
+	}
+	text = {
+		trigger = { tag = LBA }
+		localization_key = LBA_islamist_party
+	}
+	text = {
+		trigger = { tag = TUN }
+		localization_key = TUN_islamist_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_islamist_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_islamist_party
+	}
+	text = {
+		trigger = { tag = MRT }
+		localization_key = MRT_islamist_party
+	}
+	text = {
+		trigger = { tag = SUD }
+		localization_key = SUD_islamist_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_islamist_party
+	}
+	text = {
+		trigger = { tag = MAL }
+		localization_key = MAL_islamist_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_islamist_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_islamist_party
+	}
+	text = {
+		trigger = { tag = BAN }
+		localization_key = BAN_islamist_party
+	}
+	text = {
+		trigger = { tag = MLD }
+		localization_key = MLD_islamist_party
+	}
+	text = {
+		trigger = { tag = PAK }
+		localization_key = PAK_islamist_party
+	}
+	text = {
+		trigger = { tag = TAJ }
+		localization_key = TAJ_islamist_party
+	}
+	text = {
+		trigger = { tag = TMS }
+		localization_key = TMS_islamist_party
+	}
+	text = {
+		trigger = { tag = UZB }
+		localization_key = UZB_islamist_party
+	}
+	text = {
+		trigger = { tag = CHA }
+		localization_key = CHA_islamist_party
+	}
+	text = {
+		trigger = { tag = NGA }
+		localization_key = NGA_islamist_party
+	}
+	text = {
+		trigger = { tag = SOM }
+		localization_key = SOM_islamist_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_islamist_party
+	}
+	text = {
 		localization_key = islamist
 	}
 }
@@ -269,6 +2770,374 @@ defined_text = {
 	text = {
 		trigger = { tag = TUR }
 		localization_key = TUR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = POL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ROM }
+		localization_key = ROM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SLV }
+		localization_key = SLV_authoritarian_party
+	}
+	text = {
+		trigger = { tag = UKR }
+		localization_key = UKR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BLR }
+		localization_key = BLR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = YUG }
+		localization_key = YUG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BOS }
+		localization_key = BOS_authoritarian_party
+	}
+	text = {
+		trigger = { tag = GEO }
+		localization_key = GEO_authoritarian_party
+	}
+	text = {
+		trigger = { tag = AZR }
+		localization_key = AZR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = AFG }
+		localization_key = AFG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = JOR }
+		localization_key = JOR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = IRQ }
+		localization_key = IRQ_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SYR }
+		localization_key = SYR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = LEB }
+		localization_key = LEB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SAU }
+		localization_key = SAU_authoritarian_party
+	}
+	text = {
+		trigger = { tag = KUW }
+		localization_key = KUW_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BHR }
+		localization_key = BHR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = QAT }
+		localization_key = QAT_authoritarian_party
+	}
+	text = {
+		trigger = { tag = UAE }
+		localization_key = UAE_authoritarian_party
+	}
+	text = {
+		trigger = { tag = OMA }
+		localization_key = OMA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = YEM }
+		localization_key = YEM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = EGY }
+		localization_key = EGY_authoritarian_party
+	}
+	text = {
+		trigger = { tag = LBA }
+		localization_key = LBA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TUN }
+		localization_key = TUN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ALG }
+		localization_key = ALG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = MOR }
+		localization_key = MOR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = MRT }
+		localization_key = MRT_authoritarian_party
+	}
+	text = {
+		trigger = { tag = PAL }
+		localization_key = PAL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CHI }
+		localization_key = CHI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = NKO }
+		localization_key = NKO_authoritarian_party
+	}
+	text = {
+		trigger = { tag = VIN }
+		localization_key = VIN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = LAO }
+		localization_key = LAO_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CAM }
+		localization_key = CAM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SIA }
+		localization_key = SIA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = INS }
+		localization_key = INS_authoritarian_party
+	}
+	text = {
+		trigger = { tag = PHI }
+		localization_key = PHI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BRN }
+		localization_key = BRN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BRM }
+		localization_key = BRM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BAN }
+		localization_key = BAN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BHU }
+		localization_key = BHU_authoritarian_party
+	}
+	text = {
+		trigger = { tag = NEP }
+		localization_key = NEP_authoritarian_party
+	}
+	text = {
+		trigger = { tag = MLD }
+		localization_key = MLD_authoritarian_party
+	}
+	text = {
+		trigger = { tag = PAK }
+		localization_key = PAK_authoritarian_party
+	}
+	text = {
+		trigger = { tag = KAZ }
+		localization_key = KAZ_authoritarian_party
+	}
+	text = {
+		trigger = { tag = KYR }
+		localization_key = KYR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TAJ }
+		localization_key = TAJ_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TMS }
+		localization_key = TMS_authoritarian_party
+	}
+	text = {
+		trigger = { tag = UZB }
+		localization_key = UZB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TML }
+		localization_key = TML_authoritarian_party
+	}
+	text = {
+		trigger = { tag = FIJ }
+		localization_key = FIJ_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SOL }
+		localization_key = SOL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CUB }
+		localization_key = CUB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = HAI }
+		localization_key = HAI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = COL }
+		localization_key = COL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = VEN }
+		localization_key = VEN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ECU }
+		localization_key = ECU_authoritarian_party
+	}
+	text = {
+		trigger = { tag = PRU }
+		localization_key = PRU_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BOL }
+		localization_key = BOL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BRA }
+		localization_key = BRA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = LES }
+		localization_key = LES_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ANG }
+		localization_key = ANG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SWZ }
+		localization_key = SWZ_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ZIM }
+		localization_key = ZIM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = UGA }
+		localization_key = UGA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = RWA }
+		localization_key = RWA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = BRD }
+		localization_key = BRD_authoritarian_party
+	}
+	text = {
+		trigger = { tag = COG }
+		localization_key = COG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = RCG }
+		localization_key = RCG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = GAB }
+		localization_key = GAB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = EQG }
+		localization_key = EQG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CMR }
+		localization_key = CMR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CAR }
+		localization_key = CAR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = CHA }
+		localization_key = CHA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = NGR }
+		localization_key = NGR_authoritarian_party
+	}
+	text = {
+		trigger = { tag = MLI }
+		localization_key = MLI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = VOL }
+		localization_key = VOL_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SEN }
+		localization_key = SEN_authoritarian_party
+	}
+	text = {
+		trigger = { tag = GAM }
+		localization_key = GAM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = GNB }
+		localization_key = GNB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = GNA }
+		localization_key = GNA_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SIE }
+		localization_key = SIE_authoritarian_party
+	}
+	text = {
+		trigger = { tag = LIB }
+		localization_key = LIB_authoritarian_party
+	}
+	text = {
+		trigger = { tag = IVO }
+		localization_key = IVO_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TOG }
+		localization_key = TOG_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ETH }
+		localization_key = ETH_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ERI }
+		localization_key = ERI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = DJI }
+		localization_key = DJI_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SOM }
+		localization_key = SOM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = COM }
+		localization_key = COM_authoritarian_party
+	}
+	text = {
+		trigger = { tag = MRS }
+		localization_key = MRS_authoritarian_party
+	}
+	text = {
+		trigger = { tag = SEY }
+		localization_key = SEY_authoritarian_party
+	}
+	text = {
+		trigger = { tag = ART }
+		localization_key = ART_authoritarian_party
 	}
 	text = {
 		localization_key = authoritarian

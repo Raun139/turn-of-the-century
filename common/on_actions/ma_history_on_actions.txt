@@ -1,0 +1,21 @@
+#####################################################################
+# Turn of the Century - 史実イベントの予約
+# ゲーム開始時に、各出来事の「振り分け役」を予定日に予約する。
+# days は 2000年1月1日からの日数。毎日の見回りはしないので重くならない。
+#####################################################################
+
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = ma_history_started } }
+				set_global_flag = ma_history_started
+
+				# 2000.4.5 小渕→森
+				JAP = { country_event = { id = ma_history.1 days = 95 } }
+				# 2000.10.5 ブルドーザー革命
+				YUG = { country_event = { id = ma_history.11 days = 278 } }
+			}
+		}
+	}
+}

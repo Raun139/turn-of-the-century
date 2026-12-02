@@ -1,0 +1,139 @@
+#####################################################################
+# Turn of the Century - 史実イベント（2000年）
+#
+# 1つの出来事は次の型で作る。番号は出来事ごとに10ずつ空ける。
+#   .x1 振り分け役（隠し）: 前提条件を見て、次のどれかに進む
+#         起きる   → .x2 史実イベント、グローバルフラグ ma_hist_<名前>_done
+#         延期     → 自分を○日後に予約し直す（期限を過ぎたら消える）
+#         消える   → グローバルフラグ ma_hist_<名前>_skipped
+#         代わり   → 別のイベント（必要な出来事だけ）
+#   .x2 史実イベント本体
+#   .x3 ニュース（世界に知らせる出来事だけ）
+# どの結果も game.log に「MA_HIST」で始まる1行を残す。
+# 後の出来事は ma_hist_<名前>_done / _skipped を前提条件に使える。
+#####################################################################
+
+add_namespace = ma_history
+
+#####################################################################
+# 2000年4月 小渕→森（日本）　前提が崩れたら：消える
+#####################################################################
+
+country_event = {
+	id = ma_history.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { ma_hist_mori_cabinet_possible = yes }
+			set_global_flag = ma_hist_mori_cabinet_done
+			log = "[GetDateText] MA_HIST happened: mori_cabinet"
+			country_event = { id = ma_history.2 }
+		}
+		else = {
+			set_global_flag = ma_hist_mori_cabinet_skipped
+			log = "[GetDateText] MA_HIST skipped: mori_cabinet (Obuchi is not the ruling leader)"
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.2
+	title = ma_history.2.t
+	desc = ma_history.2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.2.a
+		retire_character = JAP_keizo_obuchi
+		recruit_character = JAP_yoshiro_mori
+		promote_character = JAP_yoshiro_mori
+		add_stability = -0.03
+	}
+}
+
+#####################################################################
+# 2000年10月 ブルドーザー革命（ユーゴスラビア）
+# 前提が崩れたら：戦争中は30日ずつ延期（2001年6月まで）、それ以外は消える
+#####################################################################
+
+country_event = {
+	id = ma_history.11
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { ma_hist_bulldozer_revolution_possible = yes } }
+			set_global_flag = ma_hist_bulldozer_revolution_skipped
+			log = "[GetDateText] MA_HIST skipped: bulldozer_revolution (Milosevic is not the ruling leader)"
+		}
+		else_if = {
+			limit = { ma_hist_bulldozer_revolution_postpone = yes }
+			if = {
+				limit = { date < 2001.6.1 }
+				log = "[GetDateText] MA_HIST postponed: bulldozer_revolution (at war, retry in 30 days)"
+				country_event = { id = ma_history.11 days = 30 }
+			}
+			else = {
+				set_global_flag = ma_hist_bulldozer_revolution_skipped
+				log = "[GetDateText] MA_HIST skipped: bulldozer_revolution (deadline passed)"
+			}
+		}
+		else = {
+			set_global_flag = ma_hist_bulldozer_revolution_done
+			log = "[GetDateText] MA_HIST happened: bulldozer_revolution"
+			country_event = { id = ma_history.12 }
+			every_other_country = {
+				limit = { is_ai = no }
+				news_event = { id = ma_history.13 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.12
+	title = ma_history.12.t
+	desc = ma_history.12.d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.12.a
+		retire_character = YUG_slobodan_milosevic
+		recruit_character = YUG_vojislav_kostunica
+		set_politics = {
+			ruling_party = conservative
+			last_election = "2000.9.24"
+			election_frequency = 48
+			elections_allowed = yes
+		}
+		set_popularities = {
+			conservative = 60
+			liberal = 5
+			social_democrat = 5
+			nationalist = 10
+			communist = 5
+			islamist = 0
+			authoritarian = 15
+		}
+		promote_character = YUG_vojislav_kostunica
+		add_stability = -0.05
+	}
+}
+
+news_event = {
+	id = ma_history.13
+	title = ma_history.13.t
+	desc = ma_history.13.d
+	picture = GFX_news_event_generic_riot
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.13.a
+	}
+}

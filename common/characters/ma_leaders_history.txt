@@ -1,0 +1,30 @@
+# Turn of the Century: 史実イベントで登場する指導者（events/MA_History_*.txt）
+# 肖像画：gfx/leaders/<TAG>/Portrait_<キャラクター名>.dds（156×210、DDS DXT1）。今は空の仮画像。
+characters = {
+	JAP_yoshiro_mori = {
+		name = JAP_yoshiro_mori
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JAP/Portrait_JAP_yoshiro_mori.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	YUG_vojislav_kostunica = {
+		name = YUG_vojislav_kostunica
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YUG/Portrait_YUG_vojislav_kostunica.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+}

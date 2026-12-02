@@ -1,0 +1,26 @@
+#####################################################################
+# Turn of the Century - 史実イベントの前提条件
+# 史実イベント1件につき、ここに次の2つを置く。
+#   ma_hist_<名前>_possible : 史実どおりに起きるための前提条件
+#   ma_hist_<名前>_postpone : 今は起こさず延期する条件（延期しない出来事は置かない）
+# 後で「史実を強制する」ゲームルールを足すときは、_possible に
+#   OR = { has_game_rule = { ... } <今の条件> }
+# を足すだけで済むようにしてある。
+#####################################################################
+
+# --- 2000年4月 小渕→森（日本） ---
+ma_hist_mori_cabinet_possible = {
+	exists = yes
+	has_government = conservative
+	has_country_leader = { character = JAP_keizo_obuchi ruling_only = yes }
+}
+
+# --- 2000年10月 ブルドーザー革命（ユーゴスラビア） ---
+ma_hist_bulldozer_revolution_possible = {
+	exists = yes
+	has_government = authoritarian
+	has_country_leader = { character = YUG_slobodan_milosevic ruling_only = yes }
+}
+ma_hist_bulldozer_revolution_postpone = {
+	has_war = yes
+}
