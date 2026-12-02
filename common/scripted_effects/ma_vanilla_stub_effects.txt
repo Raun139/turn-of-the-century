@@ -8,3 +8,24 @@ GER_setup_faction_wide_aoe_effects_from = { }
 warlord_rule_all_parties = { }
 CHI_set_ally_strat_on_current_leader = { }
 USA_congress_large_opposition = { }
+
+# 第4段：同上（何もしない）
+FIN_nokia_tires_after_tech_effect = { }
+ITA_add_king_vittorio_emanuele_back_as_idea = { }
+ITA_grand_council = { }
+ITA_promote_umberto_to_country_leader = { }
+ITA_vittorio_emanuele_iii = { }
+JAP_intervene_in_china_remove = { }
+PHI_cobalt_sea_achievement = { }
+ROM_diplo_start_improving_tier = { }
+ROM_diplo_stop_improving_tier = { }
+SIA_decrease_civilian_approval = { }
+SIA_decrease_military_approval = { }
+SIA_increase_civilian_approval = { }
+SIA_increase_military_approval = { }
+SIA_plant_indochina_port_charges = { }
+SIA_raid_destroy_all_indochina_ports = { }
+SWE_update_iron_ore_calc = { }
+bathe_in_hellfire_nuclear = { }
+bathe_in_hellfire_thermonuclear = { }
+indonesia_increase_escalation_1_effect = { }

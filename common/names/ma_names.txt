@@ -151,3 +151,12 @@ NKO = {
 	surnames = { Kim Cho Lee Park Jeong Choe Jang Yun Rim Ryu Gang }
 	callsigns = { }
 }
+VCT = {
+	male = {
+		names = { Anthony Andrew Brian Carlton Clement Curtis Dennis Desmond Derek Errol Garfield George Gerald Harold Hugh James John Joseph Kenneth Keith Lester Lionel Mark Michael Patrick Peter Philip Ralph Richard Roosevelt Ronald Stephen Vere Wendell Winston }
+	}
+	female = {
+		names = { Allison Angela Beverly Carmen Cynthia Denise Doreen Eugenia Gail Janet Joan Karen Lorna Marcia Margaret Mia Monica Patricia Pearl Sandra Sheila Sonia Yvonne }
+	}
+	surnames = { Alexander Antoine Baptiste Bird Charles Compton Douglas Edwards Frederick George Gonsalves Harris Hector James John Joseph King Lewis Mitchell Phillip Prince Roberts Samuel Skerrit Spencer Stephenson Thomas Walcott Williams Mitchell Gonsalves Cato Joshua Eustace Slater Ollivierre }
+}

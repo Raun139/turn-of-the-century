@@ -1,8 +1,13 @@
 # Millennium Age: 主要国の2000年1月時点の指導者（国家元首または政府首班）。
-# 肖像画は未設定（汎用の表示）。recruit_character は history/countries の各国ファイルの ma_leaders ブロックで行う。
+# 肖像画：gfx/leaders/<TAG>/Portrait_<キャラクター名>.dds（156×210ピクセル、DDS）。画像はユーザーが用意する。recruit_character は history/countries の各国ファイルの ma_leaders ブロックで行う。
 characters = {
 	USA_bill_clinton = {
 		name = USA_bill_clinton
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Portrait_USA_bill_clinton.dds"
+			}
+		}
 		country_leader = {
 			ideology = social_liberalism
 			expire = "2050.1.1"
@@ -11,6 +16,11 @@ characters = {
 	}
 	ENG_tony_blair = {
 		name = ENG_tony_blair
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/Portrait_ENG_tony_blair.dds"
+			}
+		}
 		country_leader = {
 			ideology = third_way
 			expire = "2050.1.1"
@@ -19,6 +29,11 @@ characters = {
 	}
 	FRA_jacques_chirac = {
 		name = FRA_jacques_chirac
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/Portrait_FRA_jacques_chirac.dds"
+			}
+		}
 		country_leader = {
 			ideology = liberal_conservatism
 			expire = "2050.1.1"
@@ -27,6 +42,11 @@ characters = {
 	}
 	GER_gerhard_schroeder = {
 		name = GER_gerhard_schroeder
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GER/Portrait_GER_gerhard_schroeder.dds"
+			}
+		}
 		country_leader = {
 			ideology = third_way
 			expire = "2050.1.1"
@@ -35,6 +55,11 @@ characters = {
 	}
 	ITA_massimo_dalema = {
 		name = ITA_massimo_dalema
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Portrait_ITA_massimo_dalema.dds"
+			}
+		}
 		country_leader = {
 			ideology = third_way
 			expire = "2050.1.1"
@@ -43,6 +68,11 @@ characters = {
 	}
 	JAP_keizo_obuchi = {
 		name = JAP_keizo_obuchi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JAP/Portrait_JAP_keizo_obuchi.dds"
+			}
+		}
 		country_leader = {
 			ideology = liberal_conservatism
 			expire = "2050.1.1"
@@ -51,6 +81,11 @@ characters = {
 	}
 	KOR_kim_dae_jung = {
 		name = KOR_kim_dae_jung
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KOR/Portrait_KOR_kim_dae_jung.dds"
+			}
+		}
 		country_leader = {
 			ideology = social_liberalism
 			expire = "2050.1.1"
@@ -59,6 +94,11 @@ characters = {
 	}
 	SOV_vladimir_putin = {
 		name = SOV_vladimir_putin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Portrait_SOV_vladimir_putin.dds"
+			}
+		}
 		country_leader = {
 			ideology = dominant_party_rule
 			expire = "2050.1.1"
@@ -67,6 +107,11 @@ characters = {
 	}
 	PRC_jiang_zemin = {
 		name = PRC_jiang_zemin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRC/Portrait_PRC_jiang_zemin.dds"
+			}
+		}
 		country_leader = {
 			ideology = chinese_socialism
 			expire = "2050.1.1"
@@ -75,6 +120,11 @@ characters = {
 	}
 	RAJ_atal_bihari_vajpayee = {
 		name = RAJ_atal_bihari_vajpayee
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RAJ/Portrait_RAJ_atal_bihari_vajpayee.dds"
+			}
+		}
 		country_leader = {
 			ideology = national_conservatism
 			expire = "2050.1.1"
@@ -83,6 +133,11 @@ characters = {
 	}
 	TUR_bulent_ecevit = {
 		name = TUR_bulent_ecevit
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/Portrait_TUR_bulent_ecevit.dds"
+			}
+		}
 		country_leader = {
 			ideology = democratic_socialism
 			expire = "2050.1.1"
@@ -91,6 +146,11 @@ characters = {
 	}
 	PER_ali_khamenei = {
 		name = PER_ali_khamenei
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PER/Portrait_PER_ali_khamenei.dds"
+			}
+		}
 		country_leader = {
 			ideology = theocracy
 			expire = "2050.1.1"

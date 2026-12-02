@@ -6,3 +6,10 @@ ma_power_nuclear
 ma_power_hydro
 ma_power_renewable
 ma_interest_rate
+conservative
+liberal
+social_democrat
+nationalist
+communist
+islamist
+authoritarian

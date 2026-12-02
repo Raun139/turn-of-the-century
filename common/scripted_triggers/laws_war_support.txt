@@ -92,7 +92,7 @@ has_excessive_army_size = { #not currently used due to AI concerns
 				TAG = CHI
 			}
 			NOT = {
-				has_government = communism
+				has_government = communist
 			}
 		}
 		AND = {
@@ -106,7 +106,7 @@ has_excessive_army_size = { #not currently used due to AI concerns
 				TAG = CHI
 			}
 			NOT = {
-				has_government = communism
+				has_government = communist
 			}
 		}
 		AND = {
@@ -120,7 +120,7 @@ has_excessive_army_size = { #not currently used due to AI concerns
 				TAG = CHI
 			}
 			NOT = {
-				has_government = communism
+				has_government = communist
 			}
 		}
 		AND = {
@@ -134,18 +134,18 @@ has_excessive_army_size = { #not currently used due to AI concerns
 				TAG = CHI
 			}
 			NOT = {
-				has_government = communism
+				has_government = communist
 			}
 		}
 		AND = {
 			has_army_manpower = { size = 2500000 }
 			has_manpower < 1
-			has_government = democratic
+			OR = { has_government = conservative has_government = liberal has_government = social_democrat }
 		}
 		AND = {
 			has_army_manpower = { size = 3000000 }
 			has_manpower < 1
-			has_government = fascism
+			has_government = nationalist
 		}
 	}
 }

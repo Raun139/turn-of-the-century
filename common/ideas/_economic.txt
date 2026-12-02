@@ -483,8 +483,8 @@ ideas = {
 			available = {
 				has_war_support > 0.5
 				OR = {
-					has_government = fascism
-					has_government = communism
+					has_government = nationalist
+					has_government = communist
 					if = {
 						limit = {
 							PHI_SEA = yes
@@ -690,7 +690,7 @@ ideas = {
 					factor = 0
 					original_tag = GER
 					has_civil_war = yes
-					has_government = neutrality
+					OR = { has_government = authoritarian has_government = islamist }
 				}
 
 				modifier = {
@@ -1011,7 +1011,7 @@ ideas = {
 			allowed_to_remove = {
 				OR = {
 					surrender_progress > 0.75
-					NOT = { has_government = communism }
+					NOT = { has_government = communist }
 				}
 			}
 
@@ -1040,7 +1040,7 @@ ideas = {
 			allowed_to_remove = {
 				OR = {
 					surrender_progress > 0.75
-					NOT = { has_government = communism }
+					NOT = { has_government = communist }
 				}
 			}
 
@@ -1102,7 +1102,7 @@ ideas = {
 			allowed_to_remove = {
 				OR = {
 					surrender_progress > 0.75
-					NOT = { has_government = communism }
+					NOT = { has_government = communist }
 				}
 			}
 
@@ -1419,7 +1419,7 @@ ideas = {
 			available = {
 				OR = {
 					AND = {
-						has_government = democratic
+						OR = { has_government = conservative has_government = liberal has_government = social_democrat }
 						has_war = yes
 						any_enemy_country = {
 							ic_ratio = {
@@ -1429,7 +1429,7 @@ ideas = {
 						}
 					}
 					AND = {
-						NOT = { has_government = democratic }
+						NOT = { OR = { has_government = conservative has_government = liberal has_government = social_democrat } }
 						OR = {
 							has_idea = partial_economic_mobilisation
 							has_idea = war_economy
@@ -1517,7 +1517,7 @@ ideas = {
 				}
 				modifier = {
 					factor = 200
-					NOT = { has_government = fascism }
+					NOT = { has_government = nationalist }
 					NOT = { has_idea = closed_economy }
 					has_war = yes
 					is_major = yes
@@ -1681,8 +1681,8 @@ ideas = {
 						}
 					}
 					OR = {
-						has_government = fascism
-						has_government = communism
+						has_government = nationalist
+						has_government = communist
 					}
 				}
 				ELSE_IF = {
@@ -1690,11 +1690,11 @@ ideas = {
 						original_tag = JAP
 					}
 					OR = {
-						has_government = fascism
-						has_government = communism
+						has_government = nationalist
+						has_government = communist
 						AND = {
 							has_completed_focus = JAP_sea_state_general_mobilization_law
-							has_government = neutrality
+							OR = { has_government = authoritarian has_government = islamist }
 						}
 					}
 				}

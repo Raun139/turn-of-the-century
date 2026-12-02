@@ -1,0 +1,31 @@
+# Millennium Age: バニラの改変コピー。旧イデオロギー（fascism/communism/democratic/neutrality）を新イデオロギーに置き換え（民主→保守・自由・社民、中立→権威主義・イスラム主義、ファシズム→ナショナリズム、共産→共産主義）
+#	Example:
+# 
+#	example_trigger = {
+#		tag = GER
+#		is_ai = no
+#	}
+#
+#
+#	In a script file:
+#
+#	trigger = {
+#		exampel_trigger = yes
+#	}
+#
+can_lose_unity = {
+	has_stability > 0.6
+	OR = {
+		has_war = no
+		AND = {
+			has_war = yes
+			surrender_progress < 0.1
+		}
+	}
+}
+
+can_lose_democracy_support = {
+	communist < 0.18
+	nationalist < 0.18
+	OR = { conservative > 0.65 liberal > 0.65 social_democrat > 0.65 }
+}

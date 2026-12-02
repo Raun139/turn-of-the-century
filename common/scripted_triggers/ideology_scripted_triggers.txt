@@ -1,0 +1,33 @@
+# Millennium Age: バニラの改変コピー。旧イデオロギー（fascism/communism/democratic/neutrality）を新イデオロギーに置き換え（民主→保守・自由・社民、中立→権威主義・イスラム主義、ファシズム→ナショナリズム、共産→共産主義）
+
+is_enemy_ideology = {
+	OR = {
+		AND = {
+			has_government = communist
+			ROOT = {
+				OR = {
+					has_government = nationalist
+					OR = { has_government = conservative has_government = liberal has_government = social_democrat }
+				}
+			}
+		}
+		AND = {
+			OR = { has_government = conservative has_government = liberal has_government = social_democrat }
+			ROOT = {
+				OR = {
+					has_government = communist
+					has_government = nationalist
+				}
+			}
+		}
+		AND = {
+			has_government = nationalist
+			ROOT = {
+				OR = {
+					OR = { has_government = conservative has_government = liberal has_government = social_democrat }
+					has_government = communist
+				}
+			}
+		}
+	}
+}

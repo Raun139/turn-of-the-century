@@ -1237,6 +1237,10 @@ guiTypes = {
 			buttonType = {
 				name = "coal_checkbox"
 				position = { x = 370 y = 1 }
+				quadTextureSprite ="GFX_generic_checkbox"
+				Orientation = "UPPER_LEFT"
+				clicksound = click_checkbox
+			}
 
 			iconType = {
 				name = "ma_gas_icon"
@@ -1248,11 +1252,6 @@ guiTypes = {
 			buttonType = {
 				name = "ma_gas_checkbox"
 				position = { x = 427 y = 1 }
-				quadTextureSprite ="GFX_generic_checkbox"
-				Orientation = "UPPER_LEFT"
-				clicksound = click_checkbox
-			}
-
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox

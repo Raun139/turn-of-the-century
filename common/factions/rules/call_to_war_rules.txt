@@ -1,0 +1,81 @@
+# Millennium Age: バニラの改変コピー。旧イデオロギー（fascism/communism/democratic/neutrality）を新イデオロギーに置き換え（民主→保守・自由・社民、中立→権威主義・イスラム主義、ファシズム→ナショナリズム、共産→共産主義）
+call_to_war_rule_faction_leader_only = {
+	type = call_to_war_rules
+	trigger = {
+		is_faction_leader = yes
+	}
+	ai_will_do = {
+		base = 0
+		modifier = { 
+			add = 2
+			is_faction_leader = yes
+			NOT = { OR = { has_government = conservative has_government = liberal has_government = social_democrat } }
+		}
+	}
+	modifier = {
+		political_power_factor = -0.05
+	}
+}
+
+call_to_war_rule_major_only = {
+	type = call_to_war_rules
+	trigger = {
+		is_major = yes
+	}
+	ai_will_do = {
+		base = 0
+		modifier = { 
+			add = 2
+			tag = GER 
+		}
+	}
+	modifier = {
+		political_power_factor = -0.025
+	}
+}
+
+call_to_war_rule_independent_only = {
+	type = call_to_war_rules
+	trigger = {
+		is_subject = no 
+	}
+}
+
+# World Tension
+
+guarantee_threat_reduction_15 = {
+	type = call_to_war_rules
+	ai_will_do = {
+		base = 0
+		modifier = { 
+			add = 1
+			OR = { has_government = conservative has_government = liberal has_government = social_democrat }
+			is_historical_focus_on = no  
+		}
+		modifier = { 
+			add = 0.5
+			OR = { has_government = conservative has_government = liberal has_government = social_democrat }
+			is_historical_focus_on = yes   
+		}
+	}
+	modifier = {
+		guarantee_tension = -0.15
+		stability_factor = -0.05
+	}
+	effect = {
+	}
+	
+}
+
+guarantee_threat_reduction_40 = {
+	type = call_to_war_rules
+	ai_will_do = {
+		base = 0
+	}
+	modifier = {
+		guarantee_tension = -0.4
+		stability_factor = -0.1
+	}
+	effect = {
+	}
+}
