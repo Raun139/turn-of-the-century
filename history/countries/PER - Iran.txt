@@ -7,7 +7,8 @@ set_convoys = 20
 
 set_politics = {
 	ruling_party = islamist
-	last_election = "1996.1.1"
+	# 次の選挙：2001年6月8日 大統領選（管理された選挙。現体制が続く）
+	last_election = "1997.6.8"
 	election_frequency = 48
 	elections_allowed = yes
 }

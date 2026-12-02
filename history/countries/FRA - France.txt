@@ -7,8 +7,9 @@ set_convoys = 20
 
 set_politics = {
 	ruling_party = conservative
-	last_election = "1996.1.1"
-	election_frequency = 48
+	# 次の選挙：2002年5月5日 大統領選の決選投票（2002年から任期5年）
+	last_election = "1997.5.5"
+	election_frequency = 60
 	elections_allowed = yes
 }
 

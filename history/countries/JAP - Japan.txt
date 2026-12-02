@@ -7,7 +7,8 @@ set_convoys = 20
 
 set_politics = {
 	ruling_party = conservative
-	last_election = "1996.1.1"
+	# 次の選挙：2000年6月25日 衆議院総選挙
+	last_election = "1996.6.25"
 	election_frequency = 48
 	elections_allowed = yes
 }

@@ -7,8 +7,9 @@ set_convoys = 20
 
 set_politics = {
 	ruling_party = social_democrat
-	last_election = "1996.1.1"
-	election_frequency = 48
+	# 次の選挙：2002年11月3日 総選挙
+	last_election = "1997.11.3"
+	election_frequency = 60
 	elections_allowed = yes
 }
 

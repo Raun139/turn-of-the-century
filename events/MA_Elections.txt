@@ -14,6 +14,13 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
+		# 2000年アメリカ大統領選：クリントンは3選禁止で退任し、民主党の候補はゴア
+		if = {
+			limit = { original_tag = USA date < 2001.1.1 }
+			retire_character = USA_bill_clinton
+			recruit_character = USA_al_gore
+		}
+
 		set_temp_variable = { ma_best = party_popularity@conservative }
 		set_temp_variable = { ma_win = 1 }
 		set_temp_variable = { ma_pop = party_popularity@liberal }
@@ -53,6 +60,8 @@ country_event = {
 			set_temp_variable = { ma_win = 7 }
 		}
 
+		# 注意：set_politics は elections_allowed を書かないと「選挙なし」になる。選挙で勝った党は必ず elections_allowed = yes を付ける
+
 		if = {
 			# managed elections: authoritarian / islamist rulers stay in power
 			limit = { OR = { has_government = authoritarian has_government = islamist } }
@@ -60,27 +69,27 @@ country_event = {
 		}
 		else_if = {
 			limit = { check_variable = { ma_win = 1 } NOT = { has_government = conservative } }
-			set_politics = { ruling_party = conservative }
+			set_politics = { ruling_party = conservative elections_allowed = yes }
 			country_event = { id = ma_election.2 }
 		}
 		else_if = {
 			limit = { check_variable = { ma_win = 2 } NOT = { has_government = liberal } }
-			set_politics = { ruling_party = liberal }
+			set_politics = { ruling_party = liberal elections_allowed = yes }
 			country_event = { id = ma_election.2 }
 		}
 		else_if = {
 			limit = { check_variable = { ma_win = 3 } NOT = { has_government = social_democrat } }
-			set_politics = { ruling_party = social_democrat }
+			set_politics = { ruling_party = social_democrat elections_allowed = yes }
 			country_event = { id = ma_election.2 }
 		}
 		else_if = {
 			limit = { check_variable = { ma_win = 4 } NOT = { has_government = nationalist } }
-			set_politics = { ruling_party = nationalist }
+			set_politics = { ruling_party = nationalist elections_allowed = yes }
 			country_event = { id = ma_election.2 }
 		}
 		else_if = {
 			limit = { check_variable = { ma_win = 5 } NOT = { has_government = communist } }
-			set_politics = { ruling_party = communist }
+			set_politics = { ruling_party = communist elections_allowed = yes }
 			country_event = { id = ma_election.2 }
 		}
 		else_if = {
