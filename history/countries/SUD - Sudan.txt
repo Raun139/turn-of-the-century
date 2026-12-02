@@ -6,20 +6,20 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
-	ruling_party = authoritarian
+	ruling_party = islamist
 	last_election = "1996.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	conservative = 4
-	liberal = 3
-	social_democrat = 3
-	nationalist = 5
-	communist = 10
-	islamist = 0
-	authoritarian = 75
+	conservative = 10
+	liberal = 8
+	social_democrat = 0
+	nationalist = 16
+	communist = 5
+	islamist = 61
+	authoritarian = 0
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -50,3 +50,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = SUD_omar_al_bashir
+# <<< ma_leaders

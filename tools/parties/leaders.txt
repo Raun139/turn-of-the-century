@@ -1,0 +1,174 @@
+# TAG|英語名|日本語名|サブイデオロギー（政権のイデオロギーに属するもの）
+ALB|Ilir Meta|イリル・メタ|third_way
+AUS|Viktor Klima|ヴィクトル・クリマ|third_way
+BEL|Guy Verhofstadt|ギー・ヴェルホフスタット|classical_liberalism
+BUL|Ivan Kostov|イヴァン・コストフ|liberal_conservatism
+CRO|Zlatko Mateša|ズラトコ・マテシャ|national_conservatism
+CYP|Glafcos Clerides|グラフコス・クレリデス|liberal_conservatism
+CZE|Miloš Zeman|ミロシュ・ゼマン|third_way
+DEN|Poul Nyrup Rasmussen|ポール・ニューロップ・ラスムセン|third_way
+EST|Mart Laar|マルト・ラール|liberal_conservatism
+FIN|Paavo Lipponen|パーヴォ・リッポネン|third_way
+GRE|Kostas Simitis|コスタス・シミティス|third_way
+HOL|Wim Kok|ウィム・コック|third_way
+HUN|Viktor Orbán|オルバーン・ヴィクトル|national_conservatism
+ICE|Davíð Oddsson|ダーヴィッド・オッドソン|liberal_conservatism
+IRE|Bertie Ahern|バーティ・アハーン|liberal_conservatism
+LAT|Andris Šķēle|アンドリス・シュケーレ|liberal_conservatism
+LIT|Andrius Kubilius|アンドリウス・クビリウス|liberal_conservatism
+LUX|Jean-Claude Juncker|ジャン＝クロード・ユンケル|christian_democracy
+MAC|Ljubčo Georgievski|リュブチョ・ゲオルギエフスキ|national_conservatism
+MLT|Eddie Fenech Adami|エディ・フェネク・アダミ|christian_democracy
+MOL|Dumitru Braghiș|ドゥミトル・ブラギシュ|third_way
+NOR|Kjell Magne Bondevik|シェル・マグネ・ボンデヴィック|christian_democracy
+POL|Jerzy Buzek|イェジ・ブゼク|christian_democracy
+POR|António Guterres|アントニオ・グテーレス|third_way
+ROM|Emil Constantinescu|エミル・コンスタンティネスク|christian_democracy
+SLO|Mikuláš Dzurinda|ミクラーシュ・ズリンダ|christian_democracy
+SLV|Janez Drnovšek|ヤネズ・ドルノウシェク|social_liberalism
+SPR|José María Aznar|ホセ・マリア・アスナール|liberal_conservatism
+SWE|Göran Persson|ヨーラン・ペーション|third_way
+SWI|Adolf Ogi|アドルフ・オギ|classical_liberalism
+UKR|Leonid Kuchma|レオニード・クチマ|dominant_party_rule
+BLR|Alexander Lukashenko|アレクサンドル・ルカシェンコ|personalist_dictatorship
+YUG|Slobodan Milošević|スロボダン・ミロシェヴィッチ|personalist_dictatorship
+BOS|Alija Izetbegović|アリヤ・イゼトベゴヴィッチ|national_conservatism
+GEO|Eduard Shevardnadze|エドゥアルド・シェワルナゼ|dominant_party_rule
+ARM|Robert Kocharyan|ロベルト・コチャリャン|national_conservatism
+AZR|Heydar Aliyev|ヘイダル・アリエフ|dominant_party_rule
+AFG|Mohammed Omar|ムハンマド・オマル|theocracy
+ISR|Ehud Barak|エフード・バラック|third_way
+JOR|Abdullah II|アブドゥッラー2世|absolute_monarchy
+IRQ|Saddam Hussein|サッダーム・フセイン|personalist_dictatorship
+SYR|Hafez al-Assad|ハーフィズ・アル＝アサド|personalist_dictatorship
+LEB|Émile Lahoud|エミール・ラフード|dominant_party_rule
+SAU|King Fahd|ファハド国王|absolute_monarchy
+KUW|Jaber Al-Ahmad Al-Sabah|ジャービル・アル＝アフマド・アッ＝サバーハ|absolute_monarchy
+BHR|Hamad bin Isa Al Khalifa|ハマド・ビン・イーサ・アール・ハリーファ|absolute_monarchy
+QAT|Hamad bin Khalifa Al Thani|ハマド・ビン・ハリーファ・アール・サーニー|absolute_monarchy
+UAE|Zayed bin Sultan Al Nahyan|ザーイド・ビン・スルターン・アール・ナヒヤーン|absolute_monarchy
+OMA|Qaboos bin Said|カーブース・ビン・サイード|absolute_monarchy
+YEM|Ali Abdullah Saleh|アリー・アブドッラー・サーレハ|dominant_party_rule
+EGY|Hosni Mubarak|ホスニー・ムバーラク|dominant_party_rule
+LBA|Muammar Gaddafi|ムアンマル・カッザーフィー|personalist_dictatorship
+TUN|Zine El Abidine Ben Ali|ザイン・アル＝アービディーン・ベン・アリー|dominant_party_rule
+ALG|Abdelaziz Bouteflika|アブデルアジズ・ブーテフリカ|dominant_party_rule
+MOR|Abderrahmane Youssoufi|アブデルラフマン・ユースフィ|democratic_socialism
+MRT|Maaouya Ould Sid'Ahmed Taya|マーウイヤ・ウルド・シディ・アハメド・タヤ|dominant_party_rule
+SUD|Omar al-Bashir|オマル・アル＝バシール|theocracy
+CHI|Lee Teng-hui|李登輝|liberal_conservatism
+NKO|Kim Jong-il|金正日|juche
+MON|Rinchinnyamyn Amarjargal|リンチンニャミーン・アマルジャルガル|liberal_conservatism
+VIN|Lê Khả Phiêu|レー・カー・フュー|marxism_leninism
+LAO|Khamtai Siphandon|カムタイ・シーパンドン|marxism_leninism
+CAM|Hun Sen|フン・セン|dominant_party_rule
+SIA|Chuan Leekpai|チュアン・リークパイ|liberal_conservatism
+MAL|Mahathir Mohamad|マハティール・モハマド|national_conservatism
+SNG|Goh Chok Tong|ゴー・チョクトン|liberal_conservatism
+INS|Abdurrahman Wahid|アブドゥルラフマン・ワヒド|social_liberalism
+PHI|Joseph Estrada|ジョセフ・エストラーダ|right_wing_populism
+BRN|Hassanal Bolkiah|ハサナル・ボルキア|absolute_monarchy
+BRM|Than Shwe|タン・シュエ|military_junta
+BAN|Sheikh Hasina|シェイク・ハシナ|democratic_socialism
+BHU|Jigme Singye Wangchuck|ジグミ・シンゲ・ワンチュク|absolute_monarchy
+NEP|Krishna Prasad Bhattarai|クリシュナ・プラサード・バッタライ|third_way
+SRL|Chandrika Kumaratunga|チャンドリカ・クマラトゥンガ|democratic_socialism
+MLD|Maumoon Abdul Gayoom|マウムーン・アブドル・ガユーム|dominant_party_rule
+PAK|Pervez Musharraf|パルヴェーズ・ムシャラフ|military_junta
+KAZ|Nursultan Nazarbayev|ヌルスルタン・ナザルバエフ|dominant_party_rule
+KYR|Askar Akayev|アスカル・アカエフ|dominant_party_rule
+TAJ|Emomali Rahmonov|エモマリ・ラフモノフ|dominant_party_rule
+TMS|Saparmurat Niyazov|サパルムラト・ニヤゾフ|personalist_dictatorship
+UZB|Islam Karimov|イスラム・カリモフ|personalist_dictatorship
+TML|Xanana Gusmão|シャナナ・グスマン|democratic_socialism
+AST|John Howard|ジョン・ハワード|liberal_conservatism
+NZL|Helen Clark|ヘレン・クラーク|third_way
+PNG|Mekere Morauta|メケレ・モラウタ|liberal_conservatism
+FIJ|Mahendra Chaudhry|マヘンドラ・チョードリー|democratic_socialism
+SOL|Bartholomew Ulufa'alu|バーソロミュー・ウルファアル|social_liberalism
+VAN|Barak Sopé|バラク・ソペ|democratic_socialism
+SAM|Tuilaepa Sailele Malielegaoi|トゥイラエパ・サイレレ・マリエレガオイ|liberal_conservatism
+KIR|Teburoro Tito|テブロロ・ティト|liberal_conservatism
+MHL|Kessai Note|ケサイ・ノート|centrism
+FSM|Leo Falcam|レオ・ファルカム|liberal_conservatism
+PLU|Kuniwo Nakamura|クニオ・ナカムラ|liberal_conservatism
+NRU|Rene Harris|レネ・ハリス|liberal_conservatism
+TUV|Ionatana Ionatana|イオナタナ・イオナタナ|liberal_conservatism
+CAN|Jean Chrétien|ジャン・クレティエン|social_liberalism
+MEX|Ernesto Zedillo|エルネスト・セディージョ|third_way
+GUA|Alfonso Portillo|アルフォンソ・ポルティージョ|right_wing_populism
+BLZ|Said Musa|サイード・ムサ|third_way
+HON|Carlos Roberto Flores|カルロス・ロベルト・フローレス|social_liberalism
+ELS|Francisco Flores|フランシスコ・フローレス|national_conservatism
+NIC|Arnoldo Alemán|アルノルド・アレマン|classical_liberalism
+COS|Miguel Ángel Rodríguez|ミゲル・アンヘル・ロドリゲス|christian_democracy
+PAN|Mireya Moscoso|ミレヤ・モスコソ|liberal_conservatism
+CUB|Fidel Castro|フィデル・カストロ|marxism_leninism
+DOM|Leonel Fernández|レオネル・フェルナンデス|centrism
+HAI|René Préval|ルネ・プレヴァル|democratic_socialism
+JAM|P. J. Patterson|P・J・パターソン|third_way
+BAH|Hubert Ingraham|ヒューバート・イングラム|liberal_conservatism
+BRB|Owen Arthur|オーウェン・アーサー|liberal_conservatism
+TRI|Basdeo Panday|バスデオ・パンデイ|third_way
+ATG|Lester Bird|レスター・バード|third_way
+DMA|Edison James|エディソン・ジェームズ|liberal_conservatism
+GRD|Keith Mitchell|キース・ミッチェル|liberal_conservatism
+LCA|Kenny Anthony|ケニー・アンソニー|third_way
+VCT|James Fitz-Allen Mitchell|ジェームズ・ミッチェル|liberal_conservatism
+GYA|Bharrat Jagdeo|バラト・ジャグデオ|democratic_socialism
+SUR|Jules Wijdenbosch|ジュール・ワイデンボス|right_wing_populism
+COL|Andrés Pastrana|アンドレス・パストラーナ|liberal_conservatism
+VEN|Hugo Chávez|ウゴ・チャベス|democratic_socialism
+ECU|Jamil Mahuad|ジャミル・マワド|christian_democracy
+PRU|Alberto Fujimori|アルベルト・フジモリ|personalist_dictatorship
+BOL|Hugo Banzer|ウゴ・バンセル|national_conservatism
+BRA|Fernando Henrique Cardoso|フェルナンド・エンリケ・カルドーゾ|liberal_conservatism
+PAR|Luis Ángel González Macchi|ルイス・アンヘル・ゴンサレス・マッキ|liberal_conservatism
+URG|Julio María Sanguinetti|フリオ・マリア・サンギネッティ|classical_liberalism
+ARG|Fernando de la Rúa|フェルナンド・デ・ラ・ルア|social_liberalism
+CHL|Eduardo Frei Ruiz-Tagle|エドゥアルド・フレイ・ルイス＝タグレ|third_way
+SAF|Thabo Mbeki|ターボ・ムベキ|third_way
+SWZ|Mswati III|ムスワティ3世|absolute_monarchy
+BOT|Festus Mogae|フェスタス・モハエ|liberal_conservatism
+NMB|Sam Nujoma|サム・ヌジョマ|democratic_socialism
+ZIM|Robert Mugabe|ロバート・ムガベ|dominant_party_rule
+ZAM|Frederick Chiluba|フレデリック・チルバ|classical_liberalism
+MLW|Bakili Muluzi|バキリ・ムルジ|centrism
+MZB|Joaquim Chissano|ジョアキン・シサノ|democratic_socialism
+MAD|Didier Ratsiraka|ディディエ・ラツィラカ|democratic_socialism
+TZN|Benjamin Mkapa|ベンジャミン・ムカパ|democratic_socialism
+KEN|Daniel arap Moi|ダニエル・アラップ・モイ|national_conservatism
+UGA|Yoweri Museveni|ヨウェリ・ムセベニ|dominant_party_rule
+RWA|Pasteur Bizimungu|パストゥール・ビジムング|dominant_party_rule
+BRD|Pierre Buyoya|ピエール・ブヨヤ|military_junta
+COG|Laurent-Désiré Kabila|ローラン＝デジレ・カビラ|personalist_dictatorship
+RCG|Denis Sassou Nguesso|ドニ・サスヌゲソ|dominant_party_rule
+GAB|Omar Bongo|オマール・ボンゴ|dominant_party_rule
+EQG|Teodoro Obiang Nguema Mbasogo|テオドロ・オビアン・ンゲマ・ンバソゴ|personalist_dictatorship
+CMR|Paul Biya|ポール・ビヤ|dominant_party_rule
+CAR|Ange-Félix Patassé|アンジュ＝フェリクス・パタセ|democratic_socialism
+CHA|Idriss Déby|イドリス・デビ|dominant_party_rule
+NGA|Olusegun Obasanjo|オルシェグン・オバサンジョ|liberal_conservatism
+NGR|Mamadou Tandja|ママドゥ・タンジャ|liberal_conservatism
+MLI|Alpha Oumar Konaré|アルファ・ウマル・コナレ|third_way
+VOL|Blaise Compaoré|ブレーズ・コンパオレ|dominant_party_rule
+SEN|Abdou Diouf|アブドゥ・ディウフ|third_way
+GAM|Yahya Jammeh|ヤヒヤ・ジャメ|personalist_dictatorship
+GNB|Malam Bacai Sanhá|マラン・バカイ・サニャ|democratic_socialism
+GNA|Lansana Conté|ランサナ・コンテ|military_junta
+SIE|Ahmad Tejan Kabbah|アフマド・テジャン・カバー|social_liberalism
+LIB|Charles Taylor|チャールズ・テイラー|personalist_dictatorship
+IVO|Robert Guéï|ロベール・ゲイ|military_junta
+GHA|Jerry Rawlings|ジェリー・ローリングス|democratic_socialism
+TOG|Gnassingbé Eyadéma|ニャシンベ・エヤデマ|personalist_dictatorship
+DAH|Mathieu Kérékou|マチュー・ケレク|democratic_socialism
+CBV|Carlos Veiga|カルロス・ヴェイガ|liberal_conservatism
+STP|Guilherme Posser da Costa|ギリェルメ・ポッセル・ダ・コスタ|third_way
+ETH|Meles Zenawi|メレス・ゼナウィ|dominant_party_rule
+ERI|Isaias Afwerki|イサイアス・アフェウェルキ|personalist_dictatorship
+DJI|Ismaïl Omar Guelleh|イスマイル・オマル・ゲレ|dominant_party_rule
+SOM|Hussein Farrah Aidid|フセイン・ファラ・アイディード|personalist_dictatorship
+COM|Azali Assoumani|アザリ・アスマニ|military_junta
+MRS|Navin Ramgoolam|ナヴィン・ラングーラム|third_way
+SEY|France-Albert René|フランス＝アルベール・ルネ|democratic_socialism
+ANG|José Eduardo dos Santos|ジョゼ・エドゥアルド・ドス・サントス|dominant_party_rule

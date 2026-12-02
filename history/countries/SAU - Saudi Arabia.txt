@@ -13,13 +13,13 @@ set_politics = {
 }
 
 set_popularities = {
-	conservative = 4
+	conservative = 0
 	liberal = 3
-	social_democrat = 3
-	nationalist = 5
-	communist = 10
-	islamist = 0
-	authoritarian = 75
+	social_democrat = 0
+	nationalist = 0
+	communist = 0
+	islamist = 12
+	authoritarian = 85
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -50,3 +50,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = SAU_king_fahd
+# <<< ma_leaders

@@ -1,5 +1,5 @@
 # Millennium Age: 主要国の2000年1月時点の指導者（国家元首または政府首班）。
-# 肖像画：gfx/leaders/<TAG>/Portrait_<キャラクター名>.dds（156×210、DDS DXT1）。PAL・ART・LES はバニラの汎用肖像画を使う（ユーザー決定）。recruit_character は history/countries の各国ファイルの ma_leaders ブロックで行う。
+# 肖像画：gfx/leaders/<TAG>/Portrait_<キャラクター名>.dds（156×210、DDS DXT1）。recruit_character は history/countries の各国ファイルの ma_leaders ブロックで行う。
 characters = {
 	USA_bill_clinton = {
 		name = USA_bill_clinton
@@ -161,7 +161,7 @@ characters = {
 		name = PAL_yasser_arafat
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Asia/Portrait_Asia_Generic_3.dds"
+				large = "gfx/leaders/PAL/Portrait_PAL_yasser_arafat.dds"
 			}
 		}
 		country_leader = {
@@ -174,7 +174,7 @@ characters = {
 		name = ART_arkadi_ghukasyan
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Europe/Portrait_Europe_Generic_3.dds"
+				large = "gfx/leaders/ART/Portrait_ART_arkadi_ghukasyan.dds"
 			}
 		}
 		country_leader = {
@@ -187,7 +187,7 @@ characters = {
 		name = LES_pakalitha_mosisili
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Africa/Portrait_Africa_Generic_2.dds"
+				large = "gfx/leaders/LES/Portrait_LES_pakalitha_mosisili.dds"
 			}
 		}
 		country_leader = {

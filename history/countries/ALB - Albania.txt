@@ -6,20 +6,21 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
-	ruling_party = conservative
-	last_election = "1996.1.1"
+	# 次の選挙：2001年6月24日
+	ruling_party = social_democrat
+	last_election = "1997.6.24"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	conservative = 35
-	liberal = 20
-	social_democrat = 15
-	nationalist = 5
-	communist = 10
+	conservative = 37
+	liberal = 5
+	social_democrat = 42
+	nationalist = 4
+	communist = 3
 	islamist = 0
-	authoritarian = 15
+	authoritarian = 9
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -50,3 +51,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = ALB_ilir_meta
+# <<< ma_leaders

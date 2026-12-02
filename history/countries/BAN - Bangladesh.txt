@@ -6,20 +6,21 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
-	ruling_party = conservative
-	last_election = "1996.1.1"
-	election_frequency = 48
+	# 次の選挙：2001年10月1日
+	ruling_party = social_democrat
+	last_election = "1996.10.1"
+	election_frequency = 60
 	elections_allowed = yes
 }
 
 set_popularities = {
-	conservative = 35
-	liberal = 20
-	social_democrat = 15
-	nationalist = 5
-	communist = 10
-	islamist = 0
-	authoritarian = 15
+	conservative = 38
+	liberal = 0
+	social_democrat = 38
+	nationalist = 0
+	communist = 2
+	islamist = 9
+	authoritarian = 13
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -50,3 +51,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = BAN_sheikh_hasina
+# <<< ma_leaders

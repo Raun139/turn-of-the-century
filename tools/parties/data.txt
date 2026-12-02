@@ -1,0 +1,184 @@
+# TAG|政権|選挙(y/n)|次の選挙|任期(月)|保守,自由,社民,ナショナリズム,共産,イスラム,権威|政党名
+# 政党名: 記号=日本語|英語 。略称と正式名が違うときは 略称~正式名
+# 記号: c=conservative l=liberal s=social_democrat n=nationalist k=communist i=islamist a=authoritarian
+# ---------- ヨーロッパ ----------
+ALB|s|y|2001.6.24|48|37,5,42,4,3,0,9|c=民主党|Democratic Party;l=民主同盟|Democratic Alliance;s=社会党|Socialist Party;n=バリ・コンバタル|Balli Kombëtar;k=共産党|Communist Party
+AUS|s|y|2002.11.24|48|27,4,40,27,1,0,1|c=国民党~オーストリア国民党|ÖVP~Austrian People's Party;l=自由フォーラム|Liberal Forum;s=社会民主党~オーストリア社会民主党|SPÖ~Social Democratic Party of Austria;n=自由党~オーストリア自由党|FPÖ~Freedom Party of Austria;k=共産党|KPÖ~Communist Party of Austria
+BEL|l|y|2003.5.18|48|22,24,29,11,1,0,0|c=キリスト教民主党|CVP/PSC~Christian Democrats;l=自由党|VLD/PRL~Liberals;s=社会党|SP/PS~Socialists;n=フラームス・ブロック|Vlaams Blok;k=労働党|Workers' Party
+BUL|c|y|2001.6.17|48|52,8,22,3,2,0,5|c=民主勢力同盟|UDF~Union of Democratic Forces;l=権利と自由のための運動|MRF~Movement for Rights and Freedoms;s=ブルガリア社会党|BSP~Bulgarian Socialist Party;n=VMRO|VMRO-BND;k=共産党|Communist Party of Bulgaria
+CRO|c|y|2000.1.3|48|27,25,30,5,1,0,2|c=HDZ~クロアチア民主同盟|HDZ~Croatian Democratic Union;l=HSLS~クロアチア社会自由党|HSLS~Croatian Social Liberal Party;s=社会民主党|SDP~Social Democratic Party of Croatia;n=権利党~クロアチア権利党|HSP~Croatian Party of Rights;k=社会主義労働者党|Socialist Labour Party
+CYP|c|y|2003.2.16|60|34,16,8,3,33,0,6|c=民主結集|DISY~Democratic Rally;l=民主党|DIKO~Democratic Party;s=EDEK|EDEK~Movement for Social Democracy;n=新地平線|New Horizons;k=AKEL~勤労人民進歩党|AKEL~Progressive Party of Working People
+CZE|s|y|2002.6.15|48|37,9,32,4,11,0,7|c=市民民主党|ODS~Civic Democratic Party;l=自由同盟|US~Freedom Union;s=社会民主党~チェコ社会民主党|ČSSD~Czech Social Democratic Party;n=共和党|SPR-RSČ~Republicans;k=共産党~ボヘミア・モラヴィア共産党|KSČM~Communist Party of Bohemia and Moravia
+DEN|s|y|2001.11.20|48|9,28,36,9,11,0,0|c=保守人民党|Conservative People's Party;l=ヴェンスタ|Venstre;s=社会民主党|Social Democrats;n=デンマーク国民党|Danish People's Party;k=社会主義人民党|Socialist People's Party
+EST|c|y|2003.3.2|48|24,16,30,3,2,0,5|c=祖国連合|Pro Patria Union;l=改革党|Reform Party;s=中央党|Centre Party;n=エストニア国民独立党|ERSP;k=左翼党|Left Party
+FIN|s|y|2003.3.16|48|21,27,30,2,11,0,0|c=国民連合党|National Coalition Party;l=中央党|Centre Party;s=社会民主党|SDP~Social Democratic Party of Finland;n=真のフィン人|True Finns;k=左翼同盟|Left Alliance
+GRE|s|y|2000.4.9|48|42,3,44,2,8,0,1|c=新民主主義党|ND~New Democracy;l=DIKKI|DIKKI~Democratic Social Movement;s=PASOK~全ギリシャ社会主義運動|PASOK~Panhellenic Socialist Movement;n=政治の春|Political Spring;k=ギリシャ共産党|KKE~Communist Party of Greece
+HOL|s|y|2002.5.15|48|18,28,36,3,5,0,0|c=キリスト教民主アピール|CDA~Christian Democratic Appeal;l=自由民主国民党|VVD~People's Party for Freedom and Democracy;s=労働党|PvdA~Labour Party;n=中央民主党|Centre Democrats;k=社会党|SP~Socialist Party
+HUN|c|y|2002.4.7|48|40,8,37,6,4,0,5|c=フィデス|Fidesz;l=自由民主同盟|SZDSZ~Alliance of Free Democrats;s=社会党~ハンガリー社会党|MSZP~Hungarian Socialist Party;n=ハンガリー正義と生命党|MIÉP~Hungarian Justice and Life Party;k=労働者党|Workers' Party
+ICE|c|y|2003.5.10|48|41,18,27,0,9,0,5|c=独立党|Independence Party;l=進歩党|Progressive Party;s=社会民主同盟|Social Democratic Alliance;k=左派緑運動|Left-Green Movement
+IRE|c|y|2002.5.17|60|39,28,12,3,1,0,0|c=フィアナ・フォイル|Fianna Fáil;l=フィネ・ゲール|Fine Gael;s=労働党|Labour Party;n=シン・フェイン|Sinn Féin;k=労働者党|Workers' Party
+LAT|c|y|2002.10.5|48|21,18,13,15,14,0,5|c=人民党|People's Party;l=ラトビアの道|Latvia's Way;s=社会民主労働者党|Social Democratic Workers' Party;n=祖国と自由|For Fatherland and Freedom/LNNK;k=人権党|For Human Rights in United Latvia
+LIT|c|y|2000.10.8|48|22,33,30,5,2,0,8|c=祖国同盟|Homeland Union;l=自由同盟|Liberal Union;s=民主労働党|LDDP~Democratic Labour Party;n=青年リトアニア|Young Lithuania;k=社会主義党|Socialist Party
+LUX|c|y|2004.6.13|60|30,22,31,11,3,0,0|c=キリスト教社会人民党|CSV~Christian Social People's Party;l=民主党|DP~Democratic Party;s=社会労働者党|LSAP~Socialist Workers' Party;n=ADR|ADR~Alternative Democratic Reform Party;k=左翼|The Left
+MAC|c|y|2002.9.15|48|28,7,25,0,0,0,5|c=VMRO-DPMNE|VMRO-DPMNE;l=自由民主党|Liberal Democratic Party;s=マケドニア社会民主同盟|SDSM~Social Democratic Union of Macedonia;n=アルバニア人民主党|DPA~Democratic Party of Albanians
+MLT|c|y|2003.4.12|60|52,1,47,0,0,0,0|c=国民党|Nationalist Party;l=民主代替|Democratic Alternative;s=労働党|Labour Party
+MOL|s|y|2001.2.25|48|15,10,20,8,40,0,7|c=民主会議|Democratic Convention;l=民主・繁栄のモルドバ|For a Democratic and Prosperous Moldova;s=民主党|Democratic Party;n=キリスト教民主人民党|Christian Democratic People's Party;k=共産党~モルドバ共和国共産党|PCRM~Party of Communists
+NOR|c|y|2001.9.10|48|28,12,40,15,6,0,0|c=保守党・キリスト教民主党|Conservatives & Christian Democrats;l=中央党|Centre Party;s=労働党|Labour Party;n=進歩党|Progress Party;k=社会主義左翼党|Socialist Left Party
+POL|c|y|2001.9.23|48|33,13,38,6,1,0,9|c=連帯選挙行動|AWS~Solidarity Electoral Action;l=自由同盟|UW~Freedom Union;s=民主左翼同盟|SLD~Democratic Left Alliance;n=ポーランド家族同盟|League of Polish Families;k=共産党|Communists;a=農民党|PSL~Polish People's Party
+POR|s|y|2002.3.17|48|32,1,44,8,11,0,0|c=社会民主党|PSD~Social Democratic Party;l=自由党|Liberals;s=社会党|PS~Socialist Party;n=民衆党|CDS-PP~People's Party;k=民主統一連合|CDU~Unitary Democratic Coalition
+ROM|c|y|2000.11.26|48|20,15,35,15,1,0,7|c=民主会議|CDR~Democratic Convention;l=国民自由党|PNL~National Liberal Party;s=社会民主主義党|PDSR~Party of Social Democracy;n=大ルーマニア党|PRM~Greater Romania Party;k=社会主義労働者党|Socialist Party of Labour;a=ハンガリー人民主同盟|UDMR~Democratic Union of Hungarians
+SLO|c|y|2002.9.21|48|35,8,15,33,3,0,6|c=スロバキア民主連合|SDK~Slovak Democratic Coalition;l=市民理解党|SOP~Party of Civic Understanding;s=民主左翼党|SDĽ~Party of the Democratic Left;n=民主スロバキア運動|HZDS~Movement for a Democratic Slovakia;k=共産党|Communist Party of Slovakia
+SLV|l|y|2000.10.15|48|32,36,12,4,1,0,5|c=スロベニア人民党|SLS+SKD~Slovenian People's Party;l=自由民主党|LDS~Liberal Democracy of Slovenia;s=統一社会民主主義者|ZLSD~United List of Social Democrats;n=国民党|SNS~Slovenian National Party;a=年金者党|DeSUS~Pensioners' Party
+SPR|c|y|2000.3.12|48|44,5,34,2,6,0,0|c=国民党|PP~People's Party;l=集中と統一|CiU~Convergence and Union;s=社会労働党|PSOE~Spanish Socialist Workers' Party;n=エリ・バタスナ|Herri Batasuna;k=統一左翼|IU~United Left
+SWE|s|y|2002.9.15|48|35,10,41,0,12,0,0|c=穏健党|Moderate Party;l=自由党|Liberal People's Party;s=社会民主労働党|Social Democrats;k=左翼党|Left Party
+SWI|l|y|2003.10.19|48|16,21,27,23,1,0,0|c=キリスト教民主人民党|CVP~Christian Democratic People's Party;l=自由民主党|FDP~Free Democratic Party;s=社会民主党|SP~Social Democratic Party;n=国民党~スイス国民党|SVP~Swiss People's Party;k=労働党|Swiss Party of Labour
+UKR|a|y|2002.3.31|48|12,8,13,4,25,0,30|c=人民運動|Rukh~People's Movement of Ukraine;l=祖国|Fatherland;s=社会党|Socialist Party of Ukraine;n=ウクライナ国民会議|Ukrainian National Assembly;k=共産党~ウクライナ共産党|CPU~Communist Party of Ukraine;a=大統領派|Pro-Kuchma bloc
+BLR|a|n|-|-|0,7,5,8,10,0,70|l=統一市民党|United Civic Party;s=社会民主党|Social Democratic Party;n=ベラルーシ人民戦線|BPF~Belarusian Popular Front;k=共産主義者党|Party of Communists;a=大統領派|Pro-Lukashenko
+YUG|a|y|2000.9.24|48|35,8,5,15,1,0,30|c=セルビア民主野党|DOS~Democratic Opposition of Serbia;l=セルビア再生運動|SPO~Serbian Renewal Movement;s=社会主義者民主党|DPS~Democratic Party of Socialists;n=セルビア急進党|SRS~Serbian Radical Party;k=ユーゴスラビア左翼|JUL~Yugoslav Left;a=セルビア社会党|SPS~Socialist Party of Serbia
+BOS|c|y|2002.10.5|48|30,7,18,20,1,0,15|c=民主行動党|SDA~Party of Democratic Action;l=独立社会民主同盟|SNSD~Alliance of Independent Social Democrats;s=社会民主党|SDP~Social Democratic Party of BiH;n=セルビア民主党|SDS~Serb Democratic Party;a=クロアチア民主同盟|HDZ BiH~Croatian Democratic Union of BiH
+GEO|a|y|2000.4.9|60|25,7,7,0,5,0,45|c=復興連合|Union of Democratic Revival;l=産業がジョージアを救う|Industry Will Save Georgia;s=労働党|Labour Party;k=共産党|Communist Party;a=市民連合|CUG~Citizens' Union of Georgia
+ARM|c|y|2003.2.19|60|42,5,3,8,12,0,0|c=統一ブロック|Unity bloc (Republican Party);l=法治国家党|Orinats Yerkir;s=社会民主党|Social Democratic Hunchakian Party;n=アルメニア革命連盟|ARF~Armenian Revolutionary Federation;k=共産党|Communist Party of Armenia
+AZR|a|y|2000.11.5|60|8,10,0,5,4,3,70|c=人民戦線|Popular Front;l=ミュサヴァト|Musavat;n=国民独立党|National Independence Party;k=共産党|Communist Party;i=イスラム党|Islamic Party;a=新アゼルバイジャン党|New Azerbaijan Party
+# ---------- 中東・北アフリカ ----------
+AFG|i|n|-|-|3,0,0,2,2,75,18|c=国王派|Royalists;n=民族主義者|Nationalists;k=人民民主党|PDPA remnants;i=ターリバーン|Taliban;a=北部同盟~アフガニスタン救国統一イスラム戦線|Northern Alliance~United Islamic Front
+ISR|s|y|2001.2.6|48|28,12,27,15,3,4,0|c=リクード|Likud;l=メレツ|Meretz;s=ひとつのイスラエル|One Israel (Labor);n=シャス|Shas;k=ハダシュ|Hadash;i=アラブ統一リスト|United Arab List
+JOR|a|n|-|-|2,5,0,5,3,15,70|l=国民憲法党|National Constitutional Party;n=バアス党|Arab Ba'ath Party;k=共産党|Communist Party;i=イスラム行動戦線|Islamic Action Front;a=国王派|Royalist independents
+IRQ|a|n|-|-|0,4,0,8,3,10,75|l=イラク国民会議|INC~Iraqi National Congress;n=クルディスタン民主党|KDP~Kurdistan Democratic Party;k=イラク共産党|Iraqi Communist Party;i=イスラム革命最高評議会|SCIRI;a=バアス党|Ba'ath Party
+SYR|a|n|-|-|0,5,0,5,5,10,75|l=民主派|Democrats;n=シリア社会民族党|SSNP~Syrian Social Nationalist Party;k=シリア共産党|Syrian Communist Party;i=ムスリム同胞団|Muslim Brotherhood;a=バアス党|Ba'ath Party
+LEB|a|y|2000.8.27|48|25,0,8,7,2,15,40|c=未来潮流|Future Movement;s=進歩社会党|PSP~Progressive Socialist Party;n=レバノン軍団|Lebanese Forces;k=レバノン共産党|Lebanese Communist Party;i=ヒズボラ|Hezbollah;a=親シリア派|Pro-Syrian bloc
+SAU|a|n|-|-|0,3,0,0,0,12,85|l=改革派|Reformists;i=イスラム主義反対派|Islamist opposition;a=サウード家|House of Saud
+KUW|a|n|-|-|0,8,0,0,0,15,70|l=民主フォーラム|Kuwait Democratic Forum;i=イスラム憲法運動|Islamic Constitutional Movement;a=首長家支持派|Pro-government
+BHR|a|n|-|-|0,3,0,0,0,12,85|l=改革派|Reformists;i=シーア派反対派|Shia opposition;a=ハリーファ家|House of Khalifa
+QAT|a|n|-|-|0,5,0,0,0,5,90|a=サーニー家|House of Thani
+UAE|a|n|-|-|0,5,0,0,0,5,90|a=首長連合|Federal Supreme Council
+OMA|a|n|-|-|0,5,0,0,0,5,90|a=スルタン政府|Sultanate
+YEM|a|y|2003.4.27|60|0,5,10,3,0,25,55|l=ナセル派|Nasserists;s=イエメン社会党|Yemeni Socialist Party;n=バアス党|Ba'ath Party;i=イスラー|Islah;a=国民全体会議|General People's Congress
+EGY|a|y|2000.10.18|60|0,8,3,2,0,15,70|l=新ワフド党|New Wafd Party;s=タガンムウ|Tagammu;n=ナセル派|Nasserist Party;i=ムスリム同胞団|Muslim Brotherhood;a=国民民主党|NDP~National Democratic Party
+LBA|a|n|-|-|3,0,0,0,0,8,85|c=王党派|Royalists;i=リビア・イスラム戦闘集団|Libyan Islamic Fighting Group;a=革命委員会|Revolutionary Committees
+TUN|a|y|2004.10.24|60|0,2,4,0,1,8,85|l=自由社会党|Liberal Social Party;s=社会民主主義者運動|MDS~Movement of Socialist Democrats;k=共産労働者党|Communist Workers' Party;i=ナフダ|Ennahda;a=立憲民主連合|RCD~Constitutional Democratic Rally
+ALG|a|y|2002.5.30|60|0,5,7,2,3,20,55|l=文化と民主主義のための連合|RCD~Rally for Culture and Democracy;s=社会主義勢力戦線|FFS~Socialist Forces Front;n=民族解放戦線|FLN~National Liberation Front;k=労働者党|Workers' Party;i=平和のための社会運動|MSP~Movement of Society for Peace;a=国民民主連合|RND~National Rally for Democracy
+MOR|s|y|2002.9.27|60|0,12,25,15,4,10,20|l=国民独立連合|RNI~National Rally of Independents;s=人民勢力社会主義同盟|USFP~Socialist Union of Popular Forces;n=イスティクラール党|Istiqlal Party;k=進歩社会主義党|PPS~Party of Progress and Socialism;i=公正発展党|PJD~Justice and Development Party;a=王宮派|Palace parties
+MRT|a|y|2001.10.19|60|0,10,0,0,0,5,75|l=民主勢力連合|UFD~Union of Democratic Forces;i=イスラム主義者|Islamists;a=共和社会民主党|PRDS~Republican Social Democratic Party
+SUD|i|n|-|-|10,8,0,15,5,60,0|c=ウンマ党|Umma Party;l=民主統一党|DUP~Democratic Unionist Party;n=スーダン人民解放運動|SPLM~Sudan People's Liberation Movement;k=スーダン共産党|Sudanese Communist Party;i=国民会議|NCP~National Congress Party
+PAL|a|n|-|-|4,3,5,10,8,20,50|c=独立系|Independents;l=第三の道|Third Way;s=人民党|Palestinian People's Party;n=パレスチナ解放民主戦線|DFLP;k=パレスチナ解放人民戦線|PFLP~Popular Front for the Liberation of Palestine;i=ハマス|Hamas;a=ファタハ|Fatah
+# ---------- アジア・太平洋 ----------
+CHI|c|y|2000.3.18|48|33,37,2,25,0,0,3|c=国民党~中国国民党|KMT~Kuomintang;l=民主進歩党|DPP~Democratic Progressive Party;s=新党|New Party;n=親民党|People First Party;a=軍部|Military
+NKO|k|n|-|-|0,0,0,0,95,0,5|k=朝鮮労働党|Workers' Party of Korea;a=軍部|Korean People's Army
+MON|c|y|2000.7.2|48|30,8,50,0,2,0,10|c=民主同盟|Democratic Union;l=市民の意志党|Civil Will Party;s=人民革命党~モンゴル人民革命党|MPRP~Mongolian People's Revolutionary Party;k=共産党|Communist Party
+VIN|k|n|-|-|0,0,0,0,90,0,10|k=ベトナム共産党|Communist Party of Vietnam;a=軍部|Military
+LAO|k|n|-|-|0,0,0,0,90,0,10|k=ラオス人民革命党|Lao People's Revolutionary Party;a=軍部|Military
+CAM|a|y|2003.7.27|60|32,14,0,3,0,0,41|c=フンシンペック|FUNCINPEC;l=サム・ランシー党|Sam Rainsy Party;n=民族主義者|Nationalists;a=人民党~カンボジア人民党|CPP~Cambodian People's Party
+SIA|c|y|2001.1.6|48|30,32,12,6,0,0,8|c=民主党|Democrat Party;l=タイ愛国党|Thai Rak Thai;s=新希望党|New Aspiration Party;n=国家開発党|Chart Pattana;a=タイ国民党|Chart Thai
+MAL|c|y|2004.3.21|60|56,11,12,0,0,15,6|c=国民戦線|BN~Barisan Nasional;l=国民公正党|Keadilan~National Justice Party;s=民主行動党|DAP~Democratic Action Party;i=汎マレーシア・イスラム党|PAS~Pan-Malaysian Islamic Party
+SNG|c|y|2001.11.3|60|65,12,15,0,0,0,8|c=人民行動党|PAP~People's Action Party;l=シンガポール民主党|SDP~Singapore Democratic Party;s=労働者党|Workers' Party
+INS|l|y|2004.4.5|60|7,13,34,2,0,18,22|c=国民信託党|PAN~National Mandate Party;l=民族覚醒党|PKB~National Awakening Party;s=闘争民主党|PDI-P~Indonesian Democratic Party of Struggle;n=国民主義者|Nationalists;i=開発統一党|PPP~United Development Party;a=ゴルカル|Golkar
+PHI|n|y|2004.5.10|72|33,10,3,38,5,4,7|c=ラカス|Lakas-NUCD;l=自由党|Liberal Party;s=アクバヤン|Akbayan;n=LAMMP~愛国フィリピン大衆の闘い|LAMMP~Struggle of Nationalist Filipino Masses;k=フィリピン共産党|Communist Party of the Philippines;i=モロ・イスラム解放戦線|MILF~Moro Islamic Liberation Front;a=軍部|Military
+BRN|a|n|-|-|0,5,0,0,0,5,90|l=国民民主党|National Development Party;a=国王政府|Royal Government
+BRM|a|n|-|-|0,35,0,3,2,0,60|l=国民民主連盟|NLD~National League for Democracy;n=少数民族勢力|Ethnic armed groups;k=ビルマ共産党|Communist Party of Burma;a=国家平和発展評議会|SPDC~State Peace and Development Council
+BAN|s|y|2001.10.1|60|38,0,38,0,2,9,13|c=民族主義党~バングラデシュ民族主義党|BNP~Bangladesh Nationalist Party;s=アワミ連盟|Awami League;k=共産党|Communist Party of Bangladesh;i=イスラム協会|Jamaat-e-Islami;a=国民党|Jatiya Party
+BHU|a|n|-|-|0,5,0,5,5,0,85|l=民主派|Democrats;n=ネパール系勢力|Lhotshampa groups;k=共産党|Communist Party;a=国王政府|Royal Government
+NEP|s|y|2004.5.3|60|10,2,37,3,31,0,17|c=国民民主党|RPP~Rastriya Prajatantra Party;l=サドバワナ党|Sadbhavana Party;s=ネパール会議派|Nepali Congress;n=国民主義者|Nationalists;k=統一共産党|CPN (UML);a=国王派|Royalists
+SRL|s|y|2000.10.10|48|40,4,45,2,6,0,3|c=統一国民党|UNP~United National Party;l=タミル統一解放戦線|TULF~Tamil United Liberation Front;s=人民連合|People's Alliance (SLFP);n=シンハラ・ウルミヤ|Sihala Urumaya;k=人民解放戦線|JVP~People's Liberation Front
+MLD|a|n|-|-|0,10,0,0,0,5,85|l=民主党|MDP~Maldivian Democratic Party;i=イスラム主義者|Islamists;a=大統領派|Pro-Gayoom
+PAK|a|n|-|-|18,0,18,3,0,6,55|c=ムスリム連盟~パキスタン・ムスリム連盟(N)|PML-N~Pakistan Muslim League (N);s=人民党~パキスタン人民党|PPP~Pakistan People's Party;n=統一民族運動|MQM~Muttahida Qaumi Movement;i=イスラム協会|Jamaat-e-Islami;a=軍政|Military government
+KAZ|a|n|-|-|5,5,5,3,7,0,75|c=市民党|Civic Party;l=民主選択|Democratic Choice;s=社会民主党|Social Democratic Party;n=アザト|Azat;k=共産党|Communist Party of Kazakhstan;a=祖国党|Otan
+KYR|a|y|2000.10.29|60|5,10,10,5,15,0,55|c=アタ・メケン|Ata-Meken;l=アル・ナミス|Ar-Namys;s=社会民主党|Social Democratic Party;n=民族主義者|Nationalists;k=共産党|Party of Communists;a=大統領派|Pro-Akayev
+TAJ|a|n|-|-|0,0,0,0,10,20,70|k=共産党|Communist Party of Tajikistan;i=イスラム復興党|IRPT~Islamic Renaissance Party;a=人民民主党|PDPT~People's Democratic Party
+TMS|a|n|-|-|0,0,0,0,0,5,95|i=イスラム主義者|Islamists;a=民主党~トルクメニスタン民主党|Democratic Party of Turkmenistan
+UZB|a|n|-|-|0,0,5,2,0,8,85|s=社会民主党|Adolat;n=エルク|Erk;i=ウズベキスタン・イスラム運動|IMU~Islamic Movement of Uzbekistan;a=人民民主党|PDPU~People's Democratic Party
+TML|s|y|2001.8.30|60|9,8,57,8,0,0,5|c=民主党|PD~Democratic Party;l=社会民主党|PSD~Social Democratic Party;s=フレティリン|Fretilin;n=ティモール社会民主協会|ASDT;a=ティモール民主同盟|UDT
+AST|c|y|2001.11.10|36|42,8,40,8,1,0,1|c=自由党・国民党連合|Liberal–National Coalition;l=オーストラリア民主党|Australian Democrats;s=労働党|ALP~Australian Labor Party;n=ワン・ネーション|One Nation;k=共産党|Communist Party
+NZL|s|y|2002.7.27|36|30,7,44,4,8,0,0|c=国民党|National Party;l=ACT|ACT New Zealand;s=労働党|Labour Party;n=ニュージーランド・ファースト|New Zealand First;k=連合|The Alliance
+PNG|c|y|2002.6.15|60|35,25,25,10,0,0,5|c=人民民主運動|People's Democratic Movement;l=人民進歩党|People's Progress Party;s=パング党|Pangu Pati;n=国民同盟|National Alliance
+FIJ|s|y|2004.5.8|60|20,14,33,20,0,0,5|c=SVT~フィジー政治党|SVT~Fijian Political Party;l=国民連合党|National Federation Party;s=労働党|Fiji Labour Party;n=タウケイ運動|Taukei Movement;a=軍部|Military
+SOL|l|y|2001.12.5|48|30,35,15,10,0,0,10|c=人民同盟党|People's Alliance Party;l=変革のための同盟|Solomon Islands Alliance for Change;s=労働党|Labour Party;n=マライタ鷲軍|Malaita Eagle Force;a=独立系|Independents
+VAN|s|y|2002.5.2|48|30,15,33,15,0,0,7|c=穏健党連合|Union of Moderate Parties;l=メラネシア進歩党|Melanesian Progressive Party;s=ヴァヌアアク党|Vanua'aku Pati;n=国民統一党|National United Party
+SAM|c|y|2001.3.2|60|55,25,10,0,0,0,10|c=人権擁護党|HRPP~Human Rights Protection Party;l=国民民主党|SNDP~Samoan National Development Party;s=統一党|Samoa United Party
+KIR|c|y|2002.11.29|36|55,0,40,0,0,0,5|c=マネアバン・テ・マウリ|Maneaban Te Mauri;s=ボウトカアン・テ・コアウア|Boutokaan Te Koaua
+MHL|l|y|2003.11.17|48|40,55,0,0,0,0,5|c=カブア党|Kabua Party;l=統一民主党|United Democratic Party
+FSM|c|y|2003.3.4|48|60,40,0,0,0,0,0|c=無所属（政府派）|Independents (government);l=無所属（野党）|Independents (opposition)
+PLU|c|y|2000.11.7|48|55,45,0,0,0,0,0|c=無所属（政府派）|Independents (government);l=無所属（野党）|Independents (opposition)
+NRU|c|y|2000.4.8|36|55,45,0,0,0,0,0|c=無所属（政府派）|Independents (government);l=無所属（野党）|Independents (opposition)
+TUV|c|y|2002.7.25|48|55,45,0,0,0,0,0|c=無所属（政府派）|Independents (government);l=無所属（野党）|Independents (opposition)
+# ---------- アメリカ大陸 ----------
+CAN|l|y|2000.11.27|48|37,41,9,11,1,0,1|c=改革党|Reform Party;l=自由党|Liberal Party;s=新民主党|NDP~New Democratic Party;n=ケベック連合|Bloc Québécois;k=共産党|Communist Party of Canada
+MEX|s|y|2000.7.2|72|43,17,37,0,1,0,2|c=国民行動党|PAN~National Action Party;l=民主革命党|PRD~Party of the Democratic Revolution;s=制度的革命党|PRI~Institutional Revolutionary Party;k=労働党|PT~Labor Party
+GUA|n|y|2003.11.9|48|30,4,12,48,0,0,6|c=国民前進党|PAN~National Advancement Party;l=自由党|Liberals;s=新国民同盟|ANN~New Nation Alliance;n=グアテマラ共和戦線|FRG~Guatemalan Republican Front
+BLZ|s|y|2003.3.5|60|39,0,59,0,0,0,2|c=統一民主党|UDP~United Democratic Party;s=人民統一党|PUP~People's United Party
+HON|l|y|2001.11.25|48|42,52,4,0,1,0,1|c=国民党|National Party;l=自由党|Liberal Party;s=統一民主党|Democratic Unification Party
+ELS|c|y|2004.3.21|60|45,8,35,4,0,0,8|c=国民共和同盟|ARENA~Nationalist Republican Alliance;l=国民和解党|PCN~National Conciliation Party;s=ファラブンド・マルティ民族解放戦線|FMLN;n=キリスト教民主党|PDC
+NIC|l|y|2001.11.4|60|3,51,38,4,2,0,2|c=保守党|Conservative Party;l=立憲自由党|PLC~Constitutionalist Liberal Party;s=サンディニスタ民族解放戦線|FSLN~Sandinista National Liberation Front;n=キリスト教道|Christian Path
+COS|c|y|2002.2.3|48|47,3,44,2,2,0,2|c=キリスト教社会連合党|PUSC~Social Christian Unity Party;l=市民行動党|Citizens' Action;s=国民解放党|PLN~National Liberation Party
+PAN|c|y|2004.5.2|60|45,10,40,0,1,0,4|c=アルヌルフォ党|Arnulfista Party;l=連帯党|Solidarity Party;s=民主革命党|PRD~Democratic Revolutionary Party
+CUB|k|n|-|-|4,3,3,5,70,0,15|c=亡命者団体|Exile groups;l=民主化運動|Dissidents;k=キューバ共産党|Communist Party of Cuba;a=軍部|Revolutionary Armed Forces
+DOM|l|y|2000.5.16|48|24,25,49,0,1,0,1|c=社会キリスト教改革党|PRSC~Social Christian Reformist Party;l=ドミニカ解放党|PLD~Dominican Liberation Party;s=ドミニカ革命党|PRD~Dominican Revolutionary Party
+HAI|s|y|2000.11.26|60|10,15,60,0,0,0,15|c=民主派|Democratic Convergence;l=闘う人民の組織|OPL~Struggling People's Organization;s=ファンミ・ラヴァラス|Fanmi Lavalas;a=旧軍派|Former military
+JAM|s|y|2002.10.16|60|39,4,56,0,0,0,1|c=労働党~ジャマイカ労働党|JLP~Jamaica Labour Party;l=国民民主運動|National Democratic Movement;s=人民国家党|PNP~People's National Party
+BAH|c|y|2002.5.2|60|50,48,0,0,0,0,2|c=自由国民運動|FNM~Free National Movement;l=進歩自由党|PLP~Progressive Liberal Party
+BRB|c|y|2003.5.21|60|64,0,35,0,0,0,1|c=労働党~バルバドス労働党|BLP~Barbados Labour Party;s=民主労働党|DLP~Democratic Labour Party
+TRI|s|y|2000.12.11|60|46,4,47,0,1,0,2|c=人民国家運動|PNM~People's National Movement;l=国民再建同盟|NAR~National Alliance for Reconstruction;s=統一国民会議|UNC~United National Congress
+ATG|s|y|2004.3.23|60|0,44,53,0,0,0,3|l=統一進歩党|UPP~United Progressive Party;s=労働党~アンティグア労働党|ALP~Antigua Labour Party
+DMA|c|y|2000.1.31|60|43,13,44,0,0,0,0|c=統一労働者党|UWP~United Workers' Party;l=自由党|Dominica Freedom Party;s=労働党~ドミニカ労働党|DLP~Dominica Labour Party
+GRD|c|y|2003.11.27|60|62,12,25,0,0,0,1|c=新国民党|NNP~New National Party;l=統一労働党|GULP~Grenada United Labour Party;s=国民民主会議|NDC~National Democratic Congress
+LCA|s|y|2001.12.3|60|38,0,61,0,0,0,1|c=統一労働者党|UWP~United Workers Party;s=労働党~セントルシア労働党|SLP~Saint Lucia Labour Party
+VCT|c|y|2001.3.28|48|45,4,50,0,0,0,1|c=新民主党|NDP~New Democratic Party;l=人民進歩運動|People's Progressive Movement;s=統一労働党|ULP~Unity Labour Party
+GYA|s|y|2001.3.19|60|40,3,55,0,0,0,2|c=人民国家会議|PNC~People's National Congress;l=団結同盟|Alliance for Guyana;s=人民進歩党|PPP/C~People's Progressive Party/Civic
+SUR|n|y|2000.5.25|60|10,9,47,30,0,0,4|c=民主同盟|Democratic Alternative '91;l=民主国民党|DNP 2000;s=新戦線|New Front;n=国民民主党|NDP~National Democratic Party
+COL|c|y|2002.5.26|48|30,45,5,3,2,0,15|c=保守党|Conservative Party;l=自由党|Liberal Party;s=民主同盟M-19|Democratic Alliance M-19;n=国民主義者|Nationalists;k=コロンビア革命軍|FARC~Revolutionary Armed Forces of Colombia;a=独立系|Independents
+VEN|s|y|2000.7.30|72|18,15,55,0,2,0,10|c=ベネズエラ計画|Project Venezuela;l=民主行動党|AD~Democratic Action;s=第五共和国運動|MVR~Fifth Republic Movement;k=ベネズエラ共産党|Communist Party of Venezuela;a=旧体制派|Old guard
+ECU|c|y|2002.10.20|48|35,8,15,15,2,0,25|c=人民民主主義|DP-UDC~Popular Democracy;l=パチャクティク|Pachakutik;s=民主左翼党|ID~Democratic Left;n=ロルドス党|PRE~Ecuadorian Roldosist Party;k=人民民主運動|Popular Democratic Movement;a=社会キリスト教党|PSC~Social Christian Party
+PRU|a|y|2000.4.9|60|3,30,6,0,1,0,60|c=キリスト教人民党|PPC~Christian People's Party;l=ペルー・ポシブレ|Perú Posible;s=アメリカ人民革命同盟|APRA;k=統一左翼|United Left;a=ペルー2000|Peru 2000
+BOL|c|y|2002.6.30|60|25,18,17,15,3,0,22|c=民族民主行動党|ADN~Nationalist Democratic Action;l=民族革命運動|MNR~Revolutionary Nationalist Movement;s=左翼革命運動|MIR~Revolutionary Left Movement;n=祖国の良心|Condepa;k=社会主義運動|MAS~Movement for Socialism;a=軍部|Military
+BRA|c|y|2002.10.6|48|40,18,27,2,3,0,10|c=社会民主党~ブラジル社会民主党|PSDB~Brazilian Social Democracy Party;l=ブラジル民主運動党|PMDB~Brazilian Democratic Movement Party;s=労働者党|PT~Workers' Party;n=国家再建党|PRONA;k=ブラジル共産党|PCdoB~Communist Party of Brazil;a=自由戦線党|PFL~Liberal Front Party
+PAR|c|y|2003.4.27|60|50,40,0,5,0,0,5|c=コロラド党|ANR~Colorado Party;l=真正急進自由党|PLRA~Authentic Radical Liberal Party;n=国民倫理連合|UNACE
+URG|l|y|2004.10.31|60|22,33,40,0,1,0,4|c=国民党|National Party;l=コロラド党|Colorado Party;s=拡大戦線|Broad Front
+ARG|l|y|2003.4.27|48|10,48,38,1,1,0,2|c=共和国行動|Action for the Republic;l=急進市民連合|UCR~Radical Civic Union (Alliance);s=正義党|PJ~Justicialist Party;n=国民主義者|Nationalists;k=共産党|Communist Party
+CHL|s|y|2000.1.16|72|47,0,51,0,2,0,0|c=チリのための同盟|Alliance for Chile;s=コンセルタシオン|Concertación;k=チリ共産党|Communist Party of Chile
+# ---------- サハラ以南のアフリカ ----------
+SAF|s|y|2004.4.14|60|7,13,66,9,2,0,3|c=新国民党|NNP~New National Party;l=民主党|DP~Democratic Party;s=アフリカ民族会議|ANC~African National Congress;n=インカタ自由党|IFP~Inkatha Freedom Party;k=南アフリカ共産党|SACP~South African Communist Party
+LES|s|y|2002.5.23|48|25,8,55,4,3,0,5|c=バソト国民党|BNP~Basotho National Party;l=バストランド会議党|BCP~Basutoland Congress Party;s=レソト会議派民主党|LCD~Lesotho Congress for Democracy;n=マレマトゥル自由党|Marematlou Freedom Party;k=共産党|Communist Party of Lesotho;a=軍部|Military
+ANG|a|n|-|-|0,5,5,30,0,0,60|l=アンゴラ民族解放戦線|FNLA~National Front for the Liberation of Angola;s=社会刷新党|PRS~Social Renewal Party;n=アンゴラ全面独立民族同盟|UNITA~National Union for the Total Independence of Angola;a=アンゴラ解放人民運動|MPLA~People's Movement for the Liberation of Angola
+SWZ|a|n|-|-|4,3,3,5,10,0,75|c=伝統派|Traditionalists;l=人民統一民主運動|PUDEMO~People's United Democratic Movement;s=ングワネ国民解放会議|NNLC;a=王室|Royal Tinkhundla
+BOT|c|y|2004.10.30|60|57,11,25,0,0,0,7|c=民主党~ボツワナ民主党|BDP~Botswana Democratic Party;l=会議党~ボツワナ会議党|BCP~Botswana Congress Party;s=国民戦線~ボツワナ国民戦線|BNF~Botswana National Front
+NMB|s|y|2004.11.15|60|9,10,76,0,0,0,5|c=民主ターンハレ同盟|DTA~Democratic Turnhalle Alliance;l=民主主義会議|CoD~Congress of Democrats;s=南西アフリカ人民機構|SWAPO
+ZIM|a|y|2002.3.9|72|0,3,40,0,0,0,57|l=ZANU-ンドンガ|ZANU–Ndonga;s=民主変革運動|MDC~Movement for Democratic Change;a=ZANU-PF~ジンバブエ・アフリカ民族同盟愛国戦線|ZANU-PF
+ZAM|l|y|2001.12.27|60|10,60,20,0,0,0,10|c=国家発展統一党|UPND~United Party for National Development;l=複数政党制民主主義運動|MMD~Movement for Multi-Party Democracy;s=統一民族独立党|UNIP~United National Independence Party
+MLW|l|y|2004.5.20|60|34,47,10,0,0,0,9|c=マラウイ会議党|MCP~Malawi Congress Party;l=統一民主戦線|UDF~United Democratic Front;s=民主主義のための同盟|AFORD~Alliance for Democracy
+MZB|s|y|2004.12.1|60|45,0,52,0,0,0,3|c=モザンビーク民族抵抗|RENAMO;s=モザンビーク解放戦線|FRELIMO~Mozambique Liberation Front
+MAD|s|y|2001.12.16|60|35,10,45,0,2,0,8|c=ラヴァルマナナ派|Ravalomanana camp;l=AVI|AVI~Judged by Your Work;s=AREMA~マダガスカル革命前衛|AREMA~Vanguard of the Malagasy Revolution;k=共産党|Communists
+TZN|s|y|2000.10.29|60|5,15,72,7,0,0,1|c=民主発展党|CHADEMA;l=市民統一戦線|CUF~Civic United Front;s=革命党|CCM~Chama Cha Mapinduzi;n=NCCR-マゲウジ|NCCR–Mageuzi
+KEN|c|y|2002.12.27|60|40,30,15,5,0,0,10|c=ケニア・アフリカ民族同盟|KANU~Kenya African National Union;l=民主党|Democratic Party;s=ケニア回復民主フォーラム|FORD-Kenya;n=国民発展党|National Development Party
+UGA|a|n|-|-|0,10,8,5,0,0,77|l=民主党|Democratic Party;s=ウガンダ人民会議|UPC~Uganda People's Congress;n=神の抵抗軍|LRA~Lord's Resistance Army;a=国民抵抗運動|NRM~National Resistance Movement
+RWA|a|n|-|-|0,5,5,10,0,0,80|l=自由党|Liberal Party;s=社会民主党|Social Democratic Party;n=ルワンダ解放軍|ALiR~Army for the Liberation of Rwanda;a=ルワンダ愛国戦線|RPF~Rwandan Patriotic Front
+BRD|a|n|-|-|0,0,35,10,0,0,55|s=ブルンジ民主戦線|FRODEBU~Front for Democracy in Burundi;n=民主防衛国民会議|CNDD-FDD;a=国民進歩連合|UPRONA~Union for National Progress
+COG|a|n|-|-|0,15,10,25,0,0,50|l=コンゴ解放運動|MLC~Movement for the Liberation of the Congo;s=民主社会進歩同盟|UDPS~Union for Democracy and Social Progress;n=コンゴ民主連合|RCD~Rally for Congolese Democracy;a=カビラ政権|AFDL~Kabila government
+RCG|a|n|-|-|0,20,15,0,0,0,65|l=汎アフリカ社会民主同盟|UPADS;s=コンゴ民主統合発展運動|MCDDI;a=コンゴ労働党|PCT~Congolese Party of Labour
+GAB|a|y|2001.12.9|60|0,20,10,0,0,0,70|l=木こり国民連合|RNB~National Rally of Woodcutters;s=ガボン進歩党|PGP~Gabonese Progress Party;a=ガボン民主党|PDG~Gabonese Democratic Party
+EQG|a|n|-|-|0,8,5,0,0,0,87|l=社会民主主義のための集会|CPDS;s=人民同盟|Popular Union;a=赤道ギニア民主党|PDGE~Democratic Party of Equatorial Guinea
+CMR|a|y|2002.6.30|60|0,10,25,5,0,0,60|l=民主進歩国民連合|UNDP~National Union for Democracy and Progress;s=社会民主戦線|SDF~Social Democratic Front;n=南カメルーン民族会議|SCNC;a=カメルーン人民民主連合|CPDM~Cameroon People's Democratic Movement
+CAR|s|y|2004.3.13|60|10,20,45,5,0,0,20|c=中央アフリカ民主連合|RDC~Central African Democratic Rally;l=自由民主党|Liberal Democratic Party;s=中央アフリカ人民解放運動|MLPC~Movement for the Liberation of the Central African People;n=国民主義者|Nationalists;a=軍部|Military
+CHA|a|y|2001.5.20|60|0,10,10,10,0,5,65|l=復興共和国連合|RDP;s=社会党|Socialists;n=チャド民主正義運動|MDJT~Movement for Democracy and Justice;i=イスラム主義者|Islamists;a=愛国救国運動|MPS~Patriotic Salvation Movement
+NGA|c|y|2003.4.19|48|57,15,0,25,0,3,0|c=人民民主党|PDP~People's Democratic Party;l=民主主義のための同盟|AD~Alliance for Democracy;n=全人民党|APP~All People's Party;i=シャリーア運動|Sharia movement
+NGR|c|y|2004.11.16|60|40,18,23,5,0,0,14|c=社会発展国民運動|MNSD~National Movement for the Development of Society;l=民主社会会議|CDS~Democratic and Social Convention;s=民主社会主義党|PNDS~Nigerien Party for Democracy and Socialism;n=トゥアレグ勢力|Tuareg movements;a=軍部|Military
+MLI|s|y|2002.4.28|60|10,15,55,5,0,0,15|c=国民民主発議会議|CNID;l=マリ連合|RPM~Rally for Mali;s=マリ民主同盟|ADEMA-PASJ~Alliance for Democracy in Mali;n=トゥアレグ勢力|Tuareg movements;a=軍部|Military
+VOL|a|y|2002.5.5|60|0,10,15,0,0,0,75|l=民主主義連盟|ADF-RDA~Alliance for Democracy and Federation;s=サンカラ派|Sankarists;a=民主進歩会議|CDP~Congress for Democracy and Progress
+SEN|s|y|2000.3.19|84|0,42,40,0,10,0,8|l=セネガル民主党|PDS~Senegalese Democratic Party;s=社会党|PS~Socialist Party;k=進歩勢力同盟|AFP~Alliance of the Forces of Progress;a=軍部|Military
+GAM|a|y|2001.10.18|60|0,30,0,0,0,0,70|l=統一民主党|UDP~United Democratic Party;a=愛国再方向付け建設同盟|APRC
+GNB|s|y|2000.1.16|60|15,45,30,0,0,0,10|c=ギニアビサウ抵抗|RGB;l=社会刷新党|PRS~Party for Social Renewal;s=ギニア・カーボベルデ独立アフリカ党|PAIGC;a=軍部|Military
+GNA|a|y|2003.12.21|60|0,12,20,0,0,0,68|l=新共和国同盟|UNR~Union for the New Republic;s=ギニア人民連合|RPG~Rally of the Guinean People;a=統一進歩党|PUP~Party of Unity and Progress
+SIE|l|y|2002.5.14|60|20,60,0,15,0,0,5|c=全人民会議|APC~All People's Congress;l=シエラレオネ人民党|SLPP~Sierra Leone People's Party;n=革命統一戦線|RUF~Revolutionary United Front;a=軍部|Military
+LIB|a|n|-|-|0,10,0,10,0,0,80|l=統一党|Unity Party;n=和解と民主主義のためのリベリア人連合|LURD;a=国民愛国党|NPP~National Patriotic Party
+IVO|a|n|-|-|30,25,20,0,0,0,25|c=コートジボワール民主党|PDCI~Democratic Party of Côte d'Ivoire;l=共和主義者連合|RDR~Rally of the Republicans;s=イボワール人民戦線|FPI~Ivorian Popular Front;a=国家救済委員会|CNSP~National Committee of Public Salvation
+GHA|s|y|2000.12.7|48|48,2,45,0,1,0,4|c=新愛国党|NPP~New Patriotic Party;l=人民会議党|CPP~Convention People's Party;s=国民民主会議|NDC~National Democratic Congress
+TOG|a|y|2003.6.1|60|0,25,7,0,0,0,68|l=変革勢力連合|UFC~Union of the Forces of Change;s=刷新行動委員会|CAR~Action Committee for Renewal;a=トーゴ人民連合|RPT~Rally of the Togolese People
+DAH|s|y|2001.3.4|60|30,15,40,0,3,0,12|c=ベナン再生党|PRB~Benin Renaissance Party;l=民主刷新党|PRD~Democratic Renewal Party;s=ケレク派|Kérékou camp;k=共産党|Communist Party of Benin
+CBV|c|y|2001.1.14|60|45,3,47,0,0,0,5|c=民主主義のための運動|MpD~Movement for Democracy;l=独立民主会議|PCD;s=カーボベルデ独立アフリカ党|PAICV~African Party for the Independence of Cape Verde
+STP|s|y|2002.3.3|48|15,30,50,0,0,0,5|c=民主収束党|PCD~Democratic Convergence Party;l=独立民主行動|ADI~Independent Democratic Action;s=サントメ・プリンシペ解放運動|MLSTP-PSD
+ETH|a|y|2000.5.14|60|0,5,5,10,0,0,80|l=統一民主勢力|Ethiopian Democratic Party;s=社会民主党|Social Democratic Party;n=オロモ解放戦線|OLF~Oromo Liberation Front;a=エチオピア人民革命民主戦線|EPRDF
+ERI|a|n|-|-|0,5,0,5,0,0,90|l=民主派|Reformists;n=エリトリア解放戦線|ELF~Eritrean Liberation Front;a=民主正義人民戦線|PFDJ~People's Front for Democracy and Justice
+DJI|a|y|2003.1.10|60|0,15,10,0,0,0,75|l=統一と民主主義回復戦線|FRUD~Front for the Restoration of Unity and Democracy;s=民主刷新党|PRD~Party for Democratic Renewal;a=進歩人民連合|RPP~People's Rally for Progress
+SOM|a|n|-|-|0,0,0,15,0,20,65|n=ソマリランド・プントランド|Somaliland & Puntland;i=イスラム連合|Al-Itihaad al-Islamiya;a=軍閥|Warlord factions
+COM|a|n|-|-|10,10,5,10,0,5,60|c=民主連合|Rally for Democracy;l=民主刷新党|Democratic Renewal;s=社会民主党|Social Democrats;n=アンジュアン分離派|Anjouan separatists;i=イスラム主義者|Islamists;a=軍政|Military government
+MRS|s|y|2000.9.11|60|5,45,38,0,0,0,12|c=モーリシャス社会民主党|PMSD~Mauritian Social Democrat Party;l=社会主義闘争運動・闘争運動|MSM-MMM;s=労働党|Labour Party;a=独立系|Independents
+SEY|s|y|2001.9.1|60|0,26,66,0,0,0,8|l=セーシェル国民党|SNP~Seychelles National Party;s=セーシェル人民進歩戦線|SPPF~Seychelles People's Progressive Front;a=軍部|Military
+ART|a|n|-|-|10,5,8,30,7,0,40|c=民主派|Democrats;l=自由党|Liberals;s=社会民主党|Social Democrats;n=アルメニア革命連盟|ARF~Armenian Revolutionary Federation;k=共産党|Communist Party of Artsakh;a=政府支持派|Pro-government

@@ -6,20 +6,21 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
+	# 次の選挙：2003年12月21日
 	ruling_party = authoritarian
-	last_election = "1996.1.1"
-	election_frequency = 48
-	elections_allowed = no
+	last_election = "1998.12.21"
+	election_frequency = 60
+	elections_allowed = yes
 }
 
 set_popularities = {
-	conservative = 4
-	liberal = 3
-	social_democrat = 3
-	nationalist = 5
-	communist = 10
+	conservative = 0
+	liberal = 12
+	social_democrat = 20
+	nationalist = 0
+	communist = 0
 	islamist = 0
-	authoritarian = 75
+	authoritarian = 68
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -50,3 +51,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = GNA_lansana_conte
+# <<< ma_leaders

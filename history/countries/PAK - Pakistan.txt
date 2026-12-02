@@ -13,13 +13,13 @@ set_politics = {
 }
 
 set_popularities = {
-	conservative = 4
-	liberal = 3
-	social_democrat = 3
-	nationalist = 5
-	communist = 10
-	islamist = 0
-	authoritarian = 75
+	conservative = 18
+	liberal = 0
+	social_democrat = 18
+	nationalist = 3
+	communist = 0
+	islamist = 6
+	authoritarian = 55
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -52,3 +52,7 @@ set_technology = {
 add_ideas = ma_selective_service
 add_ideas = ma_nuclear_deterrent
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = PAK_pervez_musharraf
+# <<< ma_leaders

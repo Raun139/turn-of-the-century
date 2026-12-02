@@ -9,8 +9,8 @@ set_convoys = 0
 # 大統領アルカディ・グカシャン。軍の影響が強い体制（2000年3月に前国防相ババヤンのクーデター未遂）。
 set_politics = {
 	ruling_party = authoritarian
-	last_election = "1997.9.1"
-	election_frequency = 60
+	last_election = "1996.1.1"
+	election_frequency = 48
 	elections_allowed = no
 }
 

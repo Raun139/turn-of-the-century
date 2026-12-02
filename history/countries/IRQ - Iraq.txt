@@ -13,12 +13,12 @@ set_politics = {
 }
 
 set_popularities = {
-	conservative = 4
-	liberal = 3
-	social_democrat = 3
-	nationalist = 5
-	communist = 10
-	islamist = 0
+	conservative = 0
+	liberal = 4
+	social_democrat = 0
+	nationalist = 8
+	communist = 3
+	islamist = 10
 	authoritarian = 75
 }
 
@@ -50,3 +50,7 @@ set_technology = {
 }
 add_ideas = ma_selective_service
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = IRQ_saddam_hussein
+# <<< ma_leaders

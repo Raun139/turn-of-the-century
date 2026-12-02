@@ -6,20 +6,21 @@ set_war_support = 0.2
 set_convoys = 20
 
 set_politics = {
-	ruling_party = conservative
-	last_election = "1996.1.1"
+	# 次の選挙：2001年2月6日
+	ruling_party = social_democrat
+	last_election = "1997.2.6"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	conservative = 35
-	liberal = 20
-	social_democrat = 15
-	nationalist = 5
-	communist = 10
-	islamist = 0
-	authoritarian = 15
+	conservative = 31
+	liberal = 14
+	social_democrat = 30
+	nationalist = 17
+	communist = 3
+	islamist = 5
+	authoritarian = 0
 }
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
@@ -89,3 +90,7 @@ set_technology = {
 add_ideas = ma_universal_conscription
 add_ideas = ma_nuclear_ambiguity
 # <<< ma_military
+
+# >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
+recruit_character = ISR_ehud_barak
+# <<< ma_leaders
