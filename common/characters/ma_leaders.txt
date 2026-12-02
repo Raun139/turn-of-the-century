@@ -157,4 +157,17 @@ characters = {
 			id = -1
 		}
 	}
+	PAL_yasser_arafat = {
+		name = PAL_yasser_arafat
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAL/Portrait_PAL_yasser_arafat.dds"
+			}
+		}
+		country_leader = {
+			ideology = dominant_party_rule
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
 }

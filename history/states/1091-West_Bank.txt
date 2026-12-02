@@ -1,0 +1,17 @@
+state = {
+	id = 1091
+	name = "STATE_1091"
+	manpower = 1800000
+	state_category = rural
+	local_supplies = 0.0
+	history = {
+		owner = PAL
+		victory_points = { 7107 2 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = PAL
+		add_claim_by = ISR
+	}
+	provinces = { 7107 }
+}

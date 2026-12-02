@@ -1,0 +1,19 @@
+state = {
+	id = 1090
+	name = "STATE_1090"
+	manpower = 1130000
+	state_category = town
+	local_supplies = 0.0
+	history = {
+		owner = PAL
+		victory_points = { 4088 3 }
+		buildings = {
+			infrastructure = 2
+			4088 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = PAL
+	}
+	provinces = { 4088 }
+}
