@@ -3,13 +3,15 @@ state = {
 	name = "STATE_218"
 	manpower = 2058294
 	state_category = city
+	resources = {
+		coal = 5
+	}
 	local_supplies = 3.0
 	history = {
 		owner = SOV
 		victory_points = { 9417 15 }
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
 			industrial_complex = 1
 			air_base = 3
 			9417 = {

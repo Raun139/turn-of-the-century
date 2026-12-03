@@ -8,8 +8,8 @@ state = {
 		owner = SOV
 		victory_points = { 6262 3 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
-			arms_factory = 2
 			air_base = 1
 			synthetic_refinery = 1
 		}

@@ -2,15 +2,13 @@ state = {
 	id = 272
 	name = "STATE_272"
 	manpower = 9900000
-	resources = {
-		steel = 3
-	}
 	state_category = pastoral
 	local_supplies = 1.0
 	history = {
 		owner = SEN
 		victory_points = { 4948 5 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			air_base = 4
 			4948 = {

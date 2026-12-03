@@ -8,6 +8,7 @@ state = {
 		owner = FIJ
 		victory_points = { 4286 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			4286 = {
 				naval_base = 1

@@ -8,6 +8,7 @@ state = {
 		owner = VOL
 		victory_points = { 10836 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		add_core_of = VOL

@@ -3,7 +3,7 @@ capital = 282
 set_research_slots = 3
 set_stability = 0.6
 set_war_support = 0.2
-set_convoys = 20
+set_convoys = 387	# 2001年の自国船主の船腹 約97百万dwt × 4（resources-design.md）
 
 set_politics = {
 	ruling_party = conservative

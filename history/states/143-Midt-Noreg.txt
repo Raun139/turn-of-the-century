@@ -3,6 +3,9 @@ state = {
 	name = "STATE_143"
 	manpower = 407708
 	state_category = rural
+	resources = {
+		oil = 20
+	}
 	local_supplies = 0.0
 	history = {
 		owner = NOR

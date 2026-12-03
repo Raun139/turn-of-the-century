@@ -4,14 +4,15 @@ state = {
 	manpower = 3097826
 	state_category = town
 	resources = {
-		tungsten = 30
-		rubber = 85
+		oil = 4
+		rubber = 24
 	}
 	local_supplies = 0.0
 	history = {
 		owner = MAL
 		victory_points = { 7399 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 1
 		}
 		add_core_of = MAL

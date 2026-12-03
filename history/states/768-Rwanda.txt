@@ -4,7 +4,7 @@ state = {
 	manpower = 8000000
 	state_category = pastoral
 	resources = {
-		tungsten = 3
+		tungsten = 2
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 1.0
@@ -12,6 +12,7 @@ state = {
 		owner = RWA
 		victory_points = { 9962 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 1
 		}
 		add_core_of = RWA

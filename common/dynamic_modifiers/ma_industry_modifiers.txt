@@ -1,0 +1,12 @@
+# 民需産業の資源需要（ma_industry_effects.txt）
+ma_industry_resources = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+
+	country_resource_oil = ma_ind_neg_oil
+	country_resource_steel = ma_ind_neg_steel
+	country_resource_aluminium = ma_ind_neg_alu
+	country_resource_rubber = ma_ind_neg_rubber
+	production_speed_industrial_complex_factor = ma_ind_mod_build
+	ma_growth_rate = ma_ind_mod_growth
+}

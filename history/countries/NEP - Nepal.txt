@@ -55,3 +55,6 @@ add_ideas = ma_selective_service
 # >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
 recruit_character = NEP_krishna_prasad_bhattarai
 # <<< ma_leaders
+
+# 国家財政：開始GDP（2000年、名目、10億ドル。IMF WEO）
+set_variable = { ma_gdp_start = 6.54 }

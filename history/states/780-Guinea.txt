@@ -3,11 +3,15 @@ state = {
 	name = "STATE_780"
 	manpower = 8400000
 	state_category = pastoral
+	resources = {
+		aluminium = 140
+	}
 	local_supplies = 1.0
 	history = {
 		owner = GNA
 		victory_points = { 1909 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			1909 = {
 				naval_base = 1

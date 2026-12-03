@@ -8,6 +8,7 @@ state = {
 		owner = CBV
 		victory_points = { 13014 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			13014 = {
 				naval_base = 1

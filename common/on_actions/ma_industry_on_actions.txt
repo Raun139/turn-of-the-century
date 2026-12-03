@@ -1,0 +1,29 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				ma_industry_init = yes
+			}
+			# 2000年の主な石油の純輸出国（輸出に回す割合 +20%）
+			every_country = {
+				limit = {
+					OR = {
+						tag = SAU tag = SOV tag = PER tag = MEX tag = NOR tag = VEN tag = IRQ tag = UAE tag = KUW
+						tag = NGA tag = ALG tag = LBA tag = OMA tag = QAT tag = ANG tag = KAZ tag = CAN tag = ENG
+						tag = COL tag = YEM tag = ECU tag = GAB tag = RCG tag = BRN tag = EQG tag = SYR tag = AZR
+					}
+				}
+				add_ideas = ma_oil_exporter
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { NOT = { has_dynamic_modifier = { modifier = ma_industry_resources } } }
+				add_dynamic_modifier = { modifier = ma_industry_resources }
+			}
+			ma_industry_resources_monthly = yes
+		}
+	}
+}

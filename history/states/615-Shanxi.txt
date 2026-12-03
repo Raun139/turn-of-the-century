@@ -3,7 +3,9 @@ state = {
 	name = "STATE_615"
 	manpower = 30864781
 	resources = {
-		coal = 19
+		steel = 31
+		aluminium = 24
+		coal = 107
 	}
 	state_category = town
 	local_supplies = 0.0
@@ -14,8 +16,7 @@ state = {
 		victory_points = { 12432 1 }
 		buildings = {
 			infrastructure = 2
-			arms_factory = 2
-			industrial_complex = 2
+			industrial_complex = 4
 		}
 		add_core_of = PRC
 	}

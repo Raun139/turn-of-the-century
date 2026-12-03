@@ -4,7 +4,7 @@ state = {
 	manpower = 7140686
 	state_category = town
 	resources = {
-		oil = 8
+		oil = 21
 	}
 	local_supplies = 0.0
 	history = {

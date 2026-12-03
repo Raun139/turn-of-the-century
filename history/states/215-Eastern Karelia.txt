@@ -3,7 +3,7 @@ state = {
 	name = "STATE_215"
 	manpower = 294615
 	resources = {
-		steel = 30
+		steel = 17
 	}
 	state_category = rural
 	buildings_max_level_factor = 1.000

@@ -4,8 +4,8 @@ state = {
 	manpower = 32477144
 	state_category = large_town
 	resources = {
-		rubber = 51
-		oil = 11
+		oil = 2
+		rubber = 39
 	}
 	local_supplies = 5.0
 	history = {
@@ -14,7 +14,7 @@ state = {
 		victory_points = { 7421 15 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 5
 		}
 		add_core_of = INS
 	}

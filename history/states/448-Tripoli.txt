@@ -8,6 +8,7 @@ state = {
 		owner = LBA
 		victory_points = { 1149 10 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			air_base = 6
 			1149 = {

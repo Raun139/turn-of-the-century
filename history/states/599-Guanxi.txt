@@ -4,9 +4,8 @@ state = {
 	manpower = 23107215
 	state_category = town
 	resources = {
-		tungsten = 15
-		steel = 15
-		chromium = 3
+		aluminium = 16
+		tungsten = 112
 	}
 	local_supplies = 0.0
 	history = {
@@ -16,7 +15,7 @@ state = {
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
-			arms_factory = 1
+			arms_factory = 2
 			air_base = 2
 		}
 		add_core_of = PRC

@@ -8,8 +8,8 @@ state = {
 		owner = FRA
 		victory_points = { 911 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
-			dockyard = 3
 			911 = {
 				naval_base = 10
 			}

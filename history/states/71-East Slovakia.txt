@@ -3,7 +3,7 @@ state = {
 	name = "STATE_71"
 	manpower = 1966776
 	resources = {
-		coal = 2
+		coal = 1
 	}
 	state_category = rural
 	local_supplies = 0.0
@@ -12,7 +12,6 @@ state = {
 		victory_points = { 3581 3 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
 		}
 		add_core_of = SLO
 	}

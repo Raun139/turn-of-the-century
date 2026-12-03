@@ -3,16 +3,12 @@ state = {
 	name = "STATE_184"
 	manpower = 652761
 	state_category = rural
-	resources = {
-		chromium = 11.000
-	}
 	local_supplies = 9.0
 	history = {
 		owner = GRE
 		victory_points = { 11905 1 }
 		buildings = {
 			infrastructure = 1
-			arms_factory = 1
 		}
 		add_core_of = GRE
 	}

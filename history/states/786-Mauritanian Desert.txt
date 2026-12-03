@@ -3,6 +3,9 @@ state = {
 	name = "STATE_786"
 	manpower = 924742
 	state_category = wasteland
+	resources = {
+		steel = 32
+	}
 	impassable = yes
 	force_link_ownership_to = 557
 	local_supplies = 0.0

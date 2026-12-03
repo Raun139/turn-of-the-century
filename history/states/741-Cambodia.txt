@@ -4,6 +4,9 @@ state = {
 	manpower = 9649524
 	buildings_max_level_factor = 1.000
 	state_category = town
+	resources = {
+		rubber = 6
+	}
 	local_supplies = 0.0
 	history = {
 		owner = CAM

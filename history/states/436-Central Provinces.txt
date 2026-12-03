@@ -4,14 +4,15 @@ state = {
 	manpower = 66550744
 	state_category = rural
 	resources = {
-		chromium = 4
-		coal = 7
+		aluminium = 20
+		coal = 24
 	}
 	local_supplies = 0.0
 	history = {
 		owner = RAJ
 		victory_points = { 4950 5 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 1
 		}
 		add_core_of = RAJ

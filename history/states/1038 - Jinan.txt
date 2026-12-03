@@ -3,8 +3,6 @@ state = {
 	name = "STATE_1038"
 	manpower = 68061972
 	state_category = rural
-	resources = {
-	}
 	local_supplies = 4.0
 	history = {
 		owner = PRC
@@ -12,7 +10,7 @@ state = {
 		victory_points = { 4181 1 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 3
 		}
 		add_core_of = PRC

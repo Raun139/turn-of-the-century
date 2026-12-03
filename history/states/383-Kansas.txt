@@ -3,8 +3,7 @@ state = {
 	name = "STATE_383"
 	manpower = 4250037
 	resources = {
-		oil = 18
-		coal = 4
+		oil = 3
 	}
 	state_category = city
 	local_supplies = 0.0
@@ -14,8 +13,7 @@ state = {
 		victory_points = { 7834 1 }
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
+			industrial_complex = 6
 		}
 		add_core_of = USA
 	}

@@ -3,7 +3,7 @@ capital = 219
 set_research_slots = 3
 set_stability = 0.6
 set_war_support = 0.2
-set_convoys = 20
+set_convoys = 57	# 2001年の自国船主の船腹 約14百万dwt × 4（resources-design.md）
 
 set_politics = {
 	ruling_party = authoritarian
@@ -100,3 +100,6 @@ add_ideas = ma_nuclear_deterrent
 recruit_character = SOV_vladimir_putin
 recruit_character = SOV_gennady_zyuganov
 # <<< ma_leaders
+
+# 国家財政：開始GDP（2000年、名目、10億ドル。IMF WEO）
+set_variable = { ma_gdp_start = 278.3 }

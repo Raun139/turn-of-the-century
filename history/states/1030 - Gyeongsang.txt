@@ -2,17 +2,16 @@ state = {
 	id = 1030
 	name = "STATE_1030"
 	manpower = 13310579
-	state_category = town
-	resources = {
-	}
+	state_category = metropolis
 	local_supplies = 0.0
 	history = {
 		owner = KOR
 		victory_points = { 4056 5 }
 		victory_points = { 12089 1 }
 		buildings = {
+			industrial_complex = 8
 			infrastructure = 2
-			dockyard = 1
+			dockyard = 2
 			4056 = {
 				naval_base = 4
 			}

@@ -4,7 +4,8 @@ state = {
 	manpower = 2993064
 	state_category = town
 	resources = {
-		oil = 4
+		steel = 114
+		coal = 1
 	}
 	local_supplies = 0.0
 	history = {
@@ -13,7 +14,7 @@ state = {
 		victory_points = { 11561 1 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			air_base = 2
 		}
 		add_core_of = UKR

@@ -3,7 +3,7 @@ state = {
 	name = "STATE_1027"
 	manpower = 13911820
 	resources = {
-		chromium = 23
+		chromium = 2
 	}
 	state_category = town
 	local_supplies = 0.0

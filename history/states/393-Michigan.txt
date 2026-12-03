@@ -3,8 +3,7 @@ state = {
 	name = "STATE_393"
 	manpower = 10941028
 	resources = {
-		steel = 60
-		oil = 6
+		steel = 43
 	}
 	state_category = metropolis
 	buildings_max_level_factor = 1.000
@@ -14,7 +13,7 @@ state = {
 		victory_points = { 6710 20 }
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
+			arms_factory = 4
 			industrial_complex = 6
 			air_base = 4
 		}

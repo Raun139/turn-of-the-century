@@ -3,6 +3,9 @@ state = {
 	name = "STATE_457"
 	manpower = 10108
 	state_category = wasteland
+	resources = {
+		steel = 5
+	}
 	local_supplies = 0.0
 	history = {
 		owner = EGY

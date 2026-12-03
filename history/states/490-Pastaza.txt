@@ -3,12 +3,14 @@ state = {
 	name = "STATE_490"
 	manpower = 215547
 	state_category = pastoral
+	resources = {
+		oil = 8
+	}
 	local_supplies = 6.0
 	history = {
 		owner = ECU
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 			air_base = 1
 		}
 		add_core_of = ECU

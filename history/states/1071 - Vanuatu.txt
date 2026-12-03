@@ -2,8 +2,6 @@ state = {
 	id = 1071
 	name = "STATE_1071"
 	manpower = 190000
-	resources = {
-	}
 	state_category = small_island
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
@@ -11,6 +9,7 @@ state = {
 		owner = VAN
 		victory_points = { 12120 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			4247 = {
 				naval_base = 1

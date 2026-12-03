@@ -4,9 +4,9 @@ state = {
 	manpower = 18319671
 	state_category = city
 	resources = {
-		steel = 11
-		chromium = 53
-		coal = 14
+		steel = 95
+		chromium = 627
+		coal = 68
 	}
 	local_supplies = 0.0
 	history = {
@@ -15,7 +15,7 @@ state = {
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
-			industrial_complex = 5
+			industrial_complex = 4
 			air_base = 3
 		}
 		add_core_of = SAF

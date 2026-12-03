@@ -3,9 +3,6 @@ state = {
 	name = "STATE_888"
 	manpower = 5927426
 	state_category = pastoral
-	resources = {
-		coal = 2
-	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 	history = {

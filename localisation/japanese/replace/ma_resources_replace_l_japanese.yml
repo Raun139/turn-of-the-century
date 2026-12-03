@@ -1,0 +1,13 @@
+﻿l_japanese:
+ PRODUCTION_MATERIALS_STEEL:0 "鉄鉱石"
+ PRODUCTION_MATERIALS_ALUMINIUM:0 "ボーキサイト"
+ steel_desc:0 "鉄鉱石は鋼鉄の原料である。軍用の車両・艦船の生産と、民需産業（建設・自動車など）に使われる。"
+ aluminium_desc:0 "ボーキサイトはアルミニウムの原料である。航空機・車両の生産と、民需産業に使われる。"
+ state_resource_steel:0 "鉄鉱石"
+ state_resource_aluminium:0 "ボーキサイト"
+ temporary_state_resource_steel:0 "鉄鉱石"
+ temporary_state_resource_aluminium:0 "ボーキサイト"
+ country_resource_steel:0 "鉄鉱石"
+ country_resource_aluminium:0 "ボーキサイト"
+ oil_desc:0 "石油は車両・航空機・艦船の燃料であり、民需産業や石油火力発電所でも消費される。"
+ rubber_desc:0 "ゴムはほとんどの車両の生産と、民需産業に使われる。"

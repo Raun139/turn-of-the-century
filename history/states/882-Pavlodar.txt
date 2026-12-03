@@ -4,7 +4,7 @@ state = {
 	manpower = 514225
 	state_category = rural
 	resources = {
-		chromium = 6
+		coal = 7
 	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0

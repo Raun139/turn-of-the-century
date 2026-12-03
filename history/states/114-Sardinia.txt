@@ -2,9 +2,6 @@ state = {
 	id = 114
 	name = "STATE_114"
 	manpower = 1380885
-	resources = {
-		coal = 1
-	}
 	state_category = town
 	local_supplies = 0.0
 	history = {

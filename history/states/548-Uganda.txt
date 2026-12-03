@@ -3,15 +3,13 @@ state = {
 	name = "STATE_548"
 	manpower = 24000000
 	state_category = rural
-	resources = {
-		rubber = 3
-	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
 	history = {
 		owner = UGA
 		victory_points = { 12989 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		add_core_of = UGA

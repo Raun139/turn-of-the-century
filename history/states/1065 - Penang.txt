@@ -3,8 +3,6 @@ state = {
 	name = "STATE_1065"
 	manpower = 999796
 	state_category = town
-	resources = {
-	}
 	local_supplies = 0.0
 	history = {
 		owner = MAL

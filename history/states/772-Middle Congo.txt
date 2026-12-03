@@ -4,7 +4,7 @@ state = {
 	manpower = 3100000
 	state_category = pastoral
 	resources = {
-		rubber = 2
+		oil = 5
 	}
 	local_supplies = 0.0
 	history = {
@@ -12,6 +12,7 @@ state = {
 		victory_points = { 8193 3 }
 		victory_points = { 12975 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			12975 = {
 				naval_base = 1

@@ -2,10 +2,6 @@ state = {
 	id = 791
 	name = "STATE_791"
 	manpower = 1168807
-	resources = {
-		tungsten = 10.000
-		coal = 2
-	}
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.0

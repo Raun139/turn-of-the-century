@@ -3,15 +3,13 @@ state = {
 	name = "STATE_183"
 	manpower = 940000
 	state_category = rural
-	resources = {
-		chromium = 3
-	}
 	local_supplies = 0.0
 	history = {
 		owner = CYP
 		victory_points = { 7193 3 }
 		victory_points = { 11984 5 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			air_base = 1
 			7193 = {

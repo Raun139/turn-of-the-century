@@ -3,7 +3,6 @@ state = {
 	name = "STATE_48"
 	manpower = 2124846
 	resources = {
-		aluminium = 2
 		coal = 1
 	}
 	state_category = city
@@ -14,7 +13,7 @@ state = {
 		victory_points = { 9771 1 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 6
+			industrial_complex = 1
 			air_base = 3
 		}
 		add_core_of = BUL

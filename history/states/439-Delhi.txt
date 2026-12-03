@@ -10,7 +10,7 @@ state = {
 		victory_points = { 2086 30 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 3
 			air_base = 4
 		}
 		add_core_of = RAJ

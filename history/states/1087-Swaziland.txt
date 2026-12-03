@@ -7,6 +7,7 @@ state = {
 	history = {
 		owner = SWZ
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
 		}
 		add_core_of = SWZ

@@ -1,0 +1,34 @@
+guiTypes = {
+	# Millennium Age: 建設画面の上部（バニラのエネルギー表示の場所）に「産業の資源消費」の充足率を出す
+	# common/scripted_guis/ma_industry_gui.txt（parent_window_token = construction_tab）
+	containerWindowType = {
+		name = "ma_industry_construction_window"
+		position = { x = 353 y = 52 }
+		size = { width = 70 height = 30 }
+		clipping = no
+
+		buttonType = {
+			name = "ma_ind_info_button"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "resource_item_background"
+			pdx_tooltip = "MA_IND_CONSTR_TT"
+		}
+		iconType = {
+			name = "ma_ind_icon"
+			position = { x = 5 y = 3 }
+			spriteType = "GFX_civ_factory_output_icon"
+			alwaystransparent = yes
+		}
+		instantTextboxType = {
+			name = "ma_ind_value"
+			position = { x = 33 y = 7 }
+			font = "hoi_16mbs"
+			text = "MA_IND_CONSTR_VALUE"
+			fixedsize = yes
+			maxWidth = 36
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}

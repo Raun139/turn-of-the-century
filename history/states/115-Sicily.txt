@@ -4,6 +4,9 @@ state = {
 	manpower = 5341015
 	buildings_max_level_factor = 1.000
 	state_category = city
+	resources = {
+		oil = 1
+	}
 	local_supplies = 0.000
 	history = {
 		owner = ITA
@@ -13,9 +16,8 @@ state = {
 		victory_points = { 13256 1 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 3
 			air_base = 10
-			dockyard = 1
 			4014 = {
 				naval_base = 3
 			}

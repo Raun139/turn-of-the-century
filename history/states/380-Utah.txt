@@ -4,8 +4,8 @@ state = {
 	manpower = 1147457
 	state_category = rural
 	resources = {
-		tungsten = 76
-		coal = 4
+		oil = 2
+		coal = 11
 	}
 	local_supplies = 0.0
 	history = {
@@ -13,7 +13,6 @@ state = {
 		victory_points = { 4865 1 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		add_core_of = USA
 	}

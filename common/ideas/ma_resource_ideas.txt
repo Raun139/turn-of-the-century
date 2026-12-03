@@ -1,0 +1,17 @@
+# Millennium Age: 資源に関する国民精神（resources-design.md）
+ideas = {
+	country = {
+		# 石油輸出国: 輸出に回す割合を +30%（貿易法の値に足される）。
+		# 貿易法の割合は全ての資源に一律なので、石油の市場だけが足りなくなる。主な石油輸出国にだけ上乗せする。
+		# 0.2 → 0.3（2026-12-03：開始3か月で石油の未完了の輸入 7/8 程度が残ったため）
+		# 付与: common/on_actions/ma_industry_on_actions.txt（on_startup）
+		ma_oil_exporter = {
+			picture = export_focus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				min_export = 0.3
+			}
+		}
+	}
+}

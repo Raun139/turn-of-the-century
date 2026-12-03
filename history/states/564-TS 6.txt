@@ -4,10 +4,8 @@ state = {
 	manpower = 508573
 	state_category = rural
 	resources = {
-		steel = 10
-		chromium = 12
-		tungsten = 10
-		aluminium = 4
+		tungsten = 21
+		coal = 2
 	}
 	local_supplies = 0.0
 	history = {

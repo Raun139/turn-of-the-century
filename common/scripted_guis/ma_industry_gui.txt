@@ -1,0 +1,9 @@
+scripted_gui = {
+	# 建設画面の「産業の資源消費」表示（interface/ma_industry.gui）
+	ma_industry_construction = {
+		context_type = player_context
+		window_name = "ma_industry_construction_window"
+		parent_window_token = construction_tab
+		visible = { always = yes }
+	}
+}

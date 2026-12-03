@@ -4,6 +4,11 @@ state = {
 	manpower = 42090612
 	buildings_max_level_factor = 1.000
 	state_category = town
+	resources = {
+		steel = 16
+		tungsten = 504
+		coal = 4
+	}
 	local_supplies = 2.0
 	history = {
 		owner = PRC
@@ -11,7 +16,7 @@ state = {
 		victory_points = { 7199 1 }
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			industrial_complex = 4
 		}
 		add_core_of = PRC
 	}

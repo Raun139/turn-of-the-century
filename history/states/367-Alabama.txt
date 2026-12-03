@@ -3,7 +3,7 @@ state = {
 	name = "STATE_367"
 	manpower = 5979085
 	resources = {
-		coal = 8
+		coal = 7
 	}
 	state_category = city
 	local_supplies = 0.0
@@ -13,7 +13,7 @@ state = {
 		victory_points = { 12735 1 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 3
+			industrial_complex = 6
 			7480 = {
 				naval_base = 3
 			}

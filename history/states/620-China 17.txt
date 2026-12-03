@@ -10,8 +10,9 @@ state = {
 		victory_points = { 1612 1 }
 		victory_points = { 4130 1 }
 		buildings = {
+			industrial_complex = 2
 			infrastructure = 1
-			arms_factory = 1
+			arms_factory = 2
 		}
 		add_core_of = PRC
 	}

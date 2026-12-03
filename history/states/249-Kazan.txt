@@ -4,15 +4,15 @@ state = {
 	manpower = 3786316
 	state_category = town
 	resources = {
-		steel = 25
+		oil = 11
 	}
 	local_supplies = 0.0
 	history = {
 		owner = SOV
 		victory_points = { 6338 10 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
-			arms_factory = 1
 		}
 		add_core_of = SOV
 	}

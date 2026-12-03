@@ -1,0 +1,8 @@
+﻿l_japanese:
+ ma_industry_resources:0 "産業の資源消費"
+ ma_industry_resources_desc:0 "民需産業は、民需産業1つあたり石油0.2・鉄鉱石0.4・ボーキサイト0.15・ゴム0.1を消費する。資源は軍需生産より先に民需産業へ回る（輸入した分も使える）。足りない分が多いほど、民需産業の建設速度と生産性成長率が下がる（すべて足りないとき建設速度 -30%、生産性成長率 -1%）。"
+ MA_IND_CONSTR_VALUE:0 "[?ma_ind_supply|%0]"
+ MA_IND_CONSTR_TT:0 "§Y産業の資源消費§!（毎月更新）\n民需産業 [?ma_ind_civ|0] つが使う原材料の充足率です。資源は軍需生産より先に民需産業へ回ります。輸入した分も使えます。\n\n  石油：[?ma_ind_have_oil|0] / [?ma_ind_use_oil|0]\n  鉄鉱石：[?ma_ind_have_steel|0] / [?ma_ind_use_steel|0]\n  ボーキサイト：[?ma_ind_have_alu|0] / [?ma_ind_use_alu|0]\n  ゴム：[?ma_ind_have_rubber|0] / [?ma_ind_use_rubber|0]\n（確保できた量 / 必要な量。民需産業1つあたり 石油0.2・鉄鉱石0.4・ボーキサイト0.15・ゴム0.1）\n\n充足率：[?ma_ind_supply|%0]（石油40%・鉄鉱石30%・ボーキサイト15%・ゴム15%の重み）\n§Y足りないことによる低下§!\n・民需産業の建設速度：[?ma_ind_mod_build|=+%1]（最大-30%）\n・生産性成長率：[?ma_ind_mod_growth|=+%2]（最大-1%）\n\n足りない資源は貿易画面で輸入できます。"
+
+ ma_oil_exporter:0 "石油輸出国"
+ ma_oil_exporter_desc:0 "石油の輸出で国の経済を支えている。2000年には、世界で生産される石油の半分以上が国境を越えて取引されていた。"

@@ -3,10 +3,6 @@ state = {
 	name = "STATE_981"
 	manpower = 5199992
 	state_category = rural
-	resources = {
-		chromium = 16
-		tungsten = 4
-	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
 	history = {

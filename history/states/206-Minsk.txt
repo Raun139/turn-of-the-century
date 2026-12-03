@@ -10,7 +10,7 @@ state = {
 		victory_points = { 11370 20 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			air_base = 8
 		}
 		add_core_of = BLR

@@ -4,6 +4,9 @@ state = {
 	manpower = 1000
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
+	resources = {
+		oil = 9
+	}
 	local_supplies = 0.000
 	history = {
 		owner = SAU

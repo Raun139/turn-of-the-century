@@ -3,7 +3,7 @@ capital = 16
 set_research_slots = 3
 set_stability = 0.6
 set_war_support = 0.2
-set_convoys = 20
+set_convoys = 20	# 2001年の自国船主の船腹 約5百万dwt（推定） × 4（resources-design.md）
 
 set_politics = {
 	ruling_party = conservative
@@ -99,3 +99,6 @@ add_ideas = ma_nuclear_deterrent
 # >>> ma_leaders（2000年の指導者。common/characters/ma_leaders.txt）
 recruit_character = FRA_jacques_chirac
 # <<< ma_leaders
+
+# 国家財政：開始GDP（2000年、名目、10億ドル。IMF WEO）
+set_variable = { ma_gdp_start = 1361.6 }

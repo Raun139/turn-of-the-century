@@ -8,6 +8,7 @@ state = {
 		owner = PAL
 		victory_points = { 7107 2 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		add_core_of = PAL

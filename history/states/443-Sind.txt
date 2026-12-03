@@ -3,13 +3,16 @@ state = {
 	name = "STATE_443"
 	manpower = 21683089
 	state_category = city
+	resources = {
+		coal = 1
+	}
 	local_supplies = 7.0
 	history = {
 		owner = PAK
 		victory_points = { 3456 25 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 2
 			3456 = {
 				naval_base = 4
 			}

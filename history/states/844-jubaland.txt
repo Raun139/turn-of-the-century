@@ -8,6 +8,7 @@ state = {
 		owner = SOM
 		victory_points = { 12941 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			12941 = {
 				naval_base = 2

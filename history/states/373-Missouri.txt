@@ -3,10 +3,6 @@ state = {
 	name = "STATE_373"
 	manpower = 8200399
 	state_category = large_city
-	resources = {
-		aluminium = 12
-		coal = 5
-	}
 	local_supplies = 7.0
 	history = {
 		owner = USA
@@ -15,7 +11,7 @@ state = {
 		victory_points = { 10717 10 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 5
+			industrial_complex = 8
 		}
 		add_core_of = USA
 	}

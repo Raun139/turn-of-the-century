@@ -3,12 +3,17 @@ state = {
 	name = "STATE_545"
 	manpower = 12500000
 	state_category = pastoral
+	resources = {
+		chromium = 63
+		coal = 2
+	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 3.0
 	history = {
 		owner = ZIM
 		victory_points = { 10929 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		add_core_of = ZIM

@@ -3,6 +3,7 @@ state = {
 	name = "STATE_1037"
 	manpower = 84546195
 	resources = {
+		coal = 9
 	}
 	buildings_max_level_factor = 1.000
 	state_category = city
@@ -13,8 +14,8 @@ state = {
 		victory_points = { 11972 1 }
 		buildings = {
 			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
+			arms_factory = 4
+			industrial_complex = 2
 			air_base = 2
 		}
 		add_core_of = PRC

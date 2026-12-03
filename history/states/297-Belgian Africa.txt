@@ -3,6 +3,9 @@ state = {
 	name = "STATE_297"
 	manpower = 530000
 	state_category = enclave
+	resources = {
+		oil = 2
+	}
 	local_supplies = 0.0
 	history = {
 		owner = EQG

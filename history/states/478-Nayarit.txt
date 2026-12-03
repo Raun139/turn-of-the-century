@@ -4,7 +4,7 @@ state = {
 	manpower = 14896920
 	state_category = town
 	resources = {
-		tungsten = 8
+		steel = 6
 	}
 	local_supplies = 0.0
 	history = {
@@ -14,7 +14,7 @@ state = {
 		victory_points = { 13089 10 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 4
 		}
 		add_core_of = MEX
 	}

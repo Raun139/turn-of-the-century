@@ -4,6 +4,7 @@ state = {
 	manpower = 23542
 	state_category = tiny_island
 	resources = {
+		oil = 16
 	}
 	local_supplies = 0.0
 	history = {

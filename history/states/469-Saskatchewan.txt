@@ -3,13 +3,17 @@ state = {
 	name = "STATE_469"
 	manpower = 2342500
 	state_category = rural
+	resources = {
+		oil = 7
+		coal = 3
+	}
 	local_supplies = 0.0
 	history = {
 		owner = CAN
 		victory_points = { 4739 2 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 2
 		}
 		add_core_of = CAN
 	}

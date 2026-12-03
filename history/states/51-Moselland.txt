@@ -3,8 +3,7 @@ state = {
 	name = "STATE_51"
 	manpower = 9132952
 	resources = {
-		steel = 35
-		coal = 60
+		coal = 2
 	}
 	state_category = megalopolis
 	local_supplies = 0.0
@@ -14,8 +13,7 @@ state = {
 		victory_points = { 6469 10 }
 		buildings = {
 			infrastructure = 4
-			arms_factory = 3
-			industrial_complex = 4
+			industrial_complex = 8
 			air_base = 3
 		}
 		add_core_of = GER

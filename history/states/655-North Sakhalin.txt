@@ -3,9 +3,8 @@ state = {
 	name = "STATE_655"
 	manpower = 129934
 	resources = {
-		oil = 4
-		coal = 4
-		chromium = 1
+		oil = 3
+		coal = 2
 	}
 	state_category = pastoral
 	local_supplies = 0.0

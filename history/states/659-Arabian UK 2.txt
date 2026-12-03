@@ -4,6 +4,9 @@ state = {
 	manpower = 4604447
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
+	resources = {
+		oil = 4
+	}
 	local_supplies = 0.000
 	history = {
 		owner = YEM

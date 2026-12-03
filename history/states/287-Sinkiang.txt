@@ -4,6 +4,9 @@ state = {
 	manpower = 74494
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
+	resources = {
+		oil = 3
+	}
 	impassable = yes
 	force_link_ownership_to = 1042
 	local_supplies = 0.0

@@ -3,7 +3,8 @@ state = {
 	name = "STATE_470"
 	manpower = 2022748
 	resources = {
-		coal = 5
+		oil = 41
+		coal = 10
 	}
 	buildings_max_level_factor = 1.000
 	state_category = rural
@@ -13,7 +14,7 @@ state = {
 		victory_points = { 3010 3 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 2
 		}
 		add_core_of = CAN
 	}

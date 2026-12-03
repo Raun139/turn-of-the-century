@@ -1,0 +1,48 @@
+# Millennium Age: バニラの 00_resources.txt の置き換え（resources-design.md）
+# cic = 資源1つあたりの民需工場（輸入するときの費用。0.125 = 民需1つで8つ）
+# 鉄鉱石(steel)・ボーキサイト(aluminium)・石炭は値の安いばら積みの原料なので、費用を半分（民需1つで16）にした。
+# 鉱石を基準にしたため、製鉄の盛んな国（ドイツ・日本・韓国など）は鉱石の多くを輸入に頼る。
+# バニラの費用のままだと、輸入だけで民需産業の半分ほどが消え、建設が止まった（2000年3月のドイツ、ユーザーのテスト）。
+resources = {
+
+	oil = {
+		icon_frame = 1
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	aluminium = {
+		icon_frame = 2
+		cic = 0.0625
+		convoys = 0.1
+	}
+
+	rubber = {
+		icon_frame = 3
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	tungsten = {
+		icon_frame = 4
+		cic = 0.125
+		convoys = 0.1
+	}
+
+	steel = {
+		icon_frame = 5
+		cic = 0.0625
+		convoys = 0.1
+	}
+
+	chromium = {
+		icon_frame = 6
+		cic = 0.125
+		convoys = 0.1
+	}
+	coal = {
+		icon_frame = 7
+		cic = 0.0625
+		convoys = 0.1
+	}
+}

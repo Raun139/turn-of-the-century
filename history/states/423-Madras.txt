@@ -3,7 +3,7 @@ state = {
 	name = "STATE_423"
 	manpower = 92453367
 	resources = {
-		rubber = 19.000
+		rubber = 85
 	}
 	buildings_max_level_factor = 1.000
 	state_category = rural
@@ -13,6 +13,7 @@ state = {
 		victory_points = { 10246 3 }
 		victory_points = { 10278 5 }
 		buildings = {
+			industrial_complex = 2
 			infrastructure = 2
 		}
 		add_core_of = RAJ

@@ -2,16 +2,14 @@ state = {
 	id = 742
 	name = "STATE_742"
 	manpower = 6200000
-	resources = {
-		steel = 3.000
-	}
 	buildings_max_level_factor = 1.000
-	state_category = wasteland
+	state_category = pastoral
 	local_supplies = 0.0
 	history = {
 		owner = TAJ
 		victory_points = { 1384 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 1
 		}
 		add_core_of = TAJ

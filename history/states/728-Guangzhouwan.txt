@@ -2,9 +2,6 @@ state = {
 	id = 728
 	name = "STATE_728"
 	manpower = 532105
-	resources = {
-		coal = 6
-	}
 	state_category = enclave
 	local_supplies = 0.0
 	history = {

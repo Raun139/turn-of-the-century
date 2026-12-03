@@ -3,7 +3,7 @@ state = {
 	name = "STATE_340"
 	manpower = 4189419
 	resources = {
-		chromium = 39
+		chromium = 9
 	}
 	state_category = town
 	local_supplies = 0.0
@@ -13,8 +13,7 @@ state = {
 		victory_points = { 9799 5 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
-			dockyard = 1
+			industrial_complex = 2
 		}
 		add_core_of = TUR
 	}

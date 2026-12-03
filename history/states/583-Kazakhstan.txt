@@ -4,6 +4,10 @@ state = {
 	manpower = 704627
 	buildings_max_level_factor = 1.000
 	state_category = rural
+	resources = {
+		steel = 41
+		aluminium = 33
+	}
 	local_supplies = 0.0
 	history = {
 		owner = KAZ

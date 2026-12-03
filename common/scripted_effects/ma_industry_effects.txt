@@ -1,0 +1,137 @@
+###############################################################
+# 民需産業の資源需要（resources-design.md）
+# 民需産業1つあたり、石油・鉄鉱石(steel)・ボーキサイト(aluminium)・ゴムを少しずつ消費する。
+# 足りない割合（充足率の不足）に応じて、民需産業の建設速度と生産性成長率を下げる。
+# 消費は動的modifier ma_industry_resources の country_resource_<資源>（マイナス）で差し引く。
+#   軍需生産で使う分は数えない（産業を優先する。軍需生産の不足はバニラの生産の罰則が受け持つ）。
+#   2026-12-03 改訂：旧版は収支（resource@）で判定していたため、軍需生産の不足まで建設速度の低下になっていた。
+#
+# 変数（国）:
+#   ma_ind_use_<資源>    消費量（正の値）       ma_ind_neg_<資源>  消費量（負の値。modifier用）
+#   ma_ind_short_<資源>  不足の割合（0〜1）     ma_ind_short       重み付き平均（石油0.4・鉄鉱石0.3・ボーキサイト0.15・ゴム0.15）
+#   ma_ind_have_<資源>   産業に回せた量（0〜消費量）  ma_ind_civ  数えた民需産業
+#   産業に回せる量 = 産出（modifier の差し引き後）+ 産業の消費量 + 輸入 − 輸出
+#   ma_ind_supply        充足率（1 − ma_ind_short。建設画面の表示用）
+#   ma_ind_mod_build     民需産業の建設速度    ma_ind_mod_growth  生産性成長率
+###############################################################
+
+# 係数（民需産業1つあたり）
+@ma_ind_oil = 0.2
+@ma_ind_steel = 0.4
+@ma_ind_alu = 0.15
+@ma_ind_rubber = 0.1
+
+ma_industry_init = {
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = ma_industry_resources } } }
+		add_dynamic_modifier = { modifier = ma_industry_resources }
+	}
+	ma_industry_resources_monthly = yes
+}
+
+# 1つの資源: temp ma_av = 産業に回せる量, ma_use = 消費量 → ma_sh（不足の割合 0〜1）, ma_have（回せた量）
+ma_industry_shortage_calc = {
+	set_temp_variable = { ma_sh = 0 }
+	set_temp_variable = { ma_have = ma_av }
+	clamp_temp_variable = { var = ma_have min = 0 max = ma_use }
+	if = {
+		limit = { check_variable = { ma_use > 0 } }
+		set_temp_variable = { ma_sh = ma_use }
+		subtract_from_temp_variable = { ma_sh = ma_have }
+		divide_temp_variable = { ma_sh = ma_use }
+		clamp_temp_variable = { var = ma_sh min = 0 max = 1 }
+	}
+}
+
+ma_industry_resources_monthly = {
+	# 1) 産業に回せる量 = 産出（今かかっている modifier = 前の月の消費量で差し引かれた後）+ その消費量 + 輸入 − 輸出
+	#    （resource_consumed@ は画面の「生産」と合わなかったので使わない。2026-12-03 のテストで確認）
+	set_temp_variable = { ma_av_oil = resource_produced@oil }
+	add_to_temp_variable = { ma_av_oil = ma_ind_use_oil }
+	add_to_temp_variable = { ma_av_oil = resource_imported@oil }
+	subtract_from_temp_variable = { ma_av_oil = resource_exported@oil }
+	set_temp_variable = { ma_av_steel = resource_produced@steel }
+	add_to_temp_variable = { ma_av_steel = ma_ind_use_steel }
+	add_to_temp_variable = { ma_av_steel = resource_imported@steel }
+	subtract_from_temp_variable = { ma_av_steel = resource_exported@steel }
+	set_temp_variable = { ma_av_alu = resource_produced@aluminium }
+	add_to_temp_variable = { ma_av_alu = ma_ind_use_alu }
+	add_to_temp_variable = { ma_av_alu = resource_imported@aluminium }
+	subtract_from_temp_variable = { ma_av_alu = resource_exported@aluminium }
+	set_temp_variable = { ma_av_rubber = resource_produced@rubber }
+	add_to_temp_variable = { ma_av_rubber = ma_ind_use_rubber }
+	add_to_temp_variable = { ma_av_rubber = resource_imported@rubber }
+	subtract_from_temp_variable = { ma_av_rubber = resource_exported@rubber }
+
+	# 2) 支配している州の民需産業（貿易で受け取った分は数えない）
+	set_variable = { ma_ind_civ = num_of_controlled_factories }
+	subtract_from_variable = { ma_ind_civ = num_of_military_factories }
+	subtract_from_variable = { ma_ind_civ = num_of_naval_factories }
+	clamp_variable = { var = ma_ind_civ min = 0 max = 100000 }
+
+	# 3) 消費量（整数に丸める）
+	set_variable = { ma_ind_use_oil = ma_ind_civ }
+	multiply_variable = { ma_ind_use_oil = @ma_ind_oil }
+	round_variable = ma_ind_use_oil
+	set_variable = { ma_ind_use_steel = ma_ind_civ }
+	multiply_variable = { ma_ind_use_steel = @ma_ind_steel }
+	round_variable = ma_ind_use_steel
+	set_variable = { ma_ind_use_alu = ma_ind_civ }
+	multiply_variable = { ma_ind_use_alu = @ma_ind_alu }
+	round_variable = ma_ind_use_alu
+	set_variable = { ma_ind_use_rubber = ma_ind_civ }
+	multiply_variable = { ma_ind_use_rubber = @ma_ind_rubber }
+	round_variable = ma_ind_use_rubber
+
+	set_variable = { ma_ind_neg_oil = ma_ind_use_oil }
+	multiply_variable = { ma_ind_neg_oil = -1 }
+	set_variable = { ma_ind_neg_steel = ma_ind_use_steel }
+	multiply_variable = { ma_ind_neg_steel = -1 }
+	set_variable = { ma_ind_neg_alu = ma_ind_use_alu }
+	multiply_variable = { ma_ind_neg_alu = -1 }
+	set_variable = { ma_ind_neg_rubber = ma_ind_use_rubber }
+	multiply_variable = { ma_ind_neg_rubber = -1 }
+
+	# 4) 不足の割合
+	set_temp_variable = { ma_av = ma_av_oil }
+	set_temp_variable = { ma_use = ma_ind_use_oil }
+	ma_industry_shortage_calc = yes
+	set_variable = { ma_ind_short_oil = ma_sh }
+	set_variable = { ma_ind_have_oil = ma_have }
+	set_temp_variable = { ma_av = ma_av_steel }
+	set_temp_variable = { ma_use = ma_ind_use_steel }
+	ma_industry_shortage_calc = yes
+	set_variable = { ma_ind_short_steel = ma_sh }
+	set_variable = { ma_ind_have_steel = ma_have }
+	set_temp_variable = { ma_av = ma_av_alu }
+	set_temp_variable = { ma_use = ma_ind_use_alu }
+	ma_industry_shortage_calc = yes
+	set_variable = { ma_ind_short_alu = ma_sh }
+	set_variable = { ma_ind_have_alu = ma_have }
+	set_temp_variable = { ma_av = ma_av_rubber }
+	set_temp_variable = { ma_use = ma_ind_use_rubber }
+	ma_industry_shortage_calc = yes
+	set_variable = { ma_ind_short_rubber = ma_sh }
+	set_variable = { ma_ind_have_rubber = ma_have }
+
+	set_variable = { ma_ind_short = ma_ind_short_oil }
+	multiply_variable = { ma_ind_short = 0.4 }
+	set_temp_variable = { ma_t = ma_ind_short_steel }
+	multiply_temp_variable = { ma_t = 0.3 }
+	add_to_variable = { ma_ind_short = ma_t }
+	set_temp_variable = { ma_t = ma_ind_short_alu }
+	multiply_temp_variable = { ma_t = 0.15 }
+	add_to_variable = { ma_ind_short = ma_t }
+	set_temp_variable = { ma_t = ma_ind_short_rubber }
+	multiply_temp_variable = { ma_t = 0.15 }
+	add_to_variable = { ma_ind_short = ma_t }
+
+	set_variable = { ma_ind_supply = 1 }
+	subtract_from_variable = { ma_ind_supply = ma_ind_short }
+
+	# 罰則: すべて足りないとき 建設速度 -30%、生産性成長率 -1%
+	set_variable = { ma_ind_mod_build = ma_ind_short }
+	multiply_variable = { ma_ind_mod_build = -0.3 }
+	set_variable = { ma_ind_mod_growth = ma_ind_short }
+	multiply_variable = { ma_ind_mod_growth = -0.01 }
+}

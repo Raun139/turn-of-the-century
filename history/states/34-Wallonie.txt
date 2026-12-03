@@ -2,10 +2,6 @@ state = {
 	id = 34
 	name = "STATE_34"
 	manpower = 3837186
-	resources = {
-		steel = 22
-		coal = 5
-	}
 	state_category = large_city
 	local_supplies = 14.0
 	history = {
@@ -15,8 +11,7 @@ state = {
 		victory_points = { 11519 10 }
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
-			industrial_complex = 4
+			industrial_complex = 3
 			air_base = 1
 		}
 		add_core_of = BEL

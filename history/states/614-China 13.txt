@@ -3,7 +3,9 @@ state = {
 	name = "STATE_614"
 	manpower = 49046561
 	resources = {
-		coal = 5
+		oil = 2
+		steel = 63
+		coal = 17
 	}
 	state_category = town
 	local_supplies = 0.0
@@ -11,6 +13,7 @@ state = {
 		owner = PRC
 		victory_points = { 4190 3 }
 		buildings = {
+			industrial_complex = 3
 			infrastructure = 2
 		}
 		add_core_of = PRC

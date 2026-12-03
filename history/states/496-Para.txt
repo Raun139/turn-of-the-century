@@ -4,8 +4,8 @@ state = {
 	manpower = 18300961
 	state_category = rural
 	resources = {
-		steel = 3
-		aluminium = 4
+		steel = 393
+		aluminium = 19
 	}
 	local_supplies = 0.0
 	history = {
@@ -13,7 +13,7 @@ state = {
 		victory_points = { 7476 3 }
 		buildings = {
 			infrastructure = 1
-			industrial_complex = 1
+			industrial_complex = 2
 		}
 		add_core_of = BRA
 	}

@@ -2,9 +2,6 @@ state = {
 	id = 900
 	name = "STATE_900"
 	manpower = 6649754
-	resources = {
-		coal = 2
-	}
 	state_category = pastoral
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
@@ -12,6 +9,7 @@ state = {
 		owner = NGA
 		victory_points = { 8034 2 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		add_core_of = NGA

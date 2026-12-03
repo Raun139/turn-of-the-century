@@ -8,6 +8,7 @@ state = {
 		owner = BLZ
 		victory_points = { 2077 1 }
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 			2077 = {
 				naval_base = 1

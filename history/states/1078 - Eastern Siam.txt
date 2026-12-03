@@ -3,6 +3,8 @@ state = {
 	name = "STATE_1078"
 	manpower = 3145000
 	resources = {
+		oil = 2
+		rubber = 70
 	}
 	state_category = town
 	buildings_max_level_factor = 1.000

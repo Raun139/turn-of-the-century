@@ -2,9 +2,6 @@ state = {
 	id = 109
 	name = "STATE_109"
 	manpower = 2243216
-	resources = {
-		coal = 1
-	}
 	state_category = large_town
 	local_supplies = 0.0
 	history = {
@@ -12,7 +9,7 @@ state = {
 		victory_points = { 11581 3 }
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 3
+			industrial_complex = 1
 		}
 		add_core_of = CRO
 	}

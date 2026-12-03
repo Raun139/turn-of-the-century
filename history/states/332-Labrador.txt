@@ -3,6 +3,9 @@ state = {
 	name = "STATE_332"
 	manpower = 64942
 	state_category = wasteland
+	resources = {
+		steel = 69
+	}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.0
 	history = {

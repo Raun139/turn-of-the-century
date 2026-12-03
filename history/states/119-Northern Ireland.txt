@@ -4,10 +4,6 @@ state = {
 	manpower = 1567615
 	buildings_max_level_factor = 1
 	state_category = "city"
-	resources = {
-		aluminium = 2
-		coal = 2
-	}
 	local_supplies = 0.0
 	history = {
 		owner = ENG
@@ -15,10 +11,7 @@ state = {
 		victory_points = { 3379 5 }
 		buildings = {
 			infrastructure = 3
-			arms_factory = 1
-			industrial_complex = 2
 			air_base = 1
-			dockyard = 2
 			3379 = {
 				naval_base = 4
 			}

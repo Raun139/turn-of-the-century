@@ -3,17 +3,12 @@ state = {
 	name = "STATE_619"
 	manpower = 3806416
 	state_category = pastoral
-	resources = {
-		aluminium = 2
-		chromium = 2
-	}
 	local_supplies = 0.0
 	history = {
 		owner = PRC
 		victory_points = { 2015 2 }
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		add_core_of = PRC
 	}

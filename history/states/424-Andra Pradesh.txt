@@ -3,7 +3,7 @@ state = {
 	name = "STATE_424"
 	manpower = 58415489
 	resources = {
-		coal = 3
+		coal = 10
 	}
 	state_category = rural
 	local_supplies = 0.0
@@ -11,7 +11,7 @@ state = {
 		owner = RAJ
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 2
 		}
 		add_core_of = RAJ
 	}

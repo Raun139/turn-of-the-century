@@ -3,6 +3,9 @@ state = {
 	name = "STATE_1073"
 	manpower = 1897297
 	state_category = enclave
+	resources = {
+		oil = 1
+	}
 	impassable = yes
 	force_link_ownership_to = 523
 	local_supplies = 0.0

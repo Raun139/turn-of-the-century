@@ -1,0 +1,8 @@
+﻿l_english:
+ ma_industry_resources:0 "Industrial Resource Use"
+ ma_industry_resources_desc:0 "Civilian industry consumes 0.2 oil, 0.4 iron ore, 0.15 bauxite and 0.1 rubber per civilian industry. Resources go to civilian industry before military production (imports count too). The larger the shortfall, the slower civilian construction and productivity growth (at a complete shortfall: construction speed -30%, productivity growth -1%)."
+ MA_IND_CONSTR_VALUE:0 "[?ma_ind_supply|%0]"
+ MA_IND_CONSTR_TT:0 "§YIndustrial Resource Use§! (updated monthly)\nHow well the raw materials for your [?ma_ind_civ|0] civilian industries are supplied. Resources go to civilian industry before military production, and imports count too.\n\n  Oil: [?ma_ind_have_oil|0] / [?ma_ind_use_oil|0]\n  Iron Ore: [?ma_ind_have_steel|0] / [?ma_ind_use_steel|0]\n  Bauxite: [?ma_ind_have_alu|0] / [?ma_ind_use_alu|0]\n  Rubber: [?ma_ind_have_rubber|0] / [?ma_ind_use_rubber|0]\n(secured / needed. Per civilian industry: 0.2 oil, 0.4 iron ore, 0.15 bauxite, 0.1 rubber)\n\nSupply: [?ma_ind_supply|%0] (weighted oil 40%, iron ore 30%, bauxite 15%, rubber 15%)\n§YPenalty from shortfalls§!\n- Civilian construction speed: [?ma_ind_mod_build|=+%1] (max -30%)\n- Productivity growth: [?ma_ind_mod_growth|=+%2] (max -1%)\n\nMissing resources can be imported from the trade screen."
+
+ ma_oil_exporter:0 "Oil Exporter"
+ ma_oil_exporter_desc:0 "Oil exports underpin the national economy. In 2000 more than half of the world's oil output was traded across borders."

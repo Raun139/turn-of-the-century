@@ -5,8 +5,6 @@ state = {
 	impassable = yes
 	force_link_ownership_to = 334
 	impassable_ignored_links = { 1024 }
-	resources = {
-	}
 	state_category = enclave
 	local_supplies = 0.0
 	history = {

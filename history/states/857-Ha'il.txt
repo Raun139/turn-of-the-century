@@ -6,6 +6,9 @@ state = {
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 	history = {
+		buildings = {
+			industrial_complex = 1
+		}
 		owner = SAU
 		add_core_of = SAU
 	}
