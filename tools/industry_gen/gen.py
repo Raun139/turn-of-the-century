@@ -77,6 +77,8 @@ def gen_tech():
         "# Millennium Age: バニラの工業研究を無効化するための空ファイル（同名で上書き。ma_industry_tech.txt に置き換え）\n"
         "technologies = {\n}\n")
     loc("ma_title_nuclear", NUCLEAR_TITLE[0], NUCLEAR_TITLE[1])
+    for k, ja, en in CATEGORY_LOC:
+        loc(k, ja, en)
 
     # スクリプトで数える効果（情報化 → 生産性成長率）。ma_finance_effects.txt から呼ぶ
     eff = ["# Millennium Age: 研究の有無から数える効果（tools/industry_gen/gen.py で生成）",

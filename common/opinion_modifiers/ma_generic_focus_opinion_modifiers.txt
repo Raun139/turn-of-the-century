@@ -1,0 +1,9 @@
+# Millennium Age: 汎用国家方針の関係改善（generic-focus-design.md）
+opinion_modifiers = {
+	ma_gf_cooperation = {
+		value = 25
+	}
+	ma_gf_regional_security = {
+		value = 15
+	}
+}

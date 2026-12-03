@@ -868,6 +868,11 @@ ma_energy_weekly = {
 		set_variable = { ma_energy_ratio = ma_r }
 		set_temp_variable = { ma_short = 1 }
 		subtract_from_temp_variable = { ma_short = ma_r }
+		# 罰則の補正（国民精神など。汎用国家方針「エネルギー安全保障」で -25%）
+		set_temp_variable = { ma_pen = modifier@ma_power_shortage_penalty }
+		add_to_temp_variable = { ma_pen = 1 }
+		clamp_temp_variable = { var = ma_pen min = 0 max = 2 }
+		multiply_temp_variable = { ma_short = ma_pen }
 		set_variable = { ma_mod_power_civ = ma_short }
 		multiply_variable = { ma_mod_power_civ = -0.2 }
 		set_variable = { ma_mod_power_mil = ma_short }

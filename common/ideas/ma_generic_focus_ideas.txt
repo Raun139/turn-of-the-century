@@ -1,0 +1,134 @@
+# Millennium Age: 汎用国家方針の国民精神（generic-focus-design.md）
+ideas = {
+	country = {
+		# 経済の立て直し（経済政策の見直し、2年）
+		ma_gf_economic_recovery = {
+			picture = generic_economic_recovery
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		# 規制緩和
+		ma_gf_deregulation = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = 0.002
+				stability_factor = -0.02
+			}
+		}
+		# 規制緩和と外資の誘致（外資の誘致で置き換え）
+		ma_gf_deregulation2 = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = 0.002
+				ma_corporate_tax_base = 0.05
+				stability_factor = -0.02
+			}
+		}
+		# 経済の構造改革（経済の立て直しを置き換え、恒久）
+		ma_gf_structural_reform = {
+			picture = generic_improved_industries
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				ma_growth_rate = 0.002
+			}
+		}
+		# 教育改革（教育水準の目標値は財政の計算で modifier@ma_education_target_bonus を足す）
+		ma_gf_education_reform = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_education_target_bonus = 3
+			}
+		}
+		# 教育改革と理工系人材の育成（理工系人材の育成で置き換え）
+		ma_gf_education_reform2 = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_education_target_bonus = 5
+			}
+		}
+		# 研究開発投資
+		ma_gf_rnd = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.03
+			}
+		}
+		# 産学連携（研究開発投資を置き換え）
+		ma_gf_rnd2 = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		# 国家エネルギー計画（3年）
+		ma_gf_energy_plan = {
+			picture = por_hydroelectric_power
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_ma_power_coal_factor = 0.10
+				production_speed_ma_power_gas_factor = 0.10
+				production_speed_ma_power_oil_factor = 0.10
+				production_speed_ma_power_renewable_factor = 0.10
+			}
+		}
+		# 燃料の備蓄
+		ma_gf_fuel_reserve = {
+			picture = generic_fuel_reserves
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				max_fuel_factor = 0.25
+				fuel_gain_factor = 0.05
+			}
+		}
+		# エネルギー安全保障（燃料の備蓄を置き換え。電力不足の罰則は ma_energy_weekly が modifier@ma_power_shortage_penalty を読む）
+		ma_gf_energy_security = {
+			picture = generic_stockpile_fuel
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				max_fuel_factor = 0.25
+				fuel_gain_factor = 0.05
+				ma_power_shortage_penalty = -0.25
+			}
+		}
+		# 職業軍人の育成（志願制への移行。兵役法の「志願制」と合わせて使う）
+		ma_gf_professional_army = {
+			picture = volunteer_only
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.03
+				training_time_army_factor = -0.05
+			}
+		}
+		# 予備役制度（徴兵制の維持。兵役法の「選抜徴兵制」以上と合わせて使う）
+		ma_gf_reserve_system = {
+			picture = extensive_conscription
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.10
+				training_time_army_factor = -0.05
+			}
+		}
+	}
+}

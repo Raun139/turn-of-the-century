@@ -178,6 +178,7 @@ ma_finance_init = {
 		set_variable = { ma_productivity = 15 }
 	}
 	ma_finance_count_population = yes
+	ma_gf_update_costs = yes	# 汎用国家方針の費用の表示（ma_generic_focus_effects.txt）
 
 	# 開始時の債務 = GDP × 開始債務比率
 	set_variable = { ma_debt = ma_w }
@@ -237,6 +238,7 @@ ma_finance_calc = {
 	set_variable = { ma_education_target = ma_eff_education }
 	multiply_variable = { ma_education_target = 50 }
 	add_to_variable = { ma_education_target = ma_education_struct }
+	add_to_variable = { ma_education_target = modifier@ma_education_target_bonus }	# 国民精神など（汎用国家方針の教育改革）
 	clamp_variable = { var = ma_education_target min = 0 max = 100 }
 
 	# --- 教育水準による効果 ---
@@ -642,6 +644,7 @@ ma_finance_monthly = {
 	add_to_variable = { ma_productivity = ma_t }
 	clamp_variable = { var = ma_productivity min = 1 max = 2000 }
 	ma_finance_count_population = yes
+	ma_gf_update_costs = yes	# 汎用国家方針の費用の表示
 
 	# 教育水準: += (目標値 - 教育水準) × 0.02
 	set_temp_variable = { ma_t = ma_education_target }

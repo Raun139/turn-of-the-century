@@ -1,0 +1,177 @@
+# Millennium Age: 汎用国家方針ツリーの効果（generic-focus-design.md）
+# 建物は instant_build で付与し、費用を政府債務 ma_debt（10億ドル）に加える。
+# 費用 = 生産性 ma_productivity（工場1つが1年に生むGDP）× 係数。豊かな国は高く、貧しい国は安い。
+
+# 表示用の費用（億ドル）。財政の計算（開始時・毎月）で生産性を更新した後に呼ぶ
+ma_gf_update_costs = {
+	set_variable = { ma_gf_cost_05 = ma_productivity }
+	multiply_variable = { ma_gf_cost_05 = 5 }
+	set_variable = { ma_gf_cost_07 = ma_productivity }
+	multiply_variable = { ma_gf_cost_07 = 7 }
+	set_variable = { ma_gf_cost_09 = ma_productivity }
+	multiply_variable = { ma_gf_cost_09 = 9 }
+	set_variable = { ma_gf_cost_10 = ma_productivity }
+	multiply_variable = { ma_gf_cost_10 = 10 }
+	set_variable = { ma_gf_cost_15 = ma_productivity }
+	multiply_variable = { ma_gf_cost_15 = 15 }
+	set_variable = { ma_gf_cost_20 = ma_productivity }
+	multiply_variable = { ma_gf_cost_20 = 20 }
+}
+
+# 債務に加える。呼ぶ前に temp 変数 ma_gf_k（生産性の何倍か）を設定する
+ma_gf_pay = {
+	set_temp_variable = { ma_gf_t = ma_productivity }
+	multiply_temp_variable = { ma_gf_t = ma_gf_k }
+	add_to_variable = { ma_debt = ma_gf_t }
+}
+
+# 建物の付与。効果のツールチップは add_building_construction がそのまま表示する（if/else は条件に合う方だけが表示される）
+
+# 工場 +N（空きのある州。どこにも空きがなければ首都の枠を増やす）
+ma_gf_add_civ_1 = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = ROOT
+				free_building_slots = { building = industrial_complex size > 0 include_locked = no }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+	}
+	else = {
+		capital_scope = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+	}
+}
+ma_gf_add_civ_2 = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = ROOT
+				free_building_slots = { building = industrial_complex size > 1 include_locked = no }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = no } }
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+		}
+	}
+	else_if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = ROOT
+				free_building_slots = { building = industrial_complex size > 0 include_locked = no }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = no } }
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+		ma_gf_add_civ_1 = yes
+	}
+	else = {
+		capital_scope = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+		}
+	}
+}
+ma_gf_add_mil_1 = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = ROOT
+				free_building_slots = { building = arms_factory size > 0 include_locked = no }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { free_building_slots = { building = arms_factory size > 0 include_locked = no } }
+			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		}
+	}
+	else = {
+		capital_scope = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		}
+	}
+}
+
+# インフラ +1（首都と、ほかの2州）
+ma_gf_add_infra = {
+	capital_scope = {
+		if = {
+			limit = { free_building_slots = { building = infrastructure size > 0 } }
+			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		}
+	}
+	every_owned_state = {
+		limit = {
+			is_controlled_by = ROOT
+			is_capital = no
+			free_building_slots = { building = infrastructure size > 0 }
+		}
+		random_select_amount = 2
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+}
+
+# 火力発電所 +2段階（燃料に余りのあるもの：ガス→石炭→石油→石炭。ma_energy_ai_build と同じ順）
+ma_gf_add_thermal_2 = {
+	if = {
+		limit = {
+			check_variable = { resource@ma_gas > 7 }
+			any_owned_state = { is_controlled_by = ROOT check_variable = { building_level@ma_power_gas < 3 } }
+		}
+		random_owned_controlled_state = {
+			limit = { check_variable = { building_level@ma_power_gas < 3 } }
+			add_building_construction = { type = ma_power_gas level = 2 instant_build = yes }
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { resource@oil > 15 }
+			NOT = { check_variable = { resource@coal > 7 } }
+			any_owned_state = { is_controlled_by = ROOT check_variable = { building_level@ma_power_oil < 2 } }
+		}
+		random_owned_controlled_state = {
+			limit = { check_variable = { building_level@ma_power_oil < 2 } }
+			add_building_construction = { type = ma_power_oil level = 2 instant_build = yes }
+		}
+	}
+	else = {
+		random_owned_controlled_state = {
+			limit = { check_variable = { building_level@ma_power_coal < 3 } }
+			add_building_construction = { type = ma_power_coal level = 2 instant_build = yes }
+		}
+	}
+}
+
+ma_gf_add_renewable_2 = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_renewable < 4 } }
+		add_building_construction = { type = ma_power_renewable level = 2 instant_build = yes }
+	}
+}
+
+ma_gf_add_hydro = {
+	random_owned_controlled_state = {
+		limit = {
+			has_state_flag = ma_hydro_site
+			check_variable = { building_level@ma_power_hydro < 2 }
+		}
+		add_building_construction = { type = ma_power_hydro level = 1 instant_build = yes }
+	}
+}
+
+ma_gf_add_nuclear = {
+	random_owned_controlled_state = {
+		limit = { check_variable = { building_level@ma_power_nuclear < 2 } }
+		add_building_construction = { type = ma_power_nuclear level = 1 instant_build = yes }
+	}
+}

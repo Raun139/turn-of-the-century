@@ -175,3 +175,5 @@
  ma_tech_crypto_sensor_2045:0 "暗号・解読・センサー（2045年）"
  ma_tech_crypto_sensor_2045_desc:0 "暗号・解読とレーダーなどのセンサー。暗号化・解読が強くなり、レーダー基地を高いレベルまで建てられる。"
  ma_title_nuclear:0 "核兵器"
+ ma_cat_informatization:0 "情報化"
+ ma_cat_comms:0 "通信・ネットワーク"

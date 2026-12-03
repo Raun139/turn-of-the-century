@@ -40,7 +40,7 @@ LINES = [
          icons=["excavation1", "fuel_refining", "excavation2", "fuel_refining2", "excavation3",
                 "fuel_refining3", "excavation4", "fuel_refining4", "excavation5", "fuel_refining5"]),
     dict(folder="industry_folder", key="informatization", ja="情報化", en="Informatization",
-         cats=["industry"], ai=2,
+         cats=["industry", "ma_cat_informatization"], ai=2,
          effects=[("ma_growth_rate", 0.001)],
          # 国家財政のツールチップで「情報化の研究」として分けて表示するため、研究の有無からも数える
          # （ma_finance_effects.txt が modifier@ma_growth_rate からこの分を差し引いて別の行にする）
@@ -56,7 +56,7 @@ LINES = [
          desc_en="Computing power and its use in research and development. Increases research speed.",
          icons=["mechanical_computing", "computing_machine", "improved_computing_machine", "advanced_computing_machine"]),
     dict(folder="electronics_folder", key="comms", ja="通信・ネットワーク", en="Communications and Networks",
-         cats=["electronics"], ai=1,
+         cats=["electronics", "ma_cat_comms"], ai=1,
          effects=[("coordination_bonus", 0.01), ("land_reinforce_rate", 0.01), ("command_power_gain_mult", 0.03)],
          desc_ja="通信網とネットワーク化された指揮。部隊の連携と指揮力の回復が良くなる。",
          desc_en="Communication networks and networked command. Improves coordination and command power gain.",
@@ -99,3 +99,9 @@ def tech_icon(line, i):
 #   24.5%以上（高所得）→ 2000年型まで、8〜24.5%（上位中所得）→ 1995年型まで、それ未満 → 1990年型
 TIER_HIGH = 0.245
 TIER_MID = 0.08
+
+# 独自の研究カテゴリ（common/technology_tags/00_technology.txt に登録。研究ボーナスでまとめて指定するため）
+CATEGORY_LOC = [
+    ("ma_cat_informatization", "情報化", "Informatization"),
+    ("ma_cat_comms", "通信・ネットワーク", "Communications and Networks"),
+]

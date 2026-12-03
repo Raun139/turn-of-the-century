@@ -175,3 +175,5 @@
  ma_tech_crypto_sensor_2045:0 "Cryptology and Sensors (2045)"
  ma_tech_crypto_sensor_2045_desc:0 "Cryptology and sensors such as radar. Stronger encryption and decryption, and higher radar station levels."
  ma_title_nuclear:0 "Nuclear Weapons"
+ ma_cat_informatization:0 "Informatization"
+ ma_cat_comms:0 "Communications and Networks"

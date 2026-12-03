@@ -1,0 +1,10 @@
+# Millennium Age: 電力の独自modifier（スクリプトから modifier@<名前> で読む。energy-design.md）
+
+# 電力不足の罰則の補正。-0.25 なら罰則（建設速度・工場の出力の低下）が 25% 小さくなる。マイナスが有利
+# ma_energy_weekly で 不足率 ×(1 + 補正) にする（0〜2倍）
+ma_power_shortage_penalty = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}

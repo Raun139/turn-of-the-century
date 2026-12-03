@@ -31,3 +31,12 @@ ma_unemployment_base = {
 	precision = 1
 	category = country
 }
+
+# 教育水準の目標値の補正（国民精神などで使う。教育改革など）。3 なら目標値 +3。プラスが有利
+# 変数 ma_education_target（目標値そのもの）と区別するため _bonus を付けた
+ma_education_target_bonus = {
+	color_type = good
+	value_type = number
+	precision = 0
+	category = country
+}

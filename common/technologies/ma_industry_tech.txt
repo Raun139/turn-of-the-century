@@ -486,7 +486,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1990
 		folder = { name = industry_folder position = { x = 0 y = 0 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -498,7 +498,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1995
 		folder = { name = industry_folder position = { x = 0 y = 2 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -510,7 +510,7 @@ technologies = {
 		research_cost = 1
 		start_year = 2000
 		folder = { name = industry_folder position = { x = 0 y = 4 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -522,7 +522,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2005
 		folder = { name = industry_folder position = { x = 0 y = 6 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -534,7 +534,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2010
 		folder = { name = industry_folder position = { x = 0 y = 8 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -546,7 +546,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2015
 		folder = { name = industry_folder position = { x = 0 y = 10 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -558,7 +558,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2020
 		folder = { name = industry_folder position = { x = 0 y = 12 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -570,7 +570,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2025
 		folder = { name = industry_folder position = { x = 0 y = 14 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -582,7 +582,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2030
 		folder = { name = industry_folder position = { x = 0 y = 16 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -594,7 +594,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2035
 		folder = { name = industry_folder position = { x = 0 y = 18 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -606,7 +606,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2040
 		folder = { name = industry_folder position = { x = 0 y = 20 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -617,7 +617,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2045
 		folder = { name = industry_folder position = { x = 0 y = 22 } }
-		categories = { industry }
+		categories = { industry ma_cat_informatization }
 		ai_will_do = {
 			factor = 2
 			modifier = { factor = 2 is_major = yes }
@@ -774,7 +774,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1990
 		folder = { name = electronics_folder position = { x = 0 y = 0 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -788,7 +788,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1995
 		folder = { name = electronics_folder position = { x = 0 y = 2 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -802,7 +802,7 @@ technologies = {
 		research_cost = 1
 		start_year = 2000
 		folder = { name = electronics_folder position = { x = 0 y = 4 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -816,7 +816,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2005
 		folder = { name = electronics_folder position = { x = 0 y = 6 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -830,7 +830,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2010
 		folder = { name = electronics_folder position = { x = 0 y = 8 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -844,7 +844,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2015
 		folder = { name = electronics_folder position = { x = 0 y = 10 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -858,7 +858,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2020
 		folder = { name = electronics_folder position = { x = 0 y = 12 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -872,7 +872,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2025
 		folder = { name = electronics_folder position = { x = 0 y = 14 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -886,7 +886,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2030
 		folder = { name = electronics_folder position = { x = 0 y = 16 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -900,7 +900,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2035
 		folder = { name = electronics_folder position = { x = 0 y = 18 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -914,7 +914,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2040
 		folder = { name = electronics_folder position = { x = 0 y = 20 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }
@@ -927,7 +927,7 @@ technologies = {
 		research_cost = 1.5
 		start_year = 2045
 		folder = { name = electronics_folder position = { x = 0 y = 22 } }
-		categories = { electronics }
+		categories = { electronics ma_cat_comms }
 		ai_will_do = {
 			factor = 1
 			modifier = { factor = 2 is_major = yes }

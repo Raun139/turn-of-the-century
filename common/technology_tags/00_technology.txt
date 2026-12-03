@@ -14,6 +14,8 @@ technology_categories = {
 	ma_cat_land_aircraft
 	ma_cat_carrier_aircraft
 	ma_cat_nuclear
+	ma_cat_informatization
+	ma_cat_comms
 	light_air
 	medium_air
 	heavy_air
