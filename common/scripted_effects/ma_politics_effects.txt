@@ -1,0 +1,68 @@
+###############################################################
+# Turn of the Century - 議会の状態
+#   ma_parliament  1 = 多数派 / 2 = ねじれ / 3 = 少数派（history で設定。省略時 1）
+#   表示と効果は国民精神（ma_parliament_divided / ma_parliament_minority）。効果は政治力の獲得のみ
+#   選挙のない国、共産主義・イスラム主義・権威主義の政権は、常に 1（議会を政権が押さえている）
+# 変えるときは ma_parliament を書き換えてから ma_parliament_refresh = yes を呼ぶ
+###############################################################
+
+ma_parliament_refresh = {
+	if = { limit = { NOT = { has_variable = ma_parliament } } set_variable = { ma_parliament = 1 } }
+	if = {
+		limit = {
+			OR = {
+				has_elections = no
+				has_government = communist
+				has_government = islamist
+				has_government = authoritarian
+			}
+		}
+		set_variable = { ma_parliament = 1 }
+	}
+	if = { limit = { has_idea = ma_parliament_divided } remove_ideas = ma_parliament_divided }
+	if = { limit = { has_idea = ma_parliament_minority } remove_ideas = ma_parliament_minority }
+	if = {
+		limit = { check_variable = { ma_parliament = 2 } }
+		add_ideas = ma_parliament_divided
+	}
+	else_if = {
+		limit = { check_variable = { ma_parliament = 3 } }
+		add_ideas = ma_parliament_minority
+	}
+}
+
+# 選挙の結果から決める（ma_election.1 から呼ぶ。temp ma_best = 勝った党の支持率 0〜1）
+#   40%以上 → 多数派、30〜40% → ねじれ、30%未満 → 少数派
+#   大統領制の中間選挙や連立の組み替えは、その国の単位でイベントとして作る
+ma_parliament_from_election = {
+	if = {
+		limit = { check_variable = { ma_best > 0.399 } }
+		set_variable = { ma_parliament = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { ma_best > 0.299 } }
+		set_variable = { ma_parliament = 2 }
+	}
+	else = {
+		set_variable = { ma_parliament = 3 }
+	}
+	ma_parliament_refresh = yes
+}
+
+# 与党の支持率を3ポイント下げる（不人気な改革など）
+ma_ruling_party_popularity_down_3 = {
+	if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = -0.03 } }
+	else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = -0.03 } }
+	else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = -0.03 } }
+	else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = -0.03 } }
+	else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = -0.03 } }
+	else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = -0.03 } }
+	else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = -0.03 } }
+}
+
+# 労働市場改革への反発（汎用・国固有の改革の両方で使う）
+ma_labor_reform_backlash = {
+	if = { limit = { has_idea = ma_labor_reform_protests } remove_ideas = ma_labor_reform_protests }
+	add_timed_idea = { idea = ma_labor_reform_protests days = 365 }
+	ma_ruling_party_popularity_down_3 = yes
+}

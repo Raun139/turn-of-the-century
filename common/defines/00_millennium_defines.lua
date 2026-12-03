@@ -9,3 +9,10 @@ NDefines.NProduction.ENERGY_SCALING_COST_BY_FACTORY_COUNT = 0.0
 NDefines.NProduction.ENERGY_COST_CAP = 0.0
 -- 資源ごとのAIの輸入条件（oil, aluminium, rubber, tungsten, steel, chromium, coal, ma_gas）
 NDefines.NAI.MIN_FACTORIES_TO_WANT_TO_IMPORT = { 0, 0, 0, 0, 0, 0, 0, 0 }
+
+-- ===== 諜報機関（AIのアップグレード頻度） =====
+-- バニラの式：AGENCY_AI_BASE_NUM_FACTORIES <= 民需工場 - アップグレード数 × AGENCY_AI_PER_UPGRADE_FACTORIES ならアップグレードする
+-- バニラ（25 / 6）は1936年の工場数向け。2000年は工場が多く、アメリカ（民需約135）は約18回分の余裕があり、
+-- 民需5つを使うアップグレード（30日）をほぼずっと続けていた。工場数の規模に合わせて上げる
+NDefines.NOperatives.AGENCY_AI_BASE_NUM_FACTORIES = 80.0
+NDefines.NOperatives.AGENCY_AI_PER_UPGRADE_FACTORIES = 20.0

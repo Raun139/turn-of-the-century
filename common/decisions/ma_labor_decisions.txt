@@ -1,0 +1,116 @@
+#####################################################################
+# Turn of the Century - 労働市場（汎用）
+# 自然失業率を下げる手段。全ての国が使える控えめな版。
+# ■ 労働市場改革（ma_labor_reform 0→3）: 1段階ごとに構造的な失業率 -12%（2年ほどかけて効く）。
+#   不人気：安定度 -5%（1年）、与党の支持率 -3。少数与党のときは実行できない。
+# ■ 職業訓練（ma_labor_training 0→2）: 1段階ごとに構造的な失業率 -6%。社会支出が GDP の 0.5% 増える。不人気にはならない。
+# ■ 国固有の改革（例：ドイツのハルツ改革）を持つ国は history で country flag ma_custom_labor_reform を立てる。
+#   すると汎用の労働市場改革は見えなくなり、国固有のディシジョンが同じ ma_labor_reform を上げる。
+# ■ AI は使わない（史実にない改革を AI が起こさないため）。国固有の版で史実の時期に実行させる。
+#####################################################################
+
+ma_labor_category = {
+
+	ma_labor_reform_1 = {
+		icon = generic_political_discourse
+		visible = {
+			NOT = { has_country_flag = ma_custom_labor_reform }
+			check_variable = { ma_labor_reform < 1 }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ma_labor_not_minority_tt
+				NOT = { check_variable = { ma_parliament = 3 } }
+			}
+		}
+		cost = 100
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ma_labor_reform = 1 }
+			custom_effect_tooltip = ma_labor_reform_effect_tt
+			ma_labor_reform_backlash = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ma_labor_reform_2 = {
+		icon = generic_political_discourse
+		visible = {
+			NOT = { has_country_flag = ma_custom_labor_reform }
+			check_variable = { ma_labor_reform > 0 }
+			check_variable = { ma_labor_reform < 2 }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ma_labor_not_minority_tt
+				NOT = { check_variable = { ma_parliament = 3 } }
+			}
+			NOT = { has_idea = ma_labor_reform_protests }
+		}
+		cost = 150
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ma_labor_reform = 1 }
+			custom_effect_tooltip = ma_labor_reform_effect_tt
+			ma_labor_reform_backlash = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ma_labor_reform_3 = {
+		icon = generic_political_discourse
+		visible = {
+			NOT = { has_country_flag = ma_custom_labor_reform }
+			check_variable = { ma_labor_reform > 1 }
+			check_variable = { ma_labor_reform < 3 }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ma_labor_not_minority_tt
+				NOT = { check_variable = { ma_parliament = 3 } }
+			}
+			NOT = { has_idea = ma_labor_reform_protests }
+		}
+		cost = 200
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ma_labor_reform = 1 }
+			custom_effect_tooltip = ma_labor_reform_effect_tt
+			ma_labor_reform_backlash = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ma_labor_training_1 = {
+		icon = generic_industry
+		visible = {
+			check_variable = { ma_labor_training < 1 }
+		}
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ma_labor_training = 1 }
+			add_to_variable = { ma_social_ratio = 0.005 }
+			custom_effect_tooltip = ma_labor_training_effect_tt
+			ma_finance_calc = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	ma_labor_training_2 = {
+		icon = generic_industry
+		visible = {
+			check_variable = { ma_labor_training > 0 }
+			check_variable = { ma_labor_training < 2 }
+		}
+		cost = 75
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ma_labor_training = 1 }
+			add_to_variable = { ma_social_ratio = 0.005 }
+			custom_effect_tooltip = ma_labor_training_effect_tt
+			ma_finance_calc = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

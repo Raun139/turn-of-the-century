@@ -148,7 +148,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_gdp_label"
-			position = { x = 28 y = 115 }
+			position = { x = 28 y = 113 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_GDP_LABEL"
 			maxWidth = 170
@@ -157,7 +157,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_gdp_value"
-			position = { x = 201 y = 115 }
+			position = { x = 201 y = 113 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_GDP_VALUE"
 			maxWidth = 229
@@ -166,7 +166,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_productivity_label"
-			position = { x = 28 y = 141 }
+			position = { x = 28 y = 135 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_PRODUCTIVITY_LABEL"
 			maxWidth = 170
@@ -175,7 +175,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_productivity_value"
-			position = { x = 201 y = 141 }
+			position = { x = 201 y = 135 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_PRODUCTIVITY_VALUE"
 			maxWidth = 229
@@ -184,7 +184,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_growth_label"
-			position = { x = 28 y = 167 }
+			position = { x = 28 y = 157 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_GROWTH_LABEL"
 			maxWidth = 170
@@ -193,7 +193,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_growth_value"
-			position = { x = 201 y = 167 }
+			position = { x = 201 y = 157 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_GROWTH_VALUE"
 			maxWidth = 229
@@ -202,7 +202,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_education_level_label"
-			position = { x = 28 y = 193 }
+			position = { x = 28 y = 179 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_EDUCATION_LEVEL_LABEL"
 			maxWidth = 170
@@ -211,7 +211,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_education_level_value"
-			position = { x = 201 y = 193 }
+			position = { x = 201 y = 179 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_EDUCATION_LEVEL_VALUE"
 			maxWidth = 229
@@ -220,7 +220,7 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_energy_label"
-			position = { x = 28 y = 219 }
+			position = { x = 28 y = 201 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_ENERGY_LABEL"
 			maxWidth = 170
@@ -229,9 +229,27 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "ma_fin_energy_value"
-			position = { x = 201 y = 219 }
+			position = { x = 201 y = 201 }
 			font = "hoi_16mbs"
 			text = "MA_FIN_ENERGY_VALUE"
+			maxWidth = 229
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_unemployment_label"
+			position = { x = 28 y = 223 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_UNEMPLOYMENT_LABEL"
+			maxWidth = 170
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "ma_fin_unemployment_value"
+			position = { x = 201 y = 223 }
+			font = "hoi_16mbs"
+			text = "MA_FIN_UNEMPLOYMENT_VALUE"
 			maxWidth = 229
 			maxHeight = 22
 			format = left
@@ -808,33 +826,39 @@ guiTypes = {
 		# ---- マウスオーバーの説明（透明な当たり判定） ----
 		iconType = {
 			name = "ma_fin_gdp_hit"
-			position = { x = 28 y = 114 }
+			position = { x = 28 y = 112 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_GDP_DESC"
 		}
 		iconType = {
 			name = "ma_fin_productivity_hit"
-			position = { x = 28 y = 140 }
+			position = { x = 28 y = 134 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_PRODUCTIVITY_DESC"
 		}
 		iconType = {
 			name = "ma_fin_growth_hit"
-			position = { x = 28 y = 166 }
+			position = { x = 28 y = 156 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_GROWTH_DESC"
 		}
 		iconType = {
 			name = "ma_fin_education_level_hit"
-			position = { x = 28 y = 192 }
+			position = { x = 28 y = 178 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_EDUCATION_LEVEL_DESC"
 		}
 		iconType = {
 			name = "ma_fin_energy_hit"
-			position = { x = 28 y = 218 }
+			position = { x = 28 y = 200 }
 			spriteType = "GFX_ma_fin_hit_info"
 			pdx_tooltip = "MA_FIN_ENERGY_DESC"
+		}
+		iconType = {
+			name = "ma_fin_unemployment_hit"
+			position = { x = 28 y = 222 }
+			spriteType = "GFX_ma_fin_hit_info"
+			pdx_tooltip = "MA_FIN_UNEMPLOYMENT_DESC"
 		}
 		iconType = {
 			name = "ma_fin_personal_hit"

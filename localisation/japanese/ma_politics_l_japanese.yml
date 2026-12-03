@@ -1,0 +1,5 @@
+﻿l_japanese:
+ ma_parliament_divided:0 "ねじれ議会"
+ ma_parliament_divided_desc:0 "与党は議会の一部しか押さえておらず、法案を通すたびに野党との調整が必要になる。"
+ ma_parliament_minority:0 "少数与党"
+ ma_parliament_minority_desc:0 "与党は議会で多数を持っておらず、政権運営のたびに野党の協力を取り付けなければならない。"

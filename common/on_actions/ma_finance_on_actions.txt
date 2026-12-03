@@ -4,13 +4,19 @@ on_actions = {
 			if = {
 				limit = { NOT = { has_global_flag = ma_finance_started } }
 				set_global_flag = ma_finance_started
-				set_variable = { global.ma_frontier_productivity = 0 }
+				set_variable = { global.ma_frontier_gdppc = 0 }
+				set_global_flag = ma_frontier_v3
 				every_country = {
 					ma_finance_init = yes
 				}
 				# 全ての国の初期化が終わってから、確定したフロンティアで計算し直す
 				every_country = {
 					ma_finance_calc = yes
+				}
+				# 発展段階の国民精神を開始時から付ける（フロンティアが確定した後）
+				every_country = {
+					ma_finance_calc = yes
+					ma_finance_development_stage = yes
 				}
 			}
 		}

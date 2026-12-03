@@ -1,0 +1,5 @@
+﻿l_english:
+ ma_parliament_divided:0 "Divided Government"
+ ma_parliament_divided_desc:0 "The governing party controls only part of the legislature and must bargain with the opposition to pass every bill."
+ ma_parliament_minority:0 "Minority Government"
+ ma_parliament_minority_desc:0 "The governing party has no majority in the legislature and must win the opposition's support to govern."

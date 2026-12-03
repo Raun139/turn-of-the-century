@@ -1,0 +1,27 @@
+# 議会の状態（変数 ma_parliament から付け外しする。common/scripted_effects/ma_politics_effects.txt）
+# 効果は政治力の獲得だけ（財政ボタンのコストには影響しない）
+ideas = {
+	country = {
+		# ねじれ：与党が議会の片方の院、または大統領と議会の一部しか押さえていない
+		ma_parliament_divided = {
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.10
+			}
+		}
+		# 労働市場改革への反発（1年）。反発が続く間は次の段階の改革を実行できない
+		ma_labor_reform_protests = {
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		# 少数与党：与党が議会で多数を持たない
+		ma_parliament_minority = {
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.20
+			}
+		}
+	}
+}

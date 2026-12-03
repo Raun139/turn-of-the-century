@@ -2,11 +2,12 @@
 # picture は未設定（必要ならバニラまたは自作の GFX_idea_* を指定）
 ideas = {
 	country = {
-		# 頭脳流出: 研究速度 -5%、生産性成長率 -1%（成長率はスクリプト側で処理）
+		# 頭脳流出: 研究速度 -5%、生産性成長率 -1%
 		ma_brain_drain = {
 			removal_cost = -1
 			modifier = {
 				research_speed_factor = -0.05
+				ma_growth_rate = -0.01
 			}
 		}
 		# 基軸通貨: 国債の金利 -1%（アメリカ）
@@ -33,18 +34,53 @@ ideas = {
 				ma_interest_rate = 0.02
 			}
 		}
-		# デフレ不況（日本の開始時など）: 生産性成長率 -1%（スクリプト側で処理）
+		# デフレ不況（日本の開始時など）: 生産性成長率 -1%
 		ma_deflation_recession = {
 			removal_cost = -1
 			modifier = {
 				consumer_goods_factor = 0.02
+				ma_growth_rate = -0.01
 			}
 		}
-		# 資本流出: 建設速度 -10%、生産性成長率 -1%（成長率はスクリプト側で処理）
+		# 資本流出: 建設速度 -10%、生産性成長率 -1%
 		ma_capital_flight = {
 			removal_cost = -1
 			modifier = {
 				production_speed_buildings_factor = -0.10
+				ma_growth_rate = -0.01
+			}
+		}
+		# 柔軟な労働市場（アメリカ）: 解雇しやすく雇いやすい。基礎失業率 -1.5%
+		ma_flexible_labor_market = {
+			removal_cost = -1
+			modifier = {
+				ma_unemployment_base = -0.015
+			}
+		}
+		# 終身雇用（日本）: 大企業が不況でも雇用を守る慣行。基礎失業率 -2%
+		ma_lifetime_employment = {
+			removal_cost = -1
+			modifier = {
+				ma_unemployment_base = -0.02
+			}
+		}
+		# 発展段階（ma_finance_development_stage で毎月付け外し）
+		ma_stage_emerging = {
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.40
+			}
+		}
+		ma_stage_developing = {
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.70
+			}
+		}
+		ma_stage_least_developed = {
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.30
 			}
 		}
 	}

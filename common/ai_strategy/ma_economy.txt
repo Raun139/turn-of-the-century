@@ -1,0 +1,19 @@
+# Turn of the Century: 平時のAIの工場建設（2026-12-03）
+# バニラのAIは第二次大戦前の軍拡を前提に軍需工場を建て続ける。2000年代の平時にはそぐわないので、
+# 戦争していない間は「軍需工場を民需工場に対してどれだけ持ちたいか」の比率を下げる。
+# 戦争中、または世界緊張度が高いとき（50%以上）は外れる。
+# 経緯：最初は build_building に負の値（-100）を入れたが、build_building は正の値の候補から選ぶ仕組みで、
+#   負の値は効かなかった（観戦でアメリカが軍需工場を11か所も建設の列に入れていた）。
+#   バニラが戦争準備で軍需工場を増やすときに使う added_military_to_civilian_factory_ratio（+20〜+50）を、平時は負にして使う。
+ma_peacetime_no_arms_buildup = {
+	allowed = { always = yes }
+	enable = {
+		has_war = no
+		threat < 0.5
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = -100
+	}
+}

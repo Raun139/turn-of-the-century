@@ -20,8 +20,8 @@
 #   標準以上: 効果 = (r - 1) × 0.5   （増やすほど効きが鈍る。2.5倍で頭打ち +0.75）
 #
 # ■ 基礎成長率（国ごとの固定値ではなく毎月計算する。キャッチアップ）
-#   基礎成長率 = 1.5% + 5% × (1 - 生産性 / フロンティア) × 教育係数
-#   フロンティア = 全ての国の中で最も高い生産性（グローバル変数 ma_frontier_productivity）
+#   基礎成長率 = 1.5% + 5% × (1 - 1人あたりGDP / フロンティア) × 教育係数
+#   フロンティア = GDP5000億ドル以上の国の中で最も高い1人あたりGDP（グローバル変数 ma_frontier_gdppc）
 #   教育係数 = 教育水準 / 50（0〜1.5）。教育の低い国は先進国の技術を取り込みにくい
 #   国固有の事情（日本のデフレ不況など）はナショナルスピリットで上下させる
 #
@@ -40,8 +40,13 @@
 ###############################################################
 
 # 工場数の加重合計 → temp ma_w
+#   貿易で受け取った民需工場は数えない（2026-12-03：アメリカが貿易で民需工場+61を受け取り、GDPが1年で6割増えた）
+#   民需工場 = 支配している州の工場の合計（貿易・関係・補正による増減を含まない）- 軍需工場 - 造船所
 ma_finance_weighted_factories = {
-	set_temp_variable = { ma_w = num_of_civilian_factories }
+	set_temp_variable = { ma_w = num_of_controlled_factories }
+	subtract_from_temp_variable = { ma_w = num_of_military_factories }
+	subtract_from_temp_variable = { ma_w = num_of_naval_factories }
+	clamp_temp_variable = { var = ma_w min = 0 max = 100000 }
 	set_temp_variable = { ma_w_mil = num_of_military_factories }
 	multiply_temp_variable = { ma_w_mil = 0.7 }
 	add_to_temp_variable = { ma_w = ma_w_mil }
@@ -51,12 +56,47 @@ ma_finance_weighted_factories = {
 }
 
 # フロンティア（最も高い生産性）の更新
-ma_finance_update_frontier = {
-	if = {
-		limit = { check_variable = { ma_productivity > global.ma_frontier_productivity } }
-		set_temp_variable = { ma_t = ma_productivity }
-		set_variable = { global.ma_frontier_productivity = ma_t }
+#   ※2026-12-03 改訂：比べる指標を「工場あたりGDP」から「1人あたりGDP」に変えた。
+#     工場の数は国によって現実の設備の量と対応しておらず（日本などは工場のわりにGDPが大きい）、工場あたりGDPでは先進国どうしでも差が出て、
+#     アメリカが「新興国」と判定されていた。1人あたりGDPなら国際比較の普通の指標で、2000年の値もそのまま使える
+#   1人あたりGDP ma_gdp_pc（千ドル）= GDP（10億ドル）/ 人口（百万人）。人口は支配している州の人口の合計
+#   フロンティア global.ma_frontier_gdppc = GDP 5000億ドル以上の国の中で最も高い1人あたりGDP（各国が更新、下がらない）
+
+# 人口（百万人）→ ma_population。支配している州の人口の合計
+ma_finance_count_population = {
+	set_temp_variable = { ma_pop = 0 }
+	every_controlled_state = {
+		add_to_temp_variable = { ma_pop = state_population_k }
 	}
+	divide_temp_variable = { ma_pop = 1000 }
+	set_variable = { ma_population = ma_pop }
+}
+
+# 1人あたりGDPとフロンティアの更新（ma_finance_calc の GDP の計算の後に呼ぶ）
+ma_finance_update_frontier = {
+	if = { limit = { NOT = { has_variable = ma_population } } ma_finance_count_population = yes }
+	set_variable = { ma_gdp_pc = 0 }
+	if = {
+		limit = { check_variable = { ma_population > 0.01 } }
+		set_variable = { ma_gdp_pc = ma_gdp }
+		divide_variable = { ma_gdp_pc = ma_population }
+	}
+	if = {
+		limit = {
+			check_variable = { ma_gdp > 499.9 }
+			check_variable = { ma_gdp_pc > global.ma_frontier_gdppc }
+		}
+		set_temp_variable = { ma_t = ma_gdp_pc }
+		set_variable = { global.ma_frontier_gdppc = ma_t }
+	}
+	# 最も豊かな国との比（発展段階・追いつき分・格付けに使う）
+	set_variable = { ma_dev_ratio = 1 }
+	if = {
+		limit = { check_variable = { global.ma_frontier_gdppc > 0 } }
+		set_variable = { ma_dev_ratio = ma_gdp_pc }
+		divide_variable = { ma_dev_ratio = global.ma_frontier_gdppc }
+	}
+	clamp_variable = { var = ma_dev_ratio min = 0 max = 1 }
 }
 
 # 支出の効果カーブ
@@ -137,7 +177,7 @@ ma_finance_init = {
 	else = {
 		set_variable = { ma_productivity = 15 }
 	}
-	ma_finance_update_frontier = yes
+	ma_finance_count_population = yes
 
 	# 開始時の債務 = GDP × 開始債務比率
 	set_variable = { ma_debt = ma_w }
@@ -161,6 +201,7 @@ ma_finance_init = {
 	clamp_variable = { var = ma_education_level min = 0 max = 100 }
 
 	add_dynamic_modifier = { modifier = ma_national_finance }
+	ma_unemployment_init = yes
 	set_country_flag = ma_finance_initialized
 	# 開始時の格付けは判定どおりにする（四半期ごとの1段階ずつの動きはその後から）
 	set_variable = { ma_credit_rating = 8 }
@@ -187,6 +228,7 @@ ma_finance_calc = {
 		add_to_variable = { ma_gdp_energy_factor = 0.8 }
 	}
 	multiply_variable = { ma_gdp = ma_gdp_energy_factor }
+	ma_finance_update_frontier = yes
 
 	# --- 支出の効果 ---
 	ma_finance_spending_effects = yes
@@ -210,14 +252,9 @@ ma_finance_calc = {
 	clamp_variable = { var = ma_edu_growth min = -0.02 max = 0.02 }
 
 	# --- 基礎成長率（キャッチアップ） ---
-	# 追いつき分 = 5% × (1 - 生産性 / フロンティア) × 教育係数
+	# 追いつき分 = 5% × (1 - 1人あたりGDP / 最も豊かな国) × 教育係数
 	set_variable = { ma_catchup = 1 }
-	if = {
-		limit = { check_variable = { global.ma_frontier_productivity > 0 } }
-		set_temp_variable = { ma_t = ma_productivity }
-		divide_temp_variable = { ma_t = global.ma_frontier_productivity }
-		subtract_from_variable = { ma_catchup = ma_t }
-	}
+	subtract_from_variable = { ma_catchup = ma_dev_ratio }
 	clamp_variable = { var = ma_catchup min = 0 max = 1 }
 	multiply_variable = { ma_catchup = 0.05 }
 	set_temp_variable = { ma_t = ma_education_level }
@@ -228,7 +265,7 @@ ma_finance_calc = {
 	add_to_variable = { ma_growth_base = ma_catchup }
 
 	# --- 成長率 ---
-	# 基礎 - (個人税 - 40%)×0.03 - (法人税 - 35%)×0.04 + 教育 - 頭脳流出1% - 資本流出1% - デフレ不況1%
+	# 基礎 - (個人税 - 40%)×0.03 - (法人税 - 35%)×0.04 + 教育 + 国民精神などの補正
 	set_variable = { ma_growth = ma_growth_base }
 	set_temp_variable = { ma_t = ma_personal_tax }
 	subtract_from_temp_variable = { ma_t = 0.40 }
@@ -239,9 +276,9 @@ ma_finance_calc = {
 	multiply_temp_variable = { ma_t = 0.04 }
 	subtract_from_variable = { ma_growth = ma_t }
 	add_to_variable = { ma_growth = ma_edu_growth }
-	if = { limit = { has_idea = ma_brain_drain }    subtract_from_variable = { ma_growth = 0.01 } }
-	if = { limit = { has_idea = ma_capital_flight } subtract_from_variable = { ma_growth = 0.01 } }
-	if = { limit = { has_idea = ma_deflation_recession } subtract_from_variable = { ma_growth = 0.01 } }
+	# 国民精神などによる補正（独自modifier ma_growth_rate。頭脳流出・資本流出・デフレ不況・景気の精神など）
+	set_variable = { ma_growth_mod = modifier@ma_growth_rate }
+	add_to_variable = { ma_growth = ma_growth_mod }
 	clamp_variable = { var = ma_growth min = -0.05 max = 0.12 }
 
 	# --- 徴税効率（罰則のみ）= 1 + min(0, 行政支出の効果) × 0.3 ---
@@ -260,6 +297,11 @@ ma_finance_calc = {
 	set_variable = { ma_rev_corporate = ma_gdp }
 	multiply_variable = { ma_rev_corporate = ma_corporate_tax }
 	multiply_variable = { ma_rev_corporate = 0.10 }
+	# 課税ベースの補正（独自modifier ma_corporate_tax_base。バブルで企業利益が膨らむときなど）
+	set_temp_variable = { ma_t = modifier@ma_corporate_tax_base }
+	add_to_temp_variable = { ma_t = 1 }
+	clamp_temp_variable = { var = ma_t min = 0.2 max = 3 }
+	multiply_variable = { ma_rev_corporate = ma_t }
 	multiply_variable = { ma_rev_corporate = ma_tax_efficiency }
 
 	set_variable = { ma_revenue = ma_rev_personal }
@@ -358,6 +400,7 @@ ma_finance_calc = {
 	add_to_variable = { ma_mod_consumer = ma_t2 }
 	clamp_variable = { var = ma_mod_consumer min = -0.05 max = 0.25 }
 
+	ma_unemployment_calc = yes
 	ma_finance_display = yes
 }
 
@@ -483,13 +526,9 @@ ma_finance_rating_score = {
 
 	# 経済の発展度（最も進んだ国との生産性の比）: 30%未満 -1、12%未満 -2
 	set_variable = { ma_rating_pen_dev = 0 }
-	if = {
-		limit = { check_variable = { global.ma_frontier_productivity > 0 } }
-		set_temp_variable = { ma_t = ma_productivity }
-		divide_temp_variable = { ma_t = global.ma_frontier_productivity }
-		if = { limit = { check_variable = { ma_t < 0.12 } } set_variable = { ma_rating_pen_dev = 2 } }
-		else_if = { limit = { check_variable = { ma_t < 0.3 } } set_variable = { ma_rating_pen_dev = 1 } }
-	}
+	# 1人あたりGDPが最も豊かな国の2%未満で2、8%未満で1
+	if = { limit = { check_variable = { ma_dev_ratio < 0.02 } } set_variable = { ma_rating_pen_dev = 2 } }
+	else_if = { limit = { check_variable = { ma_dev_ratio < 0.08 } } set_variable = { ma_rating_pen_dev = 1 } }
 
 	set_variable = { ma_rating_target = 8 }
 	subtract_from_variable = { ma_rating_target = ma_rating_pen_debt }
@@ -565,6 +604,12 @@ ma_finance_flight_checks = {
 
 # 毎月の処理
 ma_finance_monthly = {
+	# フロンティアの数え方を変える前のセーブ向け：一度だけ0に戻して、各国が今月の値で数え直す
+	if = {
+		limit = { NOT = { has_global_flag = ma_frontier_v3 } }
+		set_global_flag = ma_frontier_v3
+		set_variable = { global.ma_frontier_gdppc = 0 }
+	}
 	if = {
 		limit = { NOT = { has_country_flag = ma_finance_initialized } }
 		ma_finance_init = yes
@@ -579,13 +624,16 @@ ma_finance_monthly = {
 		set_variable = { ma_credit_rating = ma_rating_target }
 	}
 
+	# 失業率の計算のため、先月のGDPを覚えておく
+	ma_unemployment_store_gdp = yes
+
 	# 生産性: += 生産性 × 成長率 / 12
 	set_temp_variable = { ma_t = ma_productivity }
 	multiply_temp_variable = { ma_t = ma_growth }
 	divide_temp_variable = { ma_t = 12 }
 	add_to_variable = { ma_productivity = ma_t }
 	clamp_variable = { var = ma_productivity min = 1 max = 2000 }
-	ma_finance_update_frontier = yes
+	ma_finance_count_population = yes
 
 	# 教育水準: += (目標値 - 教育水準) × 0.02
 	set_temp_variable = { ma_t = ma_education_target }
@@ -594,7 +642,14 @@ ma_finance_monthly = {
 	add_to_variable = { ma_education_level = ma_t }
 	clamp_variable = { var = ma_education_level min = 0 max = 100 }
 
+	# 失業率（2段構え）を導入する前のセーブデータ向け
+	if = {
+		limit = { NOT = { has_variable = ma_unemp_reform } }
+		ma_unemployment_init = yes
+	}
+
 	ma_finance_calc = yes
+	ma_unemployment_monthly = yes
 
 	# 債務: -= 財政収支 / 12
 	set_temp_variable = { ma_t = ma_balance }
@@ -604,4 +659,260 @@ ma_finance_monthly = {
 
 	ma_finance_flight_checks = yes
 	ma_finance_rating_monthly = yes
+	ma_finance_development_stage = yes
+}
+
+
+###############################################################
+# 失業率（2段構え）
+# ■ 上がり下がり（景気）
+#   目標値 = 自然失業率 + 工場の動き + 電力不足 + 国民精神（下限は自然失業率-3%、1%〜40%）
+#     工場の動き = -(工場数の年率の伸びの「最近（約4か月）」-「ふだん（約3年）」) × 0.5（-6%〜+3% の差まで）
+#       → 工場をいつも建て続けている国はずれにならず、急に工場を失ったとき（占領・爆撃）や急に増やしたときだけ動く
+#     電力不足 = -(GDPの電力係数 - 1) × 0.5（充足率80%なら係数0.96 → +2%。不足が続く間ずっと効く）
+#     国民精神 = -成長率の補正 ma_growth_mod × 0.8（景気の波・資本流出など）
+#   毎月 失業率 += (目標値 - 失業率) / 6
+# ■ 基礎失業率（自然失業率）= 基準 6%（全ての国で同じ）+ 国民精神 + 長引く失業 + 労働市場の改革（2%〜35%）
+#   国民精神：独自modifier ma_unemployment_base（国ごとの労働市場の事情。アメリカ「柔軟な労働市場」、日本「終身雇用」など）
+#   長引く失業 ma_unemp_hyst += (失業率 - 基礎失業率) × 0.01（毎月。-3%〜+6%）
+#   労働市場の改革 ma_unemp_reform は、行き先（改革1段階 -0.8%、職業訓練1段階 -0.4%）に毎月 1/24 ずつ近づく
+# ■ 効果
+#   安定度 -(失業率 - 自然失業率) × 2（-15%〜+5%）
+#   選挙のある国では、自然失業率より 1 / 2 / 4 ポイント超高いと与党の支持率が毎月 -0.2 / -0.4 / -0.8
+# ■ history で設定する値（省略可）
+#   ma_unemployment_start    開始時の失業率（省略時は基礎失業率）
+#   ma_labor_reform          労働市場改革の段階 0〜3（省略時 0）
+#   ma_labor_training        職業訓練の段階 0〜2（省略時 0）
+###############################################################
+
+ma_unemployment_init = {
+	if = { limit = { NOT = { has_variable = ma_labor_reform } } set_variable = { ma_labor_reform = 0 } }
+	if = { limit = { NOT = { has_variable = ma_labor_training } } set_variable = { ma_labor_training = 0 } }
+	# 改革の効果（開始時の段階の分はすでに効いているものとする）
+	ma_unemployment_reform_target = yes
+	set_variable = { ma_unemp_reform = ma_unemp_reform_target }
+	set_variable = { ma_unemp_hyst = 0 }
+	set_variable = { ma_gdp_dev_fast = 0 }
+	set_variable = { ma_gdp_dev_slow = 0 }
+	set_variable = { ma_gdp_cycle = 0 }
+	set_variable = { ma_unemployment = 0.06 }
+	ma_unemployment_calc = yes
+	if = {
+		limit = { has_variable = ma_unemployment_start }
+		set_variable = { ma_unemployment = ma_unemployment_start }
+	}
+	else = {
+		set_variable = { ma_unemployment = ma_unemployment_natural }
+	}
+	add_dynamic_modifier = { modifier = ma_unemployment_dm }
+	ma_unemployment_calc = yes
+}
+
+# 改革の効果の行き先 → ma_unemp_reform_target（労働市場改革1段階 -0.8%、職業訓練1段階 -0.4%）
+ma_unemployment_reform_target = {
+	set_variable = { ma_unemp_reform_target = ma_labor_reform }
+	multiply_variable = { ma_unemp_reform_target = -0.008 }
+	set_temp_variable = { ma_t = ma_labor_training }
+	multiply_temp_variable = { ma_t = -0.004 }
+	add_to_variable = { ma_unemp_reform_target = ma_t }
+}
+
+# 目標値と効果の計算（ma_finance_calc から呼ぶ。毎月の変化はしない）
+ma_unemployment_calc = {
+	if = {
+		limit = { has_variable = ma_unemployment }
+		# 基礎失業率（自然失業率）= 基準 6%（全国共通）+ 国民精神（ma_unemployment_base）+ 長引く失業 + 労働市場の改革
+		set_variable = { ma_unemp_base_spirit = modifier@ma_unemployment_base }
+		set_variable = { ma_unemployment_natural = 0.06 }
+		add_to_variable = { ma_unemployment_natural = ma_unemp_base_spirit }
+		add_to_variable = { ma_unemployment_natural = ma_unemp_hyst }
+		add_to_variable = { ma_unemployment_natural = ma_unemp_reform }
+		clamp_variable = { var = ma_unemployment_natural min = 0.02 max = 0.35 }
+
+		# 失業率への寄与（表示用の内訳を兼ねる）
+		#   工場の動き：工場数の伸びの最近とふだんの差 × -0.5
+		#   電力不足：GDPの電力係数の不足分（0〜-20%）× -0.5（不足が続く間ずっと効く）
+		#   国民精神：成長率の補正 × -0.8
+		set_variable = { ma_unemp_from_gdp = ma_gdp_cycle }
+		multiply_variable = { ma_unemp_from_gdp = -0.5 }
+		set_variable = { ma_unemp_from_power = 1 }
+		if = { limit = { has_variable = ma_gdp_energy_factor } set_variable = { ma_unemp_from_power = ma_gdp_energy_factor } }
+		subtract_from_variable = { ma_unemp_from_power = 1 }
+		multiply_variable = { ma_unemp_from_power = -0.5 }
+		set_variable = { ma_unemp_from_spirit = ma_growth_mod }
+		multiply_variable = { ma_unemp_from_spirit = -0.8 }
+
+		set_variable = { ma_unemployment_target = ma_unemployment_natural }
+		add_to_variable = { ma_unemployment_target = ma_unemp_from_gdp }
+		add_to_variable = { ma_unemployment_target = ma_unemp_from_power }
+		add_to_variable = { ma_unemployment_target = ma_unemp_from_spirit }
+		set_temp_variable = { ma_t = ma_unemployment_natural }
+		subtract_from_temp_variable = { ma_t = 0.03 }
+		clamp_temp_variable = { var = ma_t min = 0.01 max = 0.4 }
+		clamp_variable = { var = ma_unemployment_target min = 0.01 max = 0.4 }
+		if = {
+			limit = { check_variable = { ma_unemployment_target < ma_t } }
+			set_variable = { ma_unemployment_target = ma_t }
+		}
+
+		# 自然失業率との差 → 安定度
+		set_variable = { ma_unemployment_excess = ma_unemployment }
+		subtract_from_variable = { ma_unemployment_excess = ma_unemployment_natural }
+		set_variable = { ma_mod_stab_unemp = ma_unemployment_excess }
+		multiply_variable = { ma_mod_stab_unemp = -2 }
+		clamp_variable = { var = ma_mod_stab_unemp min = -0.15 max = 0.05 }
+	}
+}
+
+# GDPの動きを記録する（ma_finance_monthly で、生産性の更新より前に呼ぶ）
+ma_unemployment_store_gdp = {
+	# （旧版の名残。今は工場数を ma_unemployment_monthly の中で記録する）
+}
+
+# 毎月の変化（ma_finance_monthly で ma_finance_calc の後に呼ぶ）
+ma_unemployment_monthly = {
+	# --- 工場の動き（工場数の伸びの「最近」と「ふだん」の差） ---
+	# GDPの伸びで測っていた旧版のセーブ向け：ならした値をいったん捨てて測り直す
+	if = {
+		limit = { NOT = { has_variable = ma_wx_prev } }
+		clr_country_flag = ma_gdp_dev_started
+		set_variable = { ma_gdp_dev_fast = 0 }
+		set_variable = { ma_gdp_dev_slow = 0 }
+		set_variable = { ma_gdp_cycle = 0 }
+	}
+	ma_finance_weighted_factories = yes
+	if = {
+		limit = { check_variable = { ma_wx_prev > 0 } }
+		# 年率の伸び = (今月 - 先月) × 12 / 先月（掛けてから割る）
+		set_temp_variable = { ma_t = ma_w }
+		subtract_from_temp_variable = { ma_t = ma_wx_prev }
+		multiply_temp_variable = { ma_t = 12 }
+		divide_temp_variable = { ma_t = ma_wx_prev }
+		clamp_temp_variable = { var = ma_t min = -0.5 max = 0.5 }
+		# 最初の1回は、ならした値をその月の値で始める
+		if = {
+			limit = { NOT = { has_country_flag = ma_gdp_dev_started } }
+			set_country_flag = ma_gdp_dev_started
+			set_variable = { ma_gdp_dev_fast = ma_t }
+			set_variable = { ma_gdp_dev_slow = ma_t }
+		}
+		# 最近の動き（約4か月）: fast = fast × 0.75 + t × 0.25
+		multiply_variable = { ma_gdp_dev_fast = 0.75 }
+		set_temp_variable = { ma_t2 = ma_t }
+		multiply_temp_variable = { ma_t2 = 0.25 }
+		add_to_variable = { ma_gdp_dev_fast = ma_t2 }
+		# ふだんの伸び（約3年）: slow = slow × 0.97 + t × 0.03
+		multiply_variable = { ma_gdp_dev_slow = 0.97 }
+		set_temp_variable = { ma_t2 = ma_t }
+		multiply_temp_variable = { ma_t2 = 0.03 }
+		add_to_variable = { ma_gdp_dev_slow = ma_t2 }
+		set_variable = { ma_gdp_cycle = ma_gdp_dev_fast }
+		subtract_from_variable = { ma_gdp_cycle = ma_gdp_dev_slow }
+		clamp_variable = { var = ma_gdp_cycle min = -0.06 max = 0.03 }
+	}
+	set_variable = { ma_wx_prev = ma_w }
+
+	# --- 労働市場の改革の効果（2年ほどかけて行き先に近づく） ---
+	ma_unemployment_reform_target = yes
+	set_temp_variable = { ma_t = ma_unemp_reform_target }
+	subtract_from_temp_variable = { ma_t = ma_unemp_reform }
+	divide_temp_variable = { ma_t = 24 }
+	add_to_variable = { ma_unemp_reform = ma_t }
+
+	# --- 履歴効果 ---
+	set_temp_variable = { ma_t = ma_unemployment_excess }
+	multiply_temp_variable = { ma_t = 0.01 }
+	add_to_variable = { ma_unemp_hyst = ma_t }
+	clamp_variable = { var = ma_unemp_hyst min = -0.03 max = 0.06 }
+
+	ma_unemployment_calc = yes
+
+	# --- 失業率は目標値に近づく ---
+	set_temp_variable = { ma_t = ma_unemployment_target }
+	subtract_from_temp_variable = { ma_t = ma_unemployment }
+	divide_temp_variable = { ma_t = 6 }
+	add_to_variable = { ma_unemployment = ma_t }
+	clamp_variable = { var = ma_unemployment min = 0.01 max = 0.4 }
+	ma_unemployment_calc = yes
+
+	# 与党の支持率：自然失業率より 1 / 2 / 4 ポイント以上高いと、毎月 0.2 / 0.4 / 0.8 ポイント下がる
+	if = {
+		limit = {
+			has_elections = yes
+			check_variable = { ma_unemployment_excess > 0.01 }
+		}
+		if = {
+			limit = { check_variable = { ma_unemployment_excess > 0.04 } }
+			if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = -0.008 } }
+			else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = -0.008 } }
+			else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = -0.008 } }
+			else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = -0.008 } }
+			else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = -0.008 } }
+			else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = -0.008 } }
+			else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = -0.008 } }
+		}
+		else_if = {
+			limit = { check_variable = { ma_unemployment_excess > 0.02 } }
+			if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = -0.004 } }
+			else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = -0.004 } }
+			else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = -0.004 } }
+			else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = -0.004 } }
+			else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = -0.004 } }
+			else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = -0.004 } }
+			else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = -0.004 } }
+		}
+		else = {
+			if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = -0.002 } }
+			else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = -0.002 } }
+			else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = -0.002 } }
+			else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = -0.002 } }
+			else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = -0.002 } }
+			else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = -0.002 } }
+			else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = -0.002 } }
+		}
+	}
+}
+
+###############################################################
+# 発展段階の国民精神（2026-12-03）
+#   1人あたりGDPが最も豊かな国（GDP5000億ドル以上の国の中で）の何割かで段階を決め、民需工場の建設速度を上げる国民精神を付ける。
+#   HOI4 では建設力が民需工場の数に比例するため、何もしないと途上国も先進国も同じ割合でしか産業が増えない。
+#   現実には途上国のほうが設備を速く増やす（高い投資率・農村からの人の移動）ので、それを段階ごとの精神で表す。
+#   境目は2000年の世界銀行の所得区分（1人あたりGNI：低所得 755ドル以下、下位中所得 〜2,995ドル、上位中所得 〜9,265ドル、高所得それ以上）を
+#   最も豊かな国（約3.8万ドル）との比にしたもの。中国（約950ドル、下位中所得）とインド（約450ドル、低所得）の2000年の区分と一致する
+#     先進国（高所得）       24.5%以上 なし
+#     新興国（上位中所得）   8〜24.5%  民需工場の建設速度 +40%
+#     発展途上国（下位中所得）2〜8%    +70%
+#     低所得国               2%未満    +30%（資金・インフラ・人材の不足で伸び悩む。2000年代のインドの投資率が中国より低かったことにも合う）
+#   段階が上がるときは境目の1.1倍を越えてから変える（行ったり来たりを防ぐ）
+#   ma_dev_stage: 0 先進国 / 1 新興国 / 2 発展途上国 / 3 後発開発途上国
+###############################################################
+ma_finance_development_stage = {
+	set_temp_variable = { ma_r = ma_dev_ratio }
+	if = { limit = { NOT = { has_variable = ma_dev_stage } } set_variable = { ma_dev_stage = -1 } }
+	# 新しい段階（下がるときは境目そのまま、上がるときは境目の1.1倍を越えてから）
+	set_temp_variable = { ma_new = 0 }
+	if = { limit = { check_variable = { ma_r < 0.245 } } set_temp_variable = { ma_new = 1 } }
+	if = { limit = { check_variable = { ma_r < 0.08 } } set_temp_variable = { ma_new = 2 } }
+	if = { limit = { check_variable = { ma_r < 0.02 } } set_temp_variable = { ma_new = 3 } }
+	if = {
+		limit = {
+			check_variable = { ma_dev_stage > -1 }
+			check_variable = { ma_new < ma_dev_stage }
+		}
+		set_temp_variable = { ma_new = ma_dev_stage }
+		if = { limit = { check_variable = { ma_dev_stage = 3 } check_variable = { ma_r > 0.022 } } set_temp_variable = { ma_new = 2 } }
+		if = { limit = { check_variable = { ma_dev_stage = 2 } check_variable = { ma_r > 0.088 } } set_temp_variable = { ma_new = 1 } }
+		if = { limit = { check_variable = { ma_dev_stage = 1 } check_variable = { ma_r > 0.27 } } set_temp_variable = { ma_new = 0 } }
+	}
+	if = {
+		limit = { NOT = { check_variable = { ma_new = ma_dev_stage } } }
+		set_variable = { ma_dev_stage = ma_new }
+		if = { limit = { has_idea = ma_stage_emerging } remove_ideas = ma_stage_emerging }
+		if = { limit = { has_idea = ma_stage_developing } remove_ideas = ma_stage_developing }
+		if = { limit = { has_idea = ma_stage_least_developed } remove_ideas = ma_stage_least_developed }
+		if = { limit = { check_variable = { ma_dev_stage = 1 } } add_ideas = ma_stage_emerging }
+		if = { limit = { check_variable = { ma_dev_stage = 2 } } add_ideas = ma_stage_developing }
+		if = { limit = { check_variable = { ma_dev_stage = 3 } } add_ideas = ma_stage_least_developed }
+	}
 }

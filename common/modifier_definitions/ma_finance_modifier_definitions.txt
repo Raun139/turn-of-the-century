@@ -7,3 +7,27 @@ ma_interest_rate = {
 	precision = 1
 	category = country
 }
+
+# 生産性成長率の補正（国民精神などで使う。景気の波・バブル・金融緩和など）。プラスが有利
+ma_growth_rate = {
+	color_type = good
+	value_type = percentage
+	precision = 1
+	category = country
+}
+
+# 法人税の課税ベースの補正（0.2 なら法人税収 +20%。バブルで企業利益が膨らむときなど）。プラスが有利
+ma_corporate_tax_base = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+# 基礎失業率（自然失業率）の補正。基準 6%（全ての国で同じ）に足す。国ごとの労働市場の事情を国民精神で表す。プラスが不利
+ma_unemployment_base = {
+	color_type = bad
+	value_type = percentage
+	precision = 1
+	category = country
+}

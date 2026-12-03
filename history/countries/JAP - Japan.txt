@@ -34,6 +34,11 @@ set_variable = { ma_health_ratio = 0.06 }
 set_variable = { ma_social_ratio = 0.13 }
 set_variable = { ma_debt_ratio_start = 1.35 }
 add_ideas = ma_domestic_bond_holding # 国債の国内保有（金利 -2%）
+# 失業率（2000年 4.7%。基礎失業率は 6% - 終身雇用 2% = 4%。デフレ不況で上回っている）
+add_ideas = ma_lifetime_employment
+set_variable = { ma_unemployment_start = 0.047 }
+# 議会：自民・自由・公明の連立で衆参とも多数 → 多数派
+set_variable = { ma_parliament = 1 }
 set_variable = { ma_education_start = 65 }
 # デフレ不況（2000年1月から4年間。景気回復のイベントに置き換えてもよい）
 add_timed_idea = { idea = ma_deflation_recession days = 1461 }

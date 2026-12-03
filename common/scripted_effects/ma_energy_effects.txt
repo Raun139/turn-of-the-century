@@ -403,10 +403,9 @@ ma_energy_set_mix = {
 }
 
 # 需要（工場数）→ temp ma_e_demand
+# 需要 = 支配している州にある工場の数（民需・軍需・造船所）。貿易で受け取った民需工場は、自国に建っていないので数えない
 ma_energy_count_demand = {
-	set_temp_variable = { ma_e_demand = num_of_civilian_factories }
-	add_to_temp_variable = { ma_e_demand = num_of_military_factories }
-	add_to_temp_variable = { ma_e_demand = num_of_naval_factories }
+	set_temp_variable = { ma_e_demand = num_of_controlled_factories }
 }
 
 # 開始時の発電所の配置（国ごとに1回）
@@ -814,30 +813,46 @@ ma_energy_weekly = {
 	}
 }
 
-# AIの発電所の建設: 燃料に余りのあるものを優先
+# AIの発電所の建設: 不足分に見合う数をまとめて建てる（1回に最大6段階、90日に1回）
+#   段階の数 = (需要 × 1.05 - 発電量) / 4 + 1。燃料に余りのあるものを優先し、1段階ごとに燃料の余りを減らして選び直す
+#   （2026-12-03：120日に1段階だけでは、AIが工場を増やす速さに追いつかず、アメリカが1年で充足率71%まで落ちた）
 ma_energy_ai_build = {
-	set_country_flag = { flag = ma_energy_ai_building days = 120 value = 1 }
+	set_country_flag = { flag = ma_energy_ai_building days = 90 value = 1 }
+	set_temp_variable = { ma_n = ma_power_demand }
+	multiply_temp_variable = { ma_n = 1.05 }
+	subtract_from_temp_variable = { ma_n = ma_power_supply }
+	divide_temp_variable = { ma_n = 4 }
+	add_to_temp_variable = { ma_n = 1 }
+	round_temp_variable = ma_n
+	clamp_temp_variable = { var = ma_n min = 1 max = 6 }
 	set_temp_variable = { ma_t_coal = resource@coal }
 	set_temp_variable = { ma_t_gas = resource@ma_gas }
 	set_temp_variable = { ma_t_oil = resource@oil }
-	if = {
-		limit = { check_variable = { ma_t_gas > 7 } }
-		ma_energy_ai_queue_gas = yes
-	}
-	else_if = {
-		limit = { check_variable = { ma_t_coal > 7 } }
-		ma_energy_ai_queue_coal = yes
-	}
-	else_if = {
-		limit = { check_variable = { ma_t_oil > 15 } }
-		ma_energy_ai_queue_oil = yes
-	}
-	else_if = {
-		limit = { date > 2010.1.1 }
-		ma_energy_ai_queue_renewable = yes
-	}
-	else = {
-		ma_energy_ai_queue_coal = yes
+	while_loop_effect = {
+		limit = { check_variable = { ma_n > 0 } }
+		subtract_from_temp_variable = { ma_n = 1 }
+		if = {
+			limit = { check_variable = { ma_t_gas > 7 } }
+			ma_energy_ai_queue_gas = yes
+			subtract_from_temp_variable = { ma_t_gas = 8 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_t_coal > 7 } }
+			ma_energy_ai_queue_coal = yes
+			subtract_from_temp_variable = { ma_t_coal = 8 }
+		}
+		else_if = {
+			limit = { check_variable = { ma_t_oil > 15 } }
+			ma_energy_ai_queue_oil = yes
+			subtract_from_temp_variable = { ma_t_oil = 8 }
+		}
+		else_if = {
+			limit = { date > 2010.1.1 }
+			ma_energy_ai_queue_renewable = yes
+		}
+		else = {
+			ma_energy_ai_queue_coal = yes
+		}
 	}
 }
 ma_energy_ai_queue_coal = {

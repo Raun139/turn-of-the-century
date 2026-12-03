@@ -1,0 +1,6 @@
+# 労働市場（汎用）。国固有の改革を持つ国は、国固有のディシジョンが同じ変数 ma_labor_reform を上げる
+ma_labor_category = {
+	icon = generic_industry
+	allowed = { always = yes }
+	priority = 50
+}

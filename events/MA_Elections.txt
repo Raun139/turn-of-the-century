@@ -105,6 +105,9 @@ country_event = {
 		else = {
 			country_event = { id = ma_election.3 }
 		}
+
+		# 議会の状態を選挙結果から決める（common/scripted_effects/ma_politics_effects.txt）
+		ma_parliament_from_election = yes
 	}
 }
 

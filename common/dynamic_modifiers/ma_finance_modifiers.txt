@@ -13,3 +13,11 @@ ma_national_finance = {
 	production_speed_arms_factory_factor = ma_mod_military
 	production_speed_dockyard_factor = ma_mod_military
 }
+
+# 失業率（自然失業率より高いと安定度が下がる）。内訳が見えるよう財政とは別の項目にする
+ma_unemployment_dm = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+
+	stability_factor = ma_mod_stab_unemp
+}
