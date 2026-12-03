@@ -188,3 +188,14 @@ LES = {
 	}
 	surnames = { Mosisili Mokhehle Jonathan Thabane Metsing Lekhanya Sekhonyana Moshoeshoe Majoro Mokhothu Rakuoane Ramaema Letsie Seeiso Phoofolo Mahao Molapo Sekoati Mohale Nkuebe }
 }
+
+# ターリバーン：パシュトゥーンの人名
+TAL = {
+	male = {
+		names = { Mohammad Abdul Ahmad Akhtar Amir Baradar Dadullah Fazel Ghulam Habibullah Haqqani Hasan Hibatullah Jalaluddin Khairullah Mansour Mohammed Mullah Muttawakil Nooruddin Obaidullah Qayyum Rahmatullah Sadiq Sharif Wakil Yaqub Zabihullah Zaeef Khan }
+	}
+	female = {
+		names = { Bibi Gulalai Malalai Nazo Palwasha Pashtana Shabnam Zarghuna Zarmina }
+	}
+	surnames = { Akhund Akhundzada Baradar Durrani Ghilzai Haqqani Hotak Kakar Khan Mansour Mujahid Muttawakil Noorzai Popalzai Rahmani Saeed Shinwari Wardak Yousafzai Zadran Zaeef }
+}

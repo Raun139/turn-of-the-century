@@ -1,0 +1,162 @@
+#####################################################################
+# Turn of the Century - アメリカ 2001年：アフガニスタン戦争（usa-content-design.md）
+# 不朽の自由作戦のディシジョン（common/decisions/ma_usa_decisions.txt）と、その結果のイベント
+#   .1 パキスタンへの要求  .2 イギリスの参加（北部同盟への義勇軍）  .3 ニュース：作戦の開始
+#   .11 カブールの陥落（隠し。common/on_actions/ma_afghanistan_on_actions.txt から）→ .12 ニュース
+#   .13 タリバン政権の崩壊（隠し。カブール陥落の25日後）→ .14 ボン合意（AFG）→ .15 ニュース
+#####################################################################
+
+add_namespace = ma_usa
+
+# パキスタン：アメリカの要求（ムシャラフは協力を選んだ）
+country_event = {
+	id = ma_usa.1
+	title = ma_usa.1.t
+	desc = ma_usa.1.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.1.a
+		ai_chance = { base = 100 }
+		give_military_access = USA
+		add_timed_idea = { idea = ma_pak_war_on_terror_ally days = 730 }
+		TAL = {
+			if = {
+				limit = { has_idea = ma_tal_pakistan_support }
+				remove_ideas = ma_tal_pakistan_support
+			}
+		}
+	}
+	option = {
+		name = ma_usa.1.b
+		ai_chance = { base = 0 }
+		add_stability = 0.02
+	}
+}
+
+# イギリス：アメリカとともに参戦するか
+country_event = {
+	id = ma_usa.2
+	title = ma_usa.2.t
+	desc = ma_usa.2.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.2.a
+		ai_chance = { base = 100 }
+		if = {
+			limit = { AFG = { exists = yes has_war_with = TAL } }
+			add_timed_idea = { idea = ma_usa_oef_volunteers days = 540 }
+		}
+		else = {
+			declare_war_on = { target = TAL type = topple_government }
+		}
+	}
+	option = {
+		name = ma_usa.2.b
+		ai_chance = { base = 0 }
+		add_stability = 0.02
+	}
+}
+
+news_event = {
+	id = ma_usa.3
+	title = ma_usa.3.t
+	desc = ma_usa.3.d
+	picture = GFX_news_event_generic_bombers
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.3.a
+	}
+}
+
+# カブールの陥落（TAL。タリバンがカブールの支配を失ったとき1回だけ。ニュースのみで、政権の崩壊は降伏で起こる）
+country_event = {
+	id = ma_usa.11
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		log = "[GetDateText] MA_USA kabul_fallen"
+		every_country = {
+			limit = { is_ai = no }
+			news_event = { id = ma_usa.12 }
+		}
+	}
+}
+
+news_event = {
+	id = ma_usa.12
+	title = ma_usa.12.t
+	desc = ma_usa.12.d
+	picture = GFX_news_event_generic_army
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.12.a
+	}
+}
+
+# ボン合意（AFG）。暫定行政機構とカルザイ議長
+country_event = {
+	id = ma_usa.14
+	title = ma_usa.14.t
+	desc = ma_usa.14.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.14.a
+		set_cosmetic_tag = AFG_interim
+		if = {
+			limit = { has_character = AFG_burhanuddin_rabbani }
+			retire_character = AFG_burhanuddin_rabbani
+		}
+		set_politics = {
+			ruling_party = conservative
+			last_election = "1999.10.9"
+			election_frequency = 60
+			elections_allowed = yes
+		}
+		set_popularities = {
+			conservative = 40
+			liberal = 0
+			social_democrat = 0
+			nationalist = 5
+			communist = 5
+			islamist = 35
+			authoritarian = 15
+		}
+		recruit_character = AFG_hamid_karzai
+		promote_character = AFG_hamid_karzai
+		if = {
+			limit = { has_idea = ma_nal_mountain_redoubt }
+			remove_ideas = ma_nal_mountain_redoubt
+		}
+		add_stability = 0.05
+		hidden_effect = {
+			every_country = {
+				limit = { is_ai = no NOT = { tag = ROOT } }
+				news_event = { id = ma_usa.15 days = 1 }
+			}
+		}
+	}
+}
+
+news_event = {
+	id = ma_usa.15
+	title = ma_usa.15.t
+	desc = ma_usa.15.d
+	picture = GFX_news_event_generic_sign_treaty1
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ma_usa.15.a
+	}
+}

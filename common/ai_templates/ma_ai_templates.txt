@@ -20,7 +20,7 @@ ma_armor_generic = {
 		upgrade_prio = { factor = 1 }
 		target_template = {
 			support = { ma_engineer = 1 ma_recon = 1 ma_air_defense_co = 1 ma_logistics = 1 ma_aviation = 1 }
-			regiments = { ma_medium_armor = 4 ma_mechanized = 4 ma_sp_artillery_bn = 1 }
+			regiments = { ma_medium_armor = 6 ma_mechanized = 6 ma_sp_artillery_bn = 2 }
 		}
 	}
 }

@@ -2,6 +2,7 @@
 # 固有ツリーのない国が使う。固有ツリーは別の focus_tree に国タグの factor を付けて作れば、この汎用ツリーは外れる。
 # 4つの分野（経済・産業／研究・教育／エネルギー／軍事・外交）。1つ70日（cost 10）。
 # 建物は即時に建ち（add_building_construction の表示がそのまま効果の説明になる）、費用を政府債務に加える（ma_generic_focus_effects.txt）。
+# 方針は共有方針（shared_focus）として下に定義し、ツリーには各分野の根だけを書く。アメリカのツリー（ma_usa_focus.txt）も同じ共有方針を使う。
 # AI は全ての方針を進める。史実と食い違う国は、固有ツリーか ai_will_do の modifier で個別に外す。
 focus_tree = {
 	id = ma_generic_focus
@@ -11,585 +12,591 @@ focus_tree = {
 	default = yes
 	reset_on_civilwar = no
 
-	##################################################
-	# 経済・産業（x 0〜6）
-	##################################################
-	focus = {
-		id = ma_gf_economic_review
-		icon = GFX_focus_generic_economic_recovery
-		x = 3
-		y = 0
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			add_timed_idea = { idea = ma_gf_economic_recovery days = 730 }
-		}
-		ai_will_do = { base = 10 }
+	shared_focus = ma_gf_economic_review
+	shared_focus = ma_gf_science_plan
+	shared_focus = ma_gf_energy_plan
+	shared_focus = ma_gf_defense_review
+	shared_focus = ma_gf_international_cooperation
+}
+
+##################################################
+# 経済・産業（x 0〜6）
+##################################################
+shared_focus = {
+	id = ma_gf_economic_review
+	icon = GFX_focus_generic_economic_recovery
+	x = 3
+	y = 0
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		add_timed_idea = { idea = ma_gf_economic_recovery days = 730 }
 	}
-	focus = {
-		id = ma_gf_public_investment
-		icon = GFX_goal_generic_construct_infrastructure
-		prerequisite = { focus = ma_gf_economic_review }
-		x = 1
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_infra = yes
-			custom_effect_tooltip = ma_gf_cost_09_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 0.9 }
-				ma_gf_pay = yes
-			}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_public_investment
+	icon = GFX_goal_generic_construct_infrastructure
+	prerequisite = { focus = ma_gf_economic_review }
+	x = 1
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_infra = yes
+		custom_effect_tooltip = ma_gf_cost_09_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 0.9 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_deregulation
-		icon = GFX_focus_generic_reduce_unneccessary_expenditure
-		prerequisite = { focus = ma_gf_economic_review }
-		x = 3
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
-		completion_reward = {
-			add_ideas = ma_gf_deregulation
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_deregulation
+	icon = GFX_focus_generic_reduce_unneccessary_expenditure
+	prerequisite = { focus = ma_gf_economic_review }
+	x = 3
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
+	completion_reward = {
+		add_ideas = ma_gf_deregulation
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_resource_development
+	icon = GFX_focus_generic_mining_industry
+	prerequisite = { focus = ma_gf_economic_review }
+	x = 5
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_resource_development bonus = 0.5 uses = 2 category = excavation_tech }
+	}
+	ai_will_do = { base = 8 }
+}
+shared_focus = {
+	id = ma_gf_industrial_parks
+	icon = GFX_goal_generic_construct_civ_factory
+	prerequisite = { focus = ma_gf_public_investment }
+	x = 0
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_civ_2 = yes
+		custom_effect_tooltip = ma_gf_cost_20_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 2 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_resource_development
-		icon = GFX_focus_generic_mining_industry
-		prerequisite = { focus = ma_gf_economic_review }
-		x = 5
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_resource_development bonus = 0.5 uses = 2 category = excavation_tech }
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_transport_network
+	icon = GFX_focus_generic_africa_infrastructure
+	prerequisite = { focus = ma_gf_public_investment }
+	x = 2
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_infra = yes
+		custom_effect_tooltip = ma_gf_cost_09_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 0.9 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 8 }
 	}
-	focus = {
-		id = ma_gf_industrial_parks
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = ma_gf_public_investment }
-		x = 0
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_civ_2 = yes
-			custom_effect_tooltip = ma_gf_cost_20_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 2 }
-				ma_gf_pay = yes
-			}
+	ai_will_do = { base = 8 }
+}
+shared_focus = {
+	id = ma_gf_foreign_investment
+	icon = GFX_goal_generic_trade
+	prerequisite = { focus = ma_gf_deregulation }
+	x = 4
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		swap_ideas = { remove_idea = ma_gf_deregulation add_idea = ma_gf_deregulation2 }
+		ma_gf_add_civ_1 = yes
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_industrial_upgrade
+	icon = GFX_focus_generic_modernize_industry
+	prerequisite = { focus = ma_gf_industrial_parks focus = ma_gf_foreign_investment }
+	x = 2
+	y = 3
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_industrial_upgrade bonus = 0.5 uses = 1 category = cat_production }
+		add_tech_bonus = { name = ma_gf_industrial_upgrade bonus = 0.5 uses = 1 category = ma_cat_informatization }
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_export_industry
+	icon = GFX_goal_generic_positive_trade_relations
+	prerequisite = { focus = ma_gf_industrial_upgrade }
+	x = 2
+	y = 4
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_civ_2 = yes
+		custom_effect_tooltip = ma_gf_cost_20_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 2 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_transport_network
-		icon = GFX_focus_generic_africa_infrastructure
-		prerequisite = { focus = ma_gf_public_investment }
-		x = 2
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_infra = yes
-			custom_effect_tooltip = ma_gf_cost_09_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 0.9 }
-				ma_gf_pay = yes
-			}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_structural_reform
+	icon = GFX_focus_generic_industrial_experts
+	prerequisite = { focus = ma_gf_export_industry }
+	prerequisite = { focus = ma_gf_resource_development }
+	x = 3
+	y = 5
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		if = {
+			limit = { has_idea = ma_gf_economic_recovery }
+			remove_ideas = ma_gf_economic_recovery
 		}
-		ai_will_do = { base = 8 }
+		add_ideas = ma_gf_structural_reform
 	}
-	focus = {
-		id = ma_gf_foreign_investment
-		icon = GFX_goal_generic_trade
-		prerequisite = { focus = ma_gf_deregulation }
-		x = 4
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			swap_ideas = { remove_idea = ma_gf_deregulation add_idea = ma_gf_deregulation2 }
-			ma_gf_add_civ_1 = yes
+	ai_will_do = { base = 10 }
+}
+
+##################################################
+# 研究・教育（x 8〜14）
+##################################################
+shared_focus = {
+	id = ma_gf_science_plan
+	icon = GFX_focus_research
+	x = 11
+	y = 0
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_science_plan bonus = 0.5 uses = 1 category = computing_tech }
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_education_reform
+	icon = GFX_focus_generic_education
+	prerequisite = { focus = ma_gf_science_plan }
+	x = 9
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_ideas = ma_gf_education_reform
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_rnd_investment
+	icon = GFX_goal_generic_scientific_exchange
+	prerequisite = { focus = ma_gf_science_plan }
+	x = 13
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_ideas = ma_gf_rnd
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_university_expansion
+	icon = GFX_focus_generic_socialist_science
+	prerequisite = { focus = ma_gf_education_reform }
+	x = 9
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_research_slot = 1
+		custom_effect_tooltip = ma_gf_cost_10_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 1 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_industrial_upgrade
-		icon = GFX_focus_generic_modernize_industry
-		prerequisite = { focus = ma_gf_industrial_parks focus = ma_gf_foreign_investment }
-		x = 2
-		y = 3
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_industrial_upgrade bonus = 0.5 uses = 1 category = cat_production }
-			add_tech_bonus = { name = ma_gf_industrial_upgrade bonus = 0.5 uses = 1 category = ma_cat_informatization }
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_it_strategy
+	icon = GFX_goal_generic_radar
+	prerequisite = { focus = ma_gf_rnd_investment }
+	x = 13
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = computing_tech }
+		add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = ma_cat_comms }
+		add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = ma_cat_informatization }
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_stem_talent
+	icon = GFX_focus_generic_industrial_experts
+	prerequisite = { focus = ma_gf_university_expansion }
+	x = 9
+	y = 3
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		swap_ideas = { remove_idea = ma_gf_education_reform add_idea = ma_gf_education_reform2 }
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_crypto_research
+	icon = GFX_goal_generic_radar
+	prerequisite = { focus = ma_gf_it_strategy }
+	x = 14
+	y = 3
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_crypto_research bonus = 0.5 uses = 1 category = encryption_tech }
+	}
+	ai_will_do = { base = 6 }
+}
+shared_focus = {
+	id = ma_gf_industry_academia
+	icon = GFX_goal_generic_scientific_exchange
+	prerequisite = { focus = ma_gf_stem_talent }
+	prerequisite = { focus = ma_gf_it_strategy }
+	x = 11
+	y = 4
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		swap_ideas = { remove_idea = ma_gf_rnd add_idea = ma_gf_rnd2 }
+	}
+	ai_will_do = { base = 10 }
+}
+shared_focus = {
+	id = ma_gf_advanced_institute
+	icon = GFX_focus_research
+	prerequisite = { focus = ma_gf_industry_academia }
+	x = 11
+	y = 5
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_research_slot = 1
+		custom_effect_tooltip = ma_gf_cost_10_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 1 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_export_industry
-		icon = GFX_goal_generic_positive_trade_relations
-		prerequisite = { focus = ma_gf_industrial_upgrade }
-		x = 2
-		y = 4
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_civ_2 = yes
-			custom_effect_tooltip = ma_gf_cost_20_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 2 }
-				ma_gf_pay = yes
-			}
+	ai_will_do = { base = 10 }
+}
+
+##################################################
+# エネルギー（x 16〜22）
+##################################################
+shared_focus = {
+	id = ma_gf_energy_plan
+	icon = GFX_focus_generic_energy
+	x = 19
+	y = 0
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		add_timed_idea = { idea = ma_gf_energy_plan days = 1095 }
+	}
+	ai_will_do = { base = 8 }
+}
+shared_focus = {
+	id = ma_gf_thermal_power
+	icon = GFX_focus_generic_coal_mining
+	prerequisite = { focus = ma_gf_energy_plan }
+	x = 16
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_thermal_2 = yes
+		custom_effect_tooltip = ma_gf_cost_10_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 1 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_structural_reform
-		icon = GFX_focus_generic_industrial_experts
-		prerequisite = { focus = ma_gf_export_industry }
-		prerequisite = { focus = ma_gf_resource_development }
-		x = 3
-		y = 5
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
+	ai_will_do = {
+		base = 8
+		modifier = { factor = 2 check_variable = { ma_energy_ratio < 0.95 } }
+	}
+}
+shared_focus = {
+	id = ma_gf_nuclear_power
+	icon = GFX_focus_generic_nuclear_development
+	prerequisite = { focus = ma_gf_energy_plan }
+	x = 18
+	y = 1
+	cost = 10
+	available = {
+		has_country_flag = ma_civil_nuclear
+		any_owned_state = {
+			is_controlled_by = ROOT
+			check_variable = { building_level@ma_power_nuclear < 2 }
+		}
+	}
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_nuclear = yes
+		custom_effect_tooltip = ma_gf_cost_15_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 1.5 }
+			ma_gf_pay = yes
+		}
+	}
+	ai_will_do = { base = 6 }
+}
+shared_focus = {
+	id = ma_gf_hydro_power
+	icon = GFX_focus_generic_hydroelectric_energy
+	prerequisite = { focus = ma_gf_energy_plan }
+	x = 20
+	y = 1
+	cost = 10
+	available = {
+		any_owned_state = {
+			is_controlled_by = ROOT
+			has_state_flag = ma_hydro_site
+			check_variable = { building_level@ma_power_hydro < 2 }
+		}
+	}
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_hydro = yes
+		custom_effect_tooltip = ma_gf_cost_05_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 0.5 }
+			ma_gf_pay = yes
+		}
+	}
+	ai_will_do = { base = 6 }
+}
+shared_focus = {
+	id = ma_gf_renewable_energy
+	icon = GFX_focus_generic_electrification
+	prerequisite = { focus = ma_gf_energy_plan }
+	x = 22
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_renewable_2 = yes
+		custom_effect_tooltip = ma_gf_cost_10_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 1 }
+			ma_gf_pay = yes
+		}
+	}
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_fuel_reserve
+	icon = GFX_focus_generic_stockpile_fuel
+	prerequisite = { focus = ma_gf_thermal_power }
+	x = 16
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		add_ideas = ma_gf_fuel_reserve
+	}
+	ai_will_do = { base = 6 }
+}
+shared_focus = {
+	id = ma_gf_energy_security
+	icon = GFX_focus_generic_offshore_oil_rig
+	prerequisite = { focus = ma_gf_fuel_reserve }
+	prerequisite = { focus = ma_gf_nuclear_power focus = ma_gf_hydro_power focus = ma_gf_renewable_energy }
+	x = 19
+	y = 3
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		swap_ideas = { remove_idea = ma_gf_fuel_reserve add_idea = ma_gf_energy_security }
+		hidden_effect = {
+			# 次の週次処理で電力不足の罰則を計算し直させる
 			if = {
-				limit = { has_idea = ma_gf_economic_recovery }
-				remove_ideas = ma_gf_economic_recovery
+				limit = { check_variable = { ma_energy_ratio > 0.01 } }
+				subtract_from_variable = { ma_energy_ratio = 0.01 }
 			}
-			add_ideas = ma_gf_structural_reform
 		}
-		ai_will_do = { base = 10 }
 	}
+	ai_will_do = { base = 6 }
+}
 
-	##################################################
-	# 研究・教育（x 8〜14）
-	##################################################
-	focus = {
-		id = ma_gf_science_plan
-		icon = GFX_focus_research
-		x = 11
-		y = 0
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_science_plan bonus = 0.5 uses = 1 category = computing_tech }
-		}
-		ai_will_do = { base = 10 }
+##################################################
+# 軍事・外交（x 24〜32）
+##################################################
+shared_focus = {
+	id = ma_gf_defense_review
+	icon = GFX_goal_generic_defence
+	x = 26
+	y = 0
+	cost = 10
+	search_filters = { FOCUS_FILTER_ARMY_XP }
+	completion_reward = {
+		army_experience = 25
 	}
-	focus = {
-		id = ma_gf_education_reform
-		icon = GFX_focus_generic_education
-		prerequisite = { focus = ma_gf_science_plan }
-		x = 9
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_ideas = ma_gf_education_reform
-		}
-		ai_will_do = { base = 10 }
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_military_modernization
+	icon = GFX_goal_generic_small_arms
+	prerequisite = { focus = ma_gf_defense_review }
+	x = 25
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_military_modernization bonus = 0.5 uses = 1 category = ma_cat_small_arms }
+		add_tech_bonus = { name = ma_gf_military_modernization bonus = 0.5 uses = 1 category = ma_cat_armored_vehicles }
 	}
-	focus = {
-		id = ma_gf_rnd_investment
-		icon = GFX_goal_generic_scientific_exchange
-		prerequisite = { focus = ma_gf_science_plan }
-		x = 13
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_ideas = ma_gf_rnd
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_defense_industry
+	icon = GFX_goal_generic_construct_mil_factory
+	prerequisite = { focus = ma_gf_defense_review }
+	x = 27
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		ma_gf_add_mil_1 = yes
+		custom_effect_tooltip = ma_gf_cost_07_tt
+		hidden_effect = {
+			set_temp_variable = { ma_gf_k = 0.7 }
+			ma_gf_pay = yes
 		}
-		ai_will_do = { base = 10 }
 	}
-	focus = {
-		id = ma_gf_university_expansion
-		icon = GFX_focus_generic_socialist_science
-		prerequisite = { focus = ma_gf_education_reform }
-		x = 9
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_research_slot = 1
-			custom_effect_tooltip = ma_gf_cost_10_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 1 }
-				ma_gf_pay = yes
+	ai_will_do = { base = 4 }
+}
+shared_focus = {
+	id = ma_gf_volunteer_army
+	icon = GFX_focus_generic_manpower
+	prerequisite = { focus = ma_gf_military_modernization }
+	mutually_exclusive = { focus = ma_gf_conscription }
+	x = 24
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_MANPOWER }
+	completion_reward = {
+		# 兵役法を志願制に（すでに志願制なら変えない）
+		if = {
+			limit = { NOT = { has_idea = ma_volunteer_army } }
+			add_ideas = ma_volunteer_army
+		}
+		add_ideas = ma_gf_professional_army
+	}
+	ai_will_do = {
+		base = 5
+		modifier = { factor = 2 is_major = yes }
+	}
+}
+shared_focus = {
+	id = ma_gf_conscription
+	icon = GFX_goal_generic_allies_build_infantry
+	prerequisite = { focus = ma_gf_military_modernization }
+	mutually_exclusive = { focus = ma_gf_volunteer_army }
+	x = 26
+	y = 2
+	cost = 10
+	available = {
+		NOT = { has_idea = ma_volunteer_army }
+	}
+	search_filters = { FOCUS_FILTER_MANPOWER }
+	completion_reward = {
+		add_ideas = ma_gf_reserve_system
+	}
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_air_naval_modernization
+	icon = GFX_goal_generic_build_airforce
+	prerequisite = { focus = ma_gf_defense_industry }
+	x = 28
+	y = 2
+	cost = 10
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	completion_reward = {
+		add_tech_bonus = { name = ma_gf_air_naval_modernization bonus = 0.5 uses = 1 category = ma_cat_land_aircraft }
+		add_tech_bonus = { name = ma_gf_air_naval_modernization bonus = 0.5 uses = 1 category = ma_cat_small_surface }
+	}
+	ai_will_do = { base = 4 }
+}
+shared_focus = {
+	id = ma_gf_international_cooperation
+	icon = GFX_focus_generic_world_peace
+	x = 31
+	y = 0
+	cost = 10
+	search_filters = { FOCUS_FILTER_POLITICAL }
+	completion_reward = {
+		every_neighbor_country = {
+			add_opinion_modifier = { target = ROOT modifier = ma_gf_cooperation }
+			reverse_add_opinion_modifier = { target = ROOT modifier = ma_gf_cooperation }
+		}
+	}
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_peacekeeping
+	icon = GFX_goal_generic_neutrality_focus
+	prerequisite = { focus = ma_gf_international_cooperation }
+	x = 30
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_STABILITY }
+	completion_reward = {
+		army_experience = 25
+		add_stability = 0.02
+	}
+	ai_will_do = { base = 5 }
+}
+shared_focus = {
+	id = ma_gf_regional_security
+	icon = GFX_goal_generic_military_sphere
+	prerequisite = { focus = ma_gf_international_cooperation }
+	x = 32
+	y = 1
+	cost = 10
+	search_filters = { FOCUS_FILTER_POLITICAL }
+	completion_reward = {
+		every_country = {
+			limit = {
+				is_major = yes
+				NOT = { tag = ROOT }
 			}
-		}
-		ai_will_do = { base = 10 }
-	}
-	focus = {
-		id = ma_gf_it_strategy
-		icon = GFX_goal_generic_radar
-		prerequisite = { focus = ma_gf_rnd_investment }
-		x = 13
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = computing_tech }
-			add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = ma_cat_comms }
-			add_tech_bonus = { name = ma_gf_it_strategy bonus = 0.5 uses = 1 category = ma_cat_informatization }
-		}
-		ai_will_do = { base = 10 }
-	}
-	focus = {
-		id = ma_gf_stem_talent
-		icon = GFX_focus_generic_industrial_experts
-		prerequisite = { focus = ma_gf_university_expansion }
-		x = 9
-		y = 3
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			swap_ideas = { remove_idea = ma_gf_education_reform add_idea = ma_gf_education_reform2 }
-		}
-		ai_will_do = { base = 10 }
-	}
-	focus = {
-		id = ma_gf_crypto_research
-		icon = GFX_goal_generic_radar
-		prerequisite = { focus = ma_gf_it_strategy }
-		x = 14
-		y = 3
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_crypto_research bonus = 0.5 uses = 1 category = encryption_tech }
-		}
-		ai_will_do = { base = 6 }
-	}
-	focus = {
-		id = ma_gf_industry_academia
-		icon = GFX_goal_generic_scientific_exchange
-		prerequisite = { focus = ma_gf_stem_talent }
-		prerequisite = { focus = ma_gf_it_strategy }
-		x = 11
-		y = 4
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			swap_ideas = { remove_idea = ma_gf_rnd add_idea = ma_gf_rnd2 }
-		}
-		ai_will_do = { base = 10 }
-	}
-	focus = {
-		id = ma_gf_advanced_institute
-		icon = GFX_focus_research
-		prerequisite = { focus = ma_gf_industry_academia }
-		x = 11
-		y = 5
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_research_slot = 1
-			custom_effect_tooltip = ma_gf_cost_10_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 1 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = { base = 10 }
-	}
-
-	##################################################
-	# エネルギー（x 16〜22）
-	##################################################
-	focus = {
-		id = ma_gf_energy_plan
-		icon = GFX_focus_generic_energy
-		x = 19
-		y = 0
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			add_timed_idea = { idea = ma_gf_energy_plan days = 1095 }
-		}
-		ai_will_do = { base = 8 }
-	}
-	focus = {
-		id = ma_gf_thermal_power
-		icon = GFX_focus_generic_coal_mining
-		prerequisite = { focus = ma_gf_energy_plan }
-		x = 16
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_thermal_2 = yes
-			custom_effect_tooltip = ma_gf_cost_10_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 1 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = {
-			base = 8
-			modifier = { factor = 2 check_variable = { ma_energy_ratio < 0.95 } }
+			add_opinion_modifier = { target = ROOT modifier = ma_gf_regional_security }
+			reverse_add_opinion_modifier = { target = ROOT modifier = ma_gf_regional_security }
 		}
 	}
-	focus = {
-		id = ma_gf_nuclear_power
-		icon = GFX_focus_generic_nuclear_development
-		prerequisite = { focus = ma_gf_energy_plan }
-		x = 18
-		y = 1
-		cost = 10
-		available = {
-			has_country_flag = ma_civil_nuclear
-			any_owned_state = {
-				is_controlled_by = ROOT
-				check_variable = { building_level@ma_power_nuclear < 2 }
-			}
-		}
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_nuclear = yes
-			custom_effect_tooltip = ma_gf_cost_15_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 1.5 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = { base = 6 }
-	}
-	focus = {
-		id = ma_gf_hydro_power
-		icon = GFX_focus_generic_hydroelectric_energy
-		prerequisite = { focus = ma_gf_energy_plan }
-		x = 20
-		y = 1
-		cost = 10
-		available = {
-			any_owned_state = {
-				is_controlled_by = ROOT
-				has_state_flag = ma_hydro_site
-				check_variable = { building_level@ma_power_hydro < 2 }
-			}
-		}
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_hydro = yes
-			custom_effect_tooltip = ma_gf_cost_05_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 0.5 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = { base = 6 }
-	}
-	focus = {
-		id = ma_gf_renewable_energy
-		icon = GFX_focus_generic_electrification
-		prerequisite = { focus = ma_gf_energy_plan }
-		x = 22
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_renewable_2 = yes
-			custom_effect_tooltip = ma_gf_cost_10_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 1 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_fuel_reserve
-		icon = GFX_focus_generic_stockpile_fuel
-		prerequisite = { focus = ma_gf_thermal_power }
-		x = 16
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			add_ideas = ma_gf_fuel_reserve
-		}
-		ai_will_do = { base = 6 }
-	}
-	focus = {
-		id = ma_gf_energy_security
-		icon = GFX_focus_generic_offshore_oil_rig
-		prerequisite = { focus = ma_gf_fuel_reserve }
-		prerequisite = { focus = ma_gf_nuclear_power focus = ma_gf_hydro_power focus = ma_gf_renewable_energy }
-		x = 19
-		y = 3
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			swap_ideas = { remove_idea = ma_gf_fuel_reserve add_idea = ma_gf_energy_security }
-			hidden_effect = {
-				# 次の週次処理で電力不足の罰則を計算し直させる
-				if = {
-					limit = { check_variable = { ma_energy_ratio > 0.01 } }
-					subtract_from_variable = { ma_energy_ratio = 0.01 }
-				}
-			}
-		}
-		ai_will_do = { base = 6 }
-	}
-
-	##################################################
-	# 軍事・外交（x 24〜32）
-	##################################################
-	focus = {
-		id = ma_gf_defense_review
-		icon = GFX_goal_generic_defence
-		x = 26
-		y = 0
-		cost = 10
-		search_filters = { FOCUS_FILTER_ARMY_XP }
-		completion_reward = {
-			army_experience = 25
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_military_modernization
-		icon = GFX_goal_generic_small_arms
-		prerequisite = { focus = ma_gf_defense_review }
-		x = 25
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_military_modernization bonus = 0.5 uses = 1 category = ma_cat_small_arms }
-			add_tech_bonus = { name = ma_gf_military_modernization bonus = 0.5 uses = 1 category = ma_cat_armored_vehicles }
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_defense_industry
-		icon = GFX_goal_generic_construct_mil_factory
-		prerequisite = { focus = ma_gf_defense_review }
-		x = 27
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-			ma_gf_add_mil_1 = yes
-			custom_effect_tooltip = ma_gf_cost_07_tt
-			hidden_effect = {
-				set_temp_variable = { ma_gf_k = 0.7 }
-				ma_gf_pay = yes
-			}
-		}
-		ai_will_do = { base = 4 }
-	}
-	focus = {
-		id = ma_gf_volunteer_army
-		icon = GFX_focus_generic_manpower
-		prerequisite = { focus = ma_gf_military_modernization }
-		mutually_exclusive = { focus = ma_gf_conscription }
-		x = 24
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_MANPOWER }
-		completion_reward = {
-			# 兵役法を志願制に（すでに志願制なら変えない）
-			if = {
-				limit = { NOT = { has_idea = ma_volunteer_army } }
-				add_ideas = ma_volunteer_army
-			}
-			add_ideas = ma_gf_professional_army
-		}
-		ai_will_do = {
-			base = 5
-			modifier = { factor = 2 is_major = yes }
-		}
-	}
-	focus = {
-		id = ma_gf_conscription
-		icon = GFX_goal_generic_allies_build_infantry
-		prerequisite = { focus = ma_gf_military_modernization }
-		mutually_exclusive = { focus = ma_gf_volunteer_army }
-		x = 26
-		y = 2
-		cost = 10
-		available = {
-			NOT = { has_idea = ma_volunteer_army }
-		}
-		search_filters = { FOCUS_FILTER_MANPOWER }
-		completion_reward = {
-			add_ideas = ma_gf_reserve_system
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_air_naval_modernization
-		icon = GFX_goal_generic_build_airforce
-		prerequisite = { focus = ma_gf_defense_industry }
-		x = 28
-		y = 2
-		cost = 10
-		search_filters = { FOCUS_FILTER_RESEARCH }
-		completion_reward = {
-			add_tech_bonus = { name = ma_gf_air_naval_modernization bonus = 0.5 uses = 1 category = ma_cat_land_aircraft }
-			add_tech_bonus = { name = ma_gf_air_naval_modernization bonus = 0.5 uses = 1 category = ma_cat_small_surface }
-		}
-		ai_will_do = { base = 4 }
-	}
-	focus = {
-		id = ma_gf_international_cooperation
-		icon = GFX_focus_generic_world_peace
-		x = 31
-		y = 0
-		cost = 10
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		completion_reward = {
-			every_neighbor_country = {
-				add_opinion_modifier = { target = ROOT modifier = ma_gf_cooperation }
-				reverse_add_opinion_modifier = { target = ROOT modifier = ma_gf_cooperation }
-			}
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_peacekeeping
-		icon = GFX_goal_generic_neutrality_focus
-		prerequisite = { focus = ma_gf_international_cooperation }
-		x = 30
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_STABILITY }
-		completion_reward = {
-			army_experience = 25
-			add_stability = 0.02
-		}
-		ai_will_do = { base = 5 }
-	}
-	focus = {
-		id = ma_gf_regional_security
-		icon = GFX_goal_generic_military_sphere
-		prerequisite = { focus = ma_gf_international_cooperation }
-		x = 32
-		y = 1
-		cost = 10
-		search_filters = { FOCUS_FILTER_POLITICAL }
-		completion_reward = {
-			every_country = {
-				limit = {
-					is_major = yes
-					NOT = { tag = ROOT }
-				}
-				add_opinion_modifier = { target = ROOT modifier = ma_gf_regional_security }
-				reverse_add_opinion_modifier = { target = ROOT modifier = ma_gf_regional_security }
-			}
-		}
-		ai_will_do = { base = 5 }
-	}
+	ai_will_do = { base = 5 }
 }

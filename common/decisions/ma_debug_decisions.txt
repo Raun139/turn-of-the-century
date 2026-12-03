@@ -17,4 +17,47 @@ ma_debug_category = {
 		complete_effect = { clr_global_flag = ma_debug_war_news }
 		ai_will_do = { factor = 0 }
 	}
+	# 駐在武官を送りやすくする（戦闘の観察用）
+	#   受け入れの判定は相手の自国への好感度が20未満だと大きく下がる（define DIPLOMACY_ACCEPT_ATTACHE_OPINION_*）。
+	#   戦争中の全ての国と互いに関係 +100 にし、派遣の費用（政治力100・指揮力50。define で全国共通）は、この国にだけ政治力と指揮力を足して補う
+	ma_debug_attache_welcome = {
+		icon = generic_military
+		visible = { is_debug = yes }
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			every_other_country = {
+				limit = { has_war = yes }
+				add_opinion_modifier = { target = ROOT modifier = ma_debug_attache_welcome }
+				reverse_add_opinion_modifier = { target = ROOT modifier = ma_debug_attache_welcome }
+			}
+			add_political_power = 300
+			add_command_power = 150
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# テスト用：アメリカの師団と備蓄を大幅に増やす（アフガニスタンへの派兵を AI が行うかの確認。front_unit_request は余った部隊を回すので）
+	ma_debug_usa_reinforce = {
+		icon = generic_army_support
+		visible = { is_debug = yes USA = { exists = yes } }
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			USA = {
+				# 師団は OOB ファイルで追加する（日本語のテンプレート名を BOM 付きのファイルに書くため。history/units/USA_debug_reinforce.txt）
+				load_oob = "USA_debug_reinforce"
+				add_equipment_to_stockpile = { type = ma_small_arms_2000 amount = 30000 producer = USA }
+				add_equipment_to_stockpile = { type = ma_support_equipment_1 amount = 3000 producer = USA }
+				add_equipment_to_stockpile = { type = ma_vehicle_2000 amount = 5000 producer = USA }
+				add_equipment_to_stockpile = { type = ma_ifv_2000 amount = 2000 producer = USA }
+				add_equipment_to_stockpile = { type = ma_heavy_tank_2000 amount = 1500 producer = USA }
+				add_equipment_to_stockpile = { type = ma_field_artillery_2000 amount = 500 producer = USA }
+				add_equipment_to_stockpile = { type = ma_sp_artillery_2000 amount = 500 producer = USA }
+				add_equipment_to_stockpile = { type = ma_air_defense_2000 amount = 500 producer = USA }
+				add_equipment_to_stockpile = { type = ma_helicopter_2000 amount = 500 producer = USA }
+				add_manpower = 500000
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
 }

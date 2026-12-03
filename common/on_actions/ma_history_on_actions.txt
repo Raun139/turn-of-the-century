@@ -15,6 +15,14 @@ on_actions = {
 				JAP = { country_event = { id = ma_history.1 days = 95 } }
 				# 2000.10.5 ブルドーザー革命
 				YUG = { country_event = { id = ma_history.11 days = 278 } }
+				# 2001.3.1 ITバブルの崩壊（MA_History_2001.txt）
+				USA = { country_event = { id = ma_history.21 days = 425 } }
+				# 2001.4.20 ドスタムの帰国
+				AFG = { country_event = { id = ma_history.31 days = 475 } }
+				# 2001.9.9 マスードの暗殺
+				AFG = { country_event = { id = ma_history.41 days = 617 } }
+				# 2001.9.11 アメリカ同時多発テロ
+				USA = { country_event = { id = ma_history.51 days = 619 } }
 			}
 		}
 	}

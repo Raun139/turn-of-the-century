@@ -8,7 +8,16 @@ state = {
 	history = {
 		owner = AFG
 		victory_points = { 10781 1 }
+		# 北部同盟の山岳の拠点（2000年、タリバンに国土の約9割を押さえられていた）
+		buildings = {
+			7519 = { bunker = 2 }
+			10781 = { bunker = 3 }
+			10826 = { bunker = 2 }
+			12314 = { bunker = 2 }
+			12653 = { bunker = 2 }
+		}
 		add_core_of = AFG
+		add_core_of = TAL
 	}
 	provinces = { 7519 10781 10826 12314 12653 }
 }

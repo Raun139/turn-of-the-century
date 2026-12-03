@@ -1,0 +1,15 @@
+# Millennium Age: アメリカ 2000〜2001年の関係の補正（usa-content-design.md）
+opinion_modifiers = {
+	# 9.11への連帯（国際協調を重視した対応）
+	ma_usa_sept11_solidarity = {
+		value = 20
+	}
+	# 京都議定書からの離脱（ヨーロッパの主要国）
+	ma_usa_kyoto_opinion = {
+		value = -10
+	}
+	# ABM条約からの脱退通告（ロシア・中国）
+	ma_usa_abm_opinion = {
+		value = -20
+	}
+}

@@ -1,0 +1,40 @@
+﻿# Millennium Age: 開始時の部隊（アフガニスタンの内戦。usa-content-design.md）
+
+division_template = {
+	name = "ターリバーン歩兵"
+	regiments = {
+		ma_infantry = { x = 0 y = 0 }
+		ma_infantry = { x = 0 y = 1 }
+		ma_infantry = { x = 0 y = 2 }
+		ma_infantry = { x = 1 y = 0 }
+		ma_infantry = { x = 1 y = 1 }
+		ma_infantry = { x = 1 y = 2 }
+	}
+	support = {
+		ma_recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = { name = "カブール軍" location = 10737 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "北部戦線第1軍" location = 10852 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "北部戦線第2軍" location = 7916 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "マザーリシャリーフ軍" location = 12248 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "カンダハル軍" location = 5064 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "ヘラート軍" location = 4893 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "東部軍" location = 5082 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "西部軍" location = 2017 division_template = "ターリバーン歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+}
+
+air_wings = {
+	267 = {
+		ma_fighter_1990 = { owner = "TAL" amount = 5 }
+	}
+}
+
+# 補充用の備蓄（装備が足りないとAIが攻撃を始めないため）
+instant_effect = {
+	add_equipment_to_stockpile = { type = ma_small_arms_1990 amount = 1500 producer = TAL }
+	add_equipment_to_stockpile = { type = ma_support_equipment_1 amount = 120 producer = TAL }
+	add_equipment_to_stockpile = { type = ma_vehicle_1990 amount = 60 producer = TAL }
+}

@@ -36,10 +36,7 @@ country_event = {
 			has_country_flag = crisis_in_progress
 		}
 		NOT = { # Don't fire stability events if the country is not mobilising at all
-			OR = {
-				has_idea = disarmed_nation
-				has_idea = volunteer_only
-			}
+			has_idea = ma_volunteer_army	# Millennium Age: バニラの disarmed_nation / volunteer_only の代わり
 			OR = {
 				has_idea = undisturbed_isolation
 				has_idea = isolation

@@ -24,3 +24,27 @@ ma_hist_bulldozer_revolution_possible = {
 ma_hist_bulldozer_revolution_postpone = {
 	has_war = yes
 }
+
+# --- 2001年3月 ITバブルの崩壊（アメリカ） ---
+ma_hist_dotcom_crash_possible = {
+	exists = yes
+	has_idea = ma_usa_dotcom_bubble
+}
+
+# --- 2001年4月 ドスタムの帰国（北部同盟） ---
+ma_hist_dostum_return_possible = {
+	exists = yes
+	TAL = { exists = yes }
+	has_war_with = TAL
+}
+
+# --- 2001年9月9日 マスードの暗殺（北部同盟） ---
+ma_hist_massoud_assassination_possible = {
+	exists = yes
+	has_character = AFG_ahmad_shah_massoud
+}
+
+# --- 2001年9月11日 アメリカ同時多発テロ ---
+ma_hist_sept11_possible = {
+	exists = yes
+}

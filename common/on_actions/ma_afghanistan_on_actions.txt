@@ -1,0 +1,91 @@
+#####################################################################
+# Turn of the Century - アフガニスタン（usa-content-design.md）
+# ・開始時：北部同盟（AFG）とタリバン（TAL）の内戦
+# ・毎月：タリバンにパキスタンから、北部同盟に周辺国から武器（国民精神がある間。国ごとの on_monthly_<TAG> なので軽い）
+# ・タリバンがカブール（州267）の支配を失ったら、1回だけ ma_usa.11（カブール陥落のニュース）
+# ・タリバンが降伏したら、北部同盟がタリバンを併合して暫定政権へ（ma_usa.14 → ボン会議 ma_usa.15）
+#####################################################################
+
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_global_flag = ma_afg_civil_war_started }
+					AFG = { exists = yes }
+					TAL = { exists = yes }
+				}
+				set_global_flag = ma_afg_civil_war_started
+				AFG = { declare_war_on = { target = TAL type = annex_everything } }
+			}
+		}
+	}
+
+	# ROOT：新しい支配国、FROM：前の支配国、FROM.FROM：州
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_global_flag = ma_afg_kabul_fallen }
+					FROM = { tag = TAL }
+					FROM.FROM = { state = 267 }
+				}
+				set_global_flag = ma_afg_kabul_fallen
+				TAL = { country_event = { id = ma_usa.11 } }
+			}
+		}
+	}
+
+	# ROOT：降伏した国、FROM：勝った国
+	# タリバンの降伏で政権が崩壊する。戦争で降伏させた結果なので、講和会議の代わりに北部同盟が国土を引き継ぐ
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					tag = TAL
+					NOT = { has_global_flag = ma_afg_taliban_collapsed }
+				}
+				set_global_flag = ma_afg_taliban_collapsed
+				log = "[GetDateText] MA_USA taliban_capitulated"
+				if = {
+					limit = { AFG = { exists = no } }
+					release = AFG
+				}
+				AFG = {
+					annex_country = { target = TAL transfer_troops = no }
+					country_event = { id = ma_usa.14 days = 1 }
+				}
+			}
+		}
+	}
+
+	# パキスタンからの支援（2000年、タリバンの武器・弾薬の多くはパキスタン経由だった）
+	on_monthly_TAL = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = ma_tal_pakistan_support
+					PAK = { exists = yes NOT = { has_war_with = TAL } }
+				}
+				add_equipment_to_stockpile = { type = ma_small_arms_1990 amount = 400 producer = PAK }
+				add_equipment_to_stockpile = { type = ma_support_equipment_1 amount = 15 producer = PAK }
+				add_equipment_to_stockpile = { type = ma_vehicle_1990 amount = 10 producer = PAK }
+			}
+		}
+	}
+
+	# 周辺国からの支援（ロシア・イラン・インドなどが北部同盟に武器を送っていた）
+	on_monthly_AFG = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = ma_afg_foreign_support
+					has_war_with = TAL
+				}
+				add_equipment_to_stockpile = { type = ma_small_arms_1990 amount = 200 producer = SOV }
+				add_equipment_to_stockpile = { type = ma_support_equipment_1 amount = 8 producer = SOV }
+				add_equipment_to_stockpile = { type = ma_vehicle_1990 amount = 5 producer = SOV }
+			}
+		}
+	}
+}

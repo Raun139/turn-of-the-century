@@ -16,3 +16,7 @@ NDefines.NAI.MIN_FACTORIES_TO_WANT_TO_IMPORT = { 0, 0, 0, 0, 0, 0, 0, 0 }
 -- 民需5つを使うアップグレード（30日）をほぼずっと続けていた。工場数の規模に合わせて上げる
 NDefines.NOperatives.AGENCY_AI_BASE_NUM_FACTORIES = 80.0
 NDefines.NOperatives.AGENCY_AI_PER_UPGRADE_FACTORIES = 20.0
+
+-- ===== 義勇軍 =====
+-- バニラは30師団以上で義勇軍を送れる（1936年の大軍向け）。2000年は各国の師団が少なく、イギリス（12師団）も送れなかったので下げる
+NDefines.NDiplomacy.VOLUNTEERS_DIVISIONS_REQUIRED = 10

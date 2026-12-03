@@ -6,13 +6,14 @@ state = {
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 	history = {
-		owner = AFG
+		owner = TAL
 		victory_points = { 5082 1 }
 		victory_points = { 12831 1 }
 		buildings = {
 			infrastructure = 1
 		}
 		add_core_of = AFG
+		add_core_of = TAL
 	}
 	provinces = { 5082 12831 }
 }

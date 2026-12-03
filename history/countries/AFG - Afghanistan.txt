@@ -1,10 +1,13 @@
-capital = 267
+capital = 1005
 
-set_research_slots = 3
-set_stability = 0.6
-set_war_support = 0.2
-set_convoys = 20
+set_research_slots = 2
+set_stability = 0.5
+set_war_support = 0.7
+set_convoys = 0
 
+# 2000年：アフガニスタン・イスラム国（北部同盟、統一戦線）。国際的に承認された政府で、国連の議席を持つ。
+# ラバニ大統領、軍事指導者マスード。タリバンに国土の約9割を奪われ、北東部のバダフシャン・パンジシールに拠る。
+# 開始時からタリバン（TAL）と内戦中（common/on_actions/ma_afghanistan_on_actions.txt）。
 set_politics = {
 	ruling_party = islamist
 	last_election = "1996.1.1"
@@ -13,14 +16,17 @@ set_politics = {
 }
 
 set_popularities = {
-	conservative = 3
+	conservative = 15
 	liberal = 0
 	social_democrat = 0
-	nationalist = 2
+	nationalist = 3
 	communist = 2
-	islamist = 75
-	authoritarian = 18
+	islamist = 60
+	authoritarian = 20
 }
+
+add_ideas = ma_nal_mountain_redoubt
+add_ideas = ma_afg_foreign_support
 
 # >>> ma_military（自動生成：tools/military_gen/apply_history.py）
 oob = "AFG_2000"
@@ -52,11 +58,12 @@ add_ideas = ma_selective_service
 # <<< ma_military
 
 # >>> ma_leaders（2000年の指導者。common/characters/ma_leaders_world.txt）
-recruit_character = AFG_mohammed_omar
+recruit_character = AFG_burhanuddin_rabbani
+recruit_character = AFG_ahmad_shah_massoud
 # <<< ma_leaders
 
-# 国家財政：開始GDP（2000年、名目、10億ドル。IMF WEO）
-set_variable = { ma_gdp_start = 3.5 }
+# 国家財政：開始GDP（2000年、名目、10億ドル。アフガニスタン全体3.5のうち北部同盟の支配地域の分）
+set_variable = { ma_gdp_start = 0.5 }
 
 # >>> ma_industry_tech（自動生成：tools/industry_gen/gen.py）
 # 開始時の工業・工学研究：1990年型まで（2000年の1人あたりGDPによる）

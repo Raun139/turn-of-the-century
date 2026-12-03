@@ -1,0 +1,175 @@
+# Millennium Age: アメリカの国家方針ツリー（usa-content-design.md）
+# 汎用の4分野（共有方針。ma_generic_focus.txt）をそのまま並べ、右側にアメリカの分岐を独立して置く（前提条件ではつながない）。
+# 汎用と内容が重なる方針（教育改革と落ちこぼれゼロなど）の扱いは後で決める。
+# アメリカの分岐は2001年（ブッシュ政権の1年目）の政策。共和党政権の政策は保守政権のときだけ選べる。
+focus_tree = {
+	id = ma_usa_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = USA
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+
+	shared_focus = ma_gf_economic_review
+	shared_focus = ma_gf_science_plan
+	shared_focus = ma_gf_energy_plan
+	shared_focus = ma_gf_defense_review
+	shared_focus = ma_gf_international_cooperation
+
+	##################################################
+	# アメリカ：新政権（x 35〜41）
+	##################################################
+	focus = {
+		id = ma_usa_new_administration
+		icon = GFX_focus_generic_election
+		x = 38
+		y = 0
+		cost = 10
+		available = {
+			date > 2001.1.20
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+		ai_will_do = { base = 20 }
+	}
+	# 落ちこぼれゼロ法（2001年に議会で審議、2002年1月8日に成立）
+	focus = {
+		id = ma_usa_no_child_left_behind
+		icon = GFX_focus_generic_education
+		prerequisite = { focus = ma_usa_new_administration }
+		x = 35
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_ideas = ma_usa_nclb_act
+		}
+		ai_will_do = { base = 8 }
+	}
+	# 京都議定書からの離脱（2001年3月）
+	focus = {
+		id = ma_usa_kyoto_withdrawal
+		icon = GFX_focus_generic_coal_mining
+		prerequisite = { focus = ma_usa_new_administration }
+		x = 37
+		y = 1
+		cost = 10
+		available = {
+			has_government = conservative
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ma_usa_energy_policy
+			every_other_country = {
+				limit = {
+					is_major = yes
+					capital_scope = { is_on_continent = europe }
+				}
+				add_opinion_modifier = { target = ROOT modifier = ma_usa_kyoto_opinion }
+				reverse_add_opinion_modifier = { target = ROOT modifier = ma_usa_kyoto_opinion }
+			}
+		}
+		ai_will_do = { base = 15 }
+	}
+	# 国防の変革（ラムズフェルド国防長官。軽くネットワーク化された軍へ）
+	focus = {
+		id = ma_usa_defense_transformation
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = ma_usa_new_administration }
+		x = 39
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = { name = ma_usa_defense_transformation bonus = 0.5 uses = 1 category = ma_cat_comms }
+			add_tech_bonus = { name = ma_usa_defense_transformation bonus = 0.5 uses = 1 category = ma_cat_rotorcraft }
+		}
+		ai_will_do = { base = 8 }
+	}
+	# ミサイル防衛の推進
+	focus = {
+		id = ma_usa_missile_defense
+		icon = GFX_focus_generic_air_defense
+		prerequisite = { focus = ma_usa_new_administration }
+		x = 41
+		y = 1
+		cost = 10
+		available = {
+			has_government = conservative
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = { name = ma_usa_missile_defense bonus = 0.5 uses = 2 category = ma_cat_artillery }
+		}
+		ai_will_do = { base = 8 }
+	}
+	# ABM条約からの脱退通告（2001年12月13日）
+	focus = {
+		id = ma_usa_abm_withdrawal
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = ma_usa_missile_defense }
+		x = 41
+		y = 2
+		cost = 10
+		available = {
+			has_government = conservative
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_other_country = {
+				limit = {
+					OR = {
+						original_tag = SOV
+						original_tag = PRC
+					}
+				}
+				add_opinion_modifier = { target = ROOT modifier = ma_usa_abm_opinion }
+				reverse_add_opinion_modifier = { target = ROOT modifier = ma_usa_abm_opinion }
+			}
+			add_tech_bonus = { name = ma_usa_abm_withdrawal bonus = 0.5 uses = 1 category = ma_cat_nuclear }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 0 date < 2001.10.1 }
+		}
+	}
+	# 国土安全保障局の設置（2001年10月8日）
+	focus = {
+		id = ma_usa_homeland_security
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = ma_usa_new_administration }
+		x = 38
+		y = 2
+		cost = 10
+		available = {
+			has_global_flag = ma_hist_sept11_done
+		}
+		search_filters = { FOCUS_FILTER_STABILITY }
+		completion_reward = {
+			add_ideas = ma_usa_dhs_office
+		}
+		ai_will_do = { base = 15 }
+	}
+	# 米国愛国者法（2001年10月26日）
+	focus = {
+		id = ma_usa_patriot_act
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = ma_usa_homeland_security }
+		x = 38
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+		ai_will_do = { base = 10 }
+	}
+}

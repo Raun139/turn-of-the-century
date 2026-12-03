@@ -1,0 +1,120 @@
+#####################################################################
+# Turn of the Century - アメリカの政策（2000〜2001年。usa-content-design.md）
+# ■ 経済成長・減税調整法（ブッシュ減税）: 保守政権の公約。審議に60日。個人税率 -2ポイント（財政画面と同じ ma_personal_tax）、
+#   還付小切手で債務 +380億ドル。AI は2001年4月以降に実行（史実の成立は6月7日）
+# ■ 武力行使の授権（AUMF）→ 不朽の自由作戦: 9.11（ma_history.51）の後。AI は授権から約20日後に開始（史実：9月18日に授権、10月7日に開始）
+#   北部同盟（AFG）がタリバンと戦っていれば、宣戦せず北部同盟に義勇軍を送る形にする（AI は内陸国への派兵をしないため。2026-12-03 のテスト）。
+#   北部同盟がもうない場合は、タリバンに宣戦する
+#####################################################################
+
+ma_usa_category = {
+
+	ma_usa_tax_cut = {
+		icon = generic_consumer_goods
+		visible = {
+			original_tag = USA
+			has_government = conservative
+		}
+		available = {
+			date > 2001.1.20
+			custom_trigger_tooltip = {
+				tooltip = ma_usa_not_minority_tt
+				NOT = { check_variable = { ma_parliament = 3 } }
+			}
+		}
+		cost = 100
+		days_remove = 60
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = ma_usa_tax_cut_debate_tt
+		}
+		remove_effect = {
+			custom_effect_tooltip = ma_usa_tax_cut_rate_tt
+			custom_effect_tooltip = ma_usa_tax_cut_rebate_tt
+			hidden_effect = {
+				subtract_from_variable = { ma_personal_tax = 0.02 }
+				clamp_variable = { var = ma_personal_tax min = 0 max = 0.8 }
+				add_to_variable = { ma_debt = 38 }
+			}
+			add_stability = 0.03
+			ma_ruling_party_popularity_up_2 = yes
+			set_country_flag = ma_usa_tax_cut_done
+		}
+		ai_will_do = {
+			base = 10
+			modifier = { factor = 0 date < 2001.4.1 }
+		}
+	}
+
+	ma_usa_aumf = {
+		icon = generic_military
+		visible = {
+			original_tag = USA
+			has_global_flag = ma_hist_sept11_done
+		}
+		available = {
+			TAL = { exists = yes }
+		}
+		cost = 25
+		fire_only_once = yes
+		complete_effect = {
+			add_war_support = 0.05
+			set_country_flag = ma_usa_aumf
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ma_usa_enduring_freedom = {
+		icon = generic_operation
+		visible = {
+			original_tag = USA
+			has_country_flag = ma_usa_aumf
+		}
+		available = {
+			TAL = { exists = yes }
+			NOT = { has_war_with = TAL }
+			custom_trigger_tooltip = {
+				tooltip = ma_usa_enduring_freedom_wait_tt
+				has_country_flag = { flag = ma_usa_aumf days > 18 }
+			}
+		}
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			if = {
+				limit = { AFG = { exists = yes has_war_with = TAL } }
+				add_timed_idea = { idea = ma_usa_oef_volunteers days = 540 }
+			}
+			else = {
+				declare_war_on = { target = TAL type = topple_government }
+			}
+			TAL = { add_timed_idea = { idea = ma_tal_us_air_campaign days = 150 } }
+			if = {
+				limit = { AFG = { exists = yes has_war_with = TAL } }
+				AFG = {
+					add_timed_idea = { idea = ma_afg_us_support days = 365 }
+					give_military_access = USA
+				}
+			}
+			if = {
+				limit = { UZB = { exists = yes } }
+				UZB = { give_military_access = USA }
+			}
+			if = {
+				limit = { PAK = { exists = yes NOT = { has_war_with = USA } } }
+				PAK = { country_event = { id = ma_usa.1 days = 1 } }
+			}
+			if = {
+				limit = { ENG = { exists = yes NOT = { has_war_with = TAL } } }
+				ENG = { country_event = { id = ma_usa.2 days = 1 } }
+			}
+			hidden_effect = {
+				every_other_country = {
+					limit = { is_ai = no }
+					news_event = { id = ma_usa.3 days = 1 }
+				}
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+}

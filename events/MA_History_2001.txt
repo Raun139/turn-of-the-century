@@ -1,0 +1,228 @@
+#####################################################################
+# Turn of the Century - 史実イベント（2001年。アメリカとアフガニスタン、usa-content-design.md）
+# 型は MA_History_2000.txt と同じ（.x1 振り分け役 → .x2 本体 → .x3 ニュース）。予約は ma_history_on_actions.txt
+#####################################################################
+
+add_namespace = ma_history
+
+#####################################################################
+# 2001年3月 ITバブルの崩壊（アメリカ）　構造的な出来事。前提が崩れたら：消える
+#####################################################################
+
+country_event = {
+	id = ma_history.21
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { ma_hist_dotcom_crash_possible = yes }
+			set_global_flag = ma_hist_dotcom_crash_done
+			log = "[GetDateText] MA_HIST happened: dotcom_crash"
+			country_event = { id = ma_history.22 }
+		}
+		else = {
+			set_global_flag = ma_hist_dotcom_crash_skipped
+			log = "[GetDateText] MA_HIST skipped: dotcom_crash (no dotcom bubble)"
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.22
+	title = ma_history.22.t
+	desc = ma_history.22.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	immediate = {
+		remove_ideas = ma_usa_dotcom_bubble
+		add_timed_idea = { idea = ma_usa_recession_2001 days = 270 }
+		add_timed_idea = { idea = ma_usa_fed_easing days = 540 }
+	}
+
+	# 景気対策を優先する（社会支出 +GDPの0.5%）
+	option = {
+		name = ma_history.22.a
+		ai_chance = { base = 30 }
+		custom_effect_tooltip = ma_history.22.a_tt
+		hidden_effect = {
+			add_to_variable = { ma_social_ratio = 0.005 }
+		}
+		ma_ruling_party_popularity_up_2 = yes
+	}
+	# 市場とFRBに任せる
+	option = {
+		name = ma_history.22.b
+		ai_chance = { base = 70 }
+		add_political_power = 25
+	}
+}
+
+#####################################################################
+# 2001年4月 ドスタムの帰国（北部同盟）　前提が崩れたら：消える
+#####################################################################
+
+country_event = {
+	id = ma_history.31
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { ma_hist_dostum_return_possible = yes }
+			set_global_flag = ma_hist_dostum_return_done
+			log = "[GetDateText] MA_HIST happened: dostum_return"
+			country_event = { id = ma_history.32 }
+		}
+		else = {
+			set_global_flag = ma_hist_dostum_return_skipped
+			log = "[GetDateText] MA_HIST skipped: dostum_return (no civil war with the Taliban)"
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.32
+	title = ma_history.32.t
+	desc = ma_history.32.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.32.a
+		recruit_character = AFG_abdul_rashid_dostum
+		load_oob = "AFG_dostum"	# ドスタム軍（history/units/AFG_dostum.txt）
+	}
+}
+
+#####################################################################
+# 2001年9月9日 マスードの暗殺（北部同盟）　不可抗力（アルカイダの自爆テロ）。前提が崩れたら：消える
+#####################################################################
+
+country_event = {
+	id = ma_history.41
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { ma_hist_massoud_assassination_possible = yes }
+			set_global_flag = ma_hist_massoud_assassination_done
+			log = "[GetDateText] MA_HIST happened: massoud_assassination"
+			country_event = { id = ma_history.42 }
+			every_other_country = {
+				limit = { is_ai = no }
+				news_event = { id = ma_history.43 }
+			}
+		}
+		else = {
+			set_global_flag = ma_hist_massoud_assassination_skipped
+			log = "[GetDateText] MA_HIST skipped: massoud_assassination"
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.42
+	title = ma_history.42.t
+	desc = ma_history.42.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.42.a
+		retire_character = AFG_ahmad_shah_massoud
+		recruit_character = AFG_mohammed_fahim
+		add_timed_idea = { idea = ma_afg_massoud_death days = 120 }
+	}
+}
+
+news_event = {
+	id = ma_history.43
+	title = ma_history.43.t
+	desc = ma_history.43.d
+	picture = GFX_news_event_generic_funeral
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.43.a
+	}
+}
+
+#####################################################################
+# 2001年9月11日 アメリカ同時多発テロ　不可抗力（外部の組織による攻撃）。対応を選ぶ
+#####################################################################
+
+country_event = {
+	id = ma_history.51
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { ma_hist_sept11_possible = yes }
+			set_global_flag = ma_hist_sept11_done
+			log = "[GetDateText] MA_HIST happened: sept11"
+			country_event = { id = ma_history.52 }
+			every_other_country = {
+				limit = { is_ai = no }
+				news_event = { id = ma_history.53 }
+			}
+		}
+		else = {
+			set_global_flag = ma_hist_sept11_skipped
+			log = "[GetDateText] MA_HIST skipped: sept11"
+		}
+	}
+}
+
+country_event = {
+	id = ma_history.52
+	title = ma_history.52.t
+	desc = ma_history.52.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+
+	immediate = {
+		add_timed_idea = { idea = ma_usa_sept11_unity days = 365 }
+		add_timed_idea = { idea = ma_usa_sept11_shock days = 90 }
+		ma_ruling_party_popularity_up_10 = yes
+		custom_effect_tooltip = ma_history.52_supplemental_tt
+		hidden_effect = {
+			add_to_variable = { ma_debt = 40 }
+		}
+	}
+
+	# テロとの戦い
+	option = {
+		name = ma_history.52.a
+		ai_chance = { base = 90 }
+		add_war_support = 0.15
+		add_political_power = 50
+	}
+	# 国際協調を重視する
+	option = {
+		name = ma_history.52.b
+		ai_chance = { base = 10 }
+		add_war_support = 0.05
+		every_other_country = {
+			limit = { is_major = yes }
+			add_opinion_modifier = { target = ROOT modifier = ma_usa_sept11_solidarity }
+			reverse_add_opinion_modifier = { target = ROOT modifier = ma_usa_sept11_solidarity }
+		}
+	}
+}
+
+news_event = {
+	id = ma_history.53
+	title = ma_history.53.t
+	desc = ma_history.53.d
+	picture = GFX_news_event_generic_rotterdam_destroyed
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ma_history.53.a
+	}
+}

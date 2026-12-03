@@ -1,0 +1,5 @@
+﻿# Millennium Age: ドスタムの帰国（ma_history.32）で追加する部隊
+
+units = {
+	division = { name = "ドスタム軍" location = 12314 division_template = "北部同盟歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+}

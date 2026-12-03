@@ -36,7 +36,8 @@ BOS|Alija Izetbegović|アリヤ・イゼトベゴヴィッチ|national_conserva
 GEO|Eduard Shevardnadze|エドゥアルド・シェワルナゼ|dominant_party_rule
 ARM|Robert Kocharyan|ロベルト・コチャリャン|national_conservatism
 AZR|Heydar Aliyev|ヘイダル・アリエフ|dominant_party_rule
-AFG|Mohammed Omar|ムハンマド・オマル|theocracy
+AFG|Burhanuddin Rabbani|ブルハヌディン・ラバニ|islamic_democracy
+TAL|Mohammed Omar|ムハンマド・オマル|theocracy
 ISR|Ehud Barak|エフード・バラック|third_way
 JOR|Abdullah II|アブドゥッラー2世|absolute_monarchy
 IRQ|Saddam Hussein|サッダーム・フセイン|personalist_dictatorship

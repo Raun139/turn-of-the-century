@@ -9,3 +9,7 @@
  ma_debug.1.d:0 "[GetDateText]\n\n[ma_dbg_war_attacker.GetNameDefCap] ([ma_dbg_war_attacker.GetTag]) has declared war on [ma_dbg_war_defender.GetNameDefCap] ([ma_dbg_war_defender.GetTag])."
  ma_debug.1.a:0 "Noted"
  ma_debug.1.b:0 "Stop further notifications"
+ ma_debug_attache_welcome:0 "Get attachés accepted"
+ ma_debug_attache_welcome_desc:0 "Raises mutual opinion with every country at war by 100 (fading slowly) and grants 300 political power and 150 command power, so that attachés (100 political power, 50 command power) are accepted and battles can be watched."
+ ma_debug_usa_reinforce:0 "Reinforce the United States (test)"
+ ma_debug_usa_reinforce_desc:0 "Adds 20 infantry and 10 armoured divisions to the United States, plus a large equipment stockpile (30,000 small arms, 1,500 tanks and more) and 500,000 manpower. For checking whether the AI deploys to Afghanistan. Can be used repeatedly."

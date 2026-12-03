@@ -38,6 +38,7 @@ add_ideas = ma_reserve_currency # 基軸通貨国（金利 -1%）
 set_variable = { ma_education_start = 60 }
 # 失業率（2000年1月 4.0%。基礎失業率は 6% - 柔軟な労働市場 1.5% = 4.5%）
 add_ideas = ma_flexible_labor_market
+add_ideas = ma_usa_dotcom_bubble # ITバブル（2001年3月に崩壊。MA_History_2001.txt）
 set_variable = { ma_unemployment_start = 0.04 }
 # 議会：大統領は民主党、上下両院は共和党 → 少数派
 set_variable = { ma_parliament = 3 }

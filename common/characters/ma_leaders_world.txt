@@ -482,11 +482,24 @@ characters = {
 			id = -1
 		}
 	}
-	AFG_mohammed_omar = {
-		name = AFG_mohammed_omar
+	AFG_burhanuddin_rabbani = {
+		name = AFG_burhanuddin_rabbani
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/AFG/Portrait_AFG_mohammed_omar.dds"
+				large = "gfx/leaders/AFG/Portrait_AFG_burhanuddin_rabbani.dds"
+			}
+		}
+		country_leader = {
+			ideology = islamic_democracy
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	TAL_mohammed_omar = {
+		name = TAL_mohammed_omar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TAL/Portrait_TAL_mohammed_omar.dds"
 			}
 		}
 		country_leader = {

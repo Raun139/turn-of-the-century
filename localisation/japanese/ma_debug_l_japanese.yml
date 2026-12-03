@@ -9,3 +9,7 @@
  ma_debug.1.d:0 "[GetDateText]\n\n[ma_dbg_war_attacker.GetNameDefCap]（[ma_dbg_war_attacker.GetTag]）が [ma_dbg_war_defender.GetNameDefCap]（[ma_dbg_war_defender.GetTag]）に宣戦布告した。"
  ma_debug.1.a:0 "確認した"
  ma_debug.1.b:0 "以後の通知を止める"
+ ma_debug_attache_welcome:0 "駐在武官を受け入れてもらう"
+ ma_debug_attache_welcome_desc:0 "戦争中の全ての国と互いに関係を +100 にし（毎月少しずつ戻る）、政治力 +300・指揮力 +150 を得ます。駐在武官の派遣（政治力100・指揮力50）を受け入れてもらいやすくし、戦闘を見られるようにします。"
+ ma_debug_usa_reinforce:0 "アメリカの戦力を増やす（テスト）"
+ ma_debug_usa_reinforce_desc:0 "アメリカに歩兵師団20・機甲師団10を追加し、装備の備蓄（小火器3万、戦車1,500など）と人的資源50万を与えます。アフガニスタンへの派兵を AI が行うかの確認用です。何度でも使えます。"

@@ -40,7 +40,8 @@ GEO|a|y|2000.4.9|60|25,7,7,0,5,0,45|c=復興連合|Union of Democratic Revival;l
 ARM|c|y|2003.2.19|60|42,5,3,8,12,0,0|c=統一ブロック|Unity bloc (Republican Party);l=法治国家党|Orinats Yerkir;s=社会民主党|Social Democratic Hunchakian Party;n=アルメニア革命連盟|ARF~Armenian Revolutionary Federation;k=共産党|Communist Party of Armenia
 AZR|a|y|2000.11.5|60|8,10,0,5,4,3,70|c=人民戦線|Popular Front;l=ミュサヴァト|Musavat;n=国民独立党|National Independence Party;k=共産党|Communist Party;i=イスラム党|Islamic Party;a=新アゼルバイジャン党|New Azerbaijan Party
 # ---------- 中東・北アフリカ ----------
-AFG|i|n|-|-|3,0,0,2,2,75,18|c=国王派|Royalists;n=民族主義者|Nationalists;k=人民民主党|PDPA remnants;i=ターリバーン|Taliban;a=北部同盟~アフガニスタン救国統一イスラム戦線|Northern Alliance~United Islamic Front
+AFG|i|n|-|-|15,0,0,3,2,60,20|c=国王派|Royalists;n=民族主義者|Nationalists;k=人民民主党|PDPA remnants;i=イスラム協会~アフガニスタン・イスラム協会|Jamiat~Jamiat-e Islami;a=イスラム国民運動|Junbish~National Islamic Movement
+TAL|i|n|-|-|3,0,0,2,0,90,5|c=国王派|Royalists;n=民族主義者|Nationalists;i=ターリバーン|Taliban;a=部族長|Tribal elders
 ISR|s|y|2001.2.6|48|28,12,27,15,3,4,0|c=リクード|Likud;l=メレツ|Meretz;s=ひとつのイスラエル|One Israel (Labor);n=シャス|Shas;k=ハダシュ|Hadash;i=アラブ統一リスト|United Arab List
 JOR|a|n|-|-|2,5,0,5,3,15,70|l=国民憲法党|National Constitutional Party;n=バアス党|Arab Ba'ath Party;k=共産党|Communist Party;i=イスラム行動戦線|Islamic Action Front;a=国王派|Royalist independents
 IRQ|a|n|-|-|0,4,0,8,3,10,75|l=イラク国民会議|INC~Iraqi National Congress;n=クルディスタン民主党|KDP~Kurdistan Democratic Party;k=イラク共産党|Iraqi Communist Party;i=イスラム革命最高評議会|SCIRI;a=バアス党|Ba'ath Party

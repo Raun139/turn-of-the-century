@@ -1,0 +1,7 @@
+# Turn of the Century: デバッグ用の関係の補正（駐在武官を受け入れてもらうため。ma_debug_attache_welcome）
+opinion_modifiers = {
+	ma_debug_attache_welcome = {
+		value = 100
+		decay = 1
+	}
+}

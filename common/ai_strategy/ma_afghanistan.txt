@@ -1,0 +1,66 @@
+# Turn of the Century: アフガニスタンの内戦のAI（usa-content-design.md）
+# 装備が6割程度だと、AIの戦闘計画は「慎重」のままで攻撃を始めない（2026-12-03 のテストで、タリバンが2001年9月まで一度も攻撃しなかった）。
+# タリバンは北部同盟への攻勢を「標準」で、アメリカの支援を受けた北部同盟は「突撃」で行う。
+
+# タリバンの北部攻勢（アメリカの空爆が始まったら守りに回る）
+ma_tal_northern_offensive = {
+	allowed = { original_tag = TAL }
+	enable = {
+		has_war_with = AFG
+		NOT = { has_idea = ma_tal_us_air_campaign }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = AFG
+		ratio = 0.5
+		priority = 100
+		ordertype = front
+		execution_type = balanced
+		execute_order = yes
+	}
+}
+
+# 北部同盟の反攻（不朽の自由作戦の「アメリカの支援」がある間）
+ma_afg_counteroffensive = {
+	allowed = { original_tag = AFG }
+	enable = {
+		has_war_with = TAL
+		has_idea = ma_afg_us_support
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = front_control
+		tag = TAL
+		ratio = 1.0
+		priority = 100
+		ordertype = front
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+# アメリカ・イギリスの義勇軍（不朽の自由作戦。common/ideas/ma_usa_ideas.txt の ma_usa_oef_volunteers がある間）
+#   front_unit_request で前線に回させる方法は、内陸国への派兵を AI が行わず失敗した（2026-12-03）。
+#   義勇軍は海を越えずに約14日で相手国へ移る（define VOLUNTEERS_TRANSFER_SPEED）
+ma_usa_volunteers_afghanistan = {
+	allowed = {
+		OR = {
+			original_tag = USA
+			original_tag = ENG
+		}
+	}
+	enable = {
+		has_idea = ma_usa_oef_volunteers
+		AFG = { exists = yes has_war_with = TAL }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = AFG
+		value = 500
+	}
+}

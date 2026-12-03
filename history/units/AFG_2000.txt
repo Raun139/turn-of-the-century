@@ -1,8 +1,7 @@
-﻿# Millennium Age: 開始時の部隊（tools/military_gen/oob_gen.py で生成）
-
+﻿# Millennium Age: 開始時の部隊（アフガニスタンの内戦。usa-content-design.md）
 
 division_template = {
-	name = "歩兵師団"
+	name = "北部同盟歩兵"
 	regiments = {
 		ma_infantry = { x = 0 y = 0 }
 		ma_infantry = { x = 0 y = 1 }
@@ -10,27 +9,21 @@ division_template = {
 		ma_infantry = { x = 1 y = 0 }
 		ma_infantry = { x = 1 y = 1 }
 		ma_infantry = { x = 1 y = 2 }
-		ma_field_artillery_bn = { x = 2 y = 0 }
 	}
 	support = {
-		ma_engineer = { x = 0 y = 0 }
-		ma_recon = { x = 0 y = 1 }
-		ma_air_defense_co = { x = 0 y = 2 }
-		ma_logistics = { x = 0 y = 3 }
+		ma_recon = { x = 0 y = 0 }
 	}
 }
 
 units = {
-	division = { name = "第1歩兵師団" location = 10737 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
-	division = { name = "第2歩兵師団" location = 7916 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
-	division = { name = "第3歩兵師団" location = 7984 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
-	division = { name = "第4歩兵師団" location = 10852 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
-	division = { name = "第5歩兵師団" location = 12769 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
-	division = { name = "第6歩兵師団" location = 5082 division_template = "歩兵師団" start_experience_factor = 0.1 start_equipment_factor = 0.7 }
+	division = { name = "パンジシール第1軍" location = 10781 division_template = "北部同盟歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "パンジシール第2軍" location = 7519 division_template = "北部同盟歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
+	division = { name = "バダフシャン軍" location = 10826 division_template = "北部同盟歩兵" start_experience_factor = 0.3 start_equipment_factor = 0.9 }
 }
 
-air_wings = {
-	267 = {
-		ma_fighter_1990 = { owner = "AFG" amount = 10 }
-	}
+# 補充用の備蓄（装備が足りないとAIが攻撃を始めないため）
+instant_effect = {
+	add_equipment_to_stockpile = { type = ma_small_arms_1990 amount = 600 producer = AFG }
+	add_equipment_to_stockpile = { type = ma_support_equipment_1 amount = 60 producer = AFG }
+	add_equipment_to_stockpile = { type = ma_vehicle_1990 amount = 30 producer = AFG }
 }

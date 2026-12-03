@@ -1,4 +1,4 @@
-# Millennium Age: バニラの改変コピー。旧イデオロギー（fascism/communism/democratic/neutrality）を新イデオロギーに置き換え（民主→保守・自由・社民、中立→権威主義・イスラム主義、ファシズム→ナショナリズム、共産→共産主義）
+# Millennium Age: バニラのコピー。暗号の奪取の条件の研究 mechanical_computing（このmodにない）を ma_tech_computing_1990 に置き換え
 ### operations are sorted by order of 
 ### 1) no. of required operatives
 ### 2) required network strength
@@ -498,7 +498,7 @@ operation_capture_cipher = { ### 3 1/55
 			target = FROM
 			value > 25
 		}
-		has_tech = mechanical_computing
+		has_tech = ma_tech_computing_1990
 		has_done_agency_upgrade = upgrade_form_department
 		NOT = {
 			ROOT = { is_fully_decrypted = FROM }
@@ -1137,27 +1137,27 @@ operation_coup_government = { ### 7 1/70
 			}
 			if = {
 				limit = {
-					PREV.ROOT = { has_government = nationalist }
+					PREV.ROOT = { has_government = fascism }
 				}
-				nationalist > 0.2
+				fascism > 0.2
 			}
 			if = {
 				limit = {
-					PREV.ROOT = { has_government = communist }
+					PREV.ROOT = { has_government = communism }
 				}
-				communist > 0.2
+				communism > 0.2
 			}
 			if = {
 				limit = {
-					PREV.ROOT = { OR = { has_government = conservative has_government = liberal has_government = social_democrat } }
+					PREV.ROOT = { has_government = democratic }
 				}
-				OR = { conservative > 0.2 liberal > 0.2 social_democrat > 0.2 }
+				democratic > 0.2
 			}
 			if = {
 				limit = {
-					PREV.ROOT = { OR = { has_government = authoritarian has_government = islamist } }
+					PREV.ROOT = { has_government = neutrality }
 				}
-				OR = { authoritarian > 0.2 islamist > 0.2 }
+				neutrality > 0.2
 			}
 				#set_temp_variable = { coup_ideology@ROOT = PREV.ROOT.current_party_ideology_group }
 				#set_temp_variable = { coup_ideology_popularity@ROOT = party_popularity@ROOT.coup_ideology }

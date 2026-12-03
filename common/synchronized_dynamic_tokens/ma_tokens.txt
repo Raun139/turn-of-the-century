@@ -13,3 +13,8 @@ nationalist
 communist
 islamist
 authoritarian
+ma_growth_rate
+ma_corporate_tax_base
+ma_unemployment_base
+ma_education_target_bonus
+ma_power_shortage_penalty

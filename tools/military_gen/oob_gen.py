@@ -62,8 +62,8 @@ def template(name, regiments, support):
 SUP = ["ma_engineer", "ma_recon", "ma_air_defense_co", "ma_logistics"]
 TEMPLATES = {
     "inf": ("歩兵師団", [["ma_infantry"] * 3, ["ma_infantry"] * 3, ["ma_field_artillery_bn"]], SUP),
-    "arm": ("機甲師団", [["ma_medium_armor"] * 4, ["ma_mechanized"] * 4, ["ma_sp_artillery_bn"]], SUP + ["ma_aviation"]),
-    "harm": ("機甲師団", [["ma_heavy_armor"] * 4, ["ma_mechanized"] * 4, ["ma_sp_artillery_bn"]], SUP + ["ma_aviation"]),
+    "arm": ("機甲師団", [["ma_medium_armor"] * 3, ["ma_medium_armor"] * 3, ["ma_mechanized"] * 3, ["ma_mechanized"] * 3, ["ma_sp_artillery_bn"] * 2], SUP + ["ma_aviation"]),
+    "harm": ("機甲師団", [["ma_heavy_armor"] * 3, ["ma_heavy_armor"] * 3, ["ma_mechanized"] * 3, ["ma_mechanized"] * 3, ["ma_sp_artillery_bn"] * 2], SUP + ["ma_aviation"]),
     "mar": ("海兵師団", [["ma_marines"] * 3, ["ma_marines"] * 3, ["ma_field_artillery_bn"]], ["ma_engineer", "ma_recon", "ma_logistics"]),
     "abn": ("空挺師団", [["ma_airborne"] * 3, ["ma_airborne"] * 3], ["ma_engineer", "ma_recon", "ma_aviation"]),
     "sf": ("特殊部隊群", [["ma_special_forces"] * 2, ["ma_special_forces"] * 2], ["ma_recon"]),

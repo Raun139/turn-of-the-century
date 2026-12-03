@@ -1,0 +1,34 @@
+﻿# Millennium Age: デバッグ用（ma_debug_usa_reinforce）。アメリカに歩兵師団20・機甲師団10を追加する。テンプレートは USA_2000 のもの
+
+units = {
+	division = { name = "テスト歩兵師団1" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団2" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団3" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団4" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団5" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団6" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団7" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団8" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団9" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団10" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団11" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団12" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団13" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団14" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団15" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団16" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団17" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団18" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団19" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト歩兵師団20" location = 3957 division_template = "歩兵師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団1" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団2" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団3" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団4" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団5" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団6" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団7" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団8" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団9" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+	division = { name = "テスト機甲師団10" location = 3957 division_template = "機甲師団" start_experience_factor = 0.3 start_equipment_factor = 1.0 }
+}

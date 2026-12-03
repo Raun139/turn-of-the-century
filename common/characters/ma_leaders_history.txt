@@ -27,4 +27,70 @@ characters = {
 			id = -1
 		}
 	}
+	# --- アフガニスタン（usa-content-design.md） ---
+	# 暫定行政機構の議長（2001年12月22日、ボン合意による）
+	AFG_hamid_karzai = {
+		name = AFG_hamid_karzai
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFG/Portrait_AFG_hamid_karzai.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberal_conservatism
+			expire = "2050.1.1"
+			id = -1
+		}
+	}
+	# 北部同盟の軍事指導者「パンジシールの獅子」。開始時に登用（history）。2001年9月9日に暗殺される
+	AFG_ahmad_shah_massoud = {
+		name = AFG_ahmad_shah_massoud
+		portraits = {
+			army = {
+				large = "gfx/leaders/AFG/Portrait_AFG_ahmad_shah_massoud.dds"
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	# マスードの後継の司令官（2001年9月）
+	AFG_mohammed_fahim = {
+		name = AFG_mohammed_fahim
+		portraits = {
+			army = {
+				large = "gfx/leaders/AFG/Portrait_AFG_mohammed_fahim.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	# ウズベク系の軍閥（イスラム国民運動）。トルコの亡命から2001年4月に帰国
+	AFG_abdul_rashid_dostum = {
+		name = AFG_abdul_rashid_dostum
+		portraits = {
+			army = {
+				large = "gfx/leaders/AFG/Portrait_AFG_abdul_rashid_dostum.dds"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
 }

@@ -26,12 +26,17 @@ division_template = {
 		ma_heavy_armor = { x = 0 y = 0 }
 		ma_heavy_armor = { x = 0 y = 1 }
 		ma_heavy_armor = { x = 0 y = 2 }
-		ma_heavy_armor = { x = 0 y = 3 }
-		ma_mechanized = { x = 1 y = 0 }
-		ma_mechanized = { x = 1 y = 1 }
-		ma_mechanized = { x = 1 y = 2 }
-		ma_mechanized = { x = 1 y = 3 }
-		ma_sp_artillery_bn = { x = 2 y = 0 }
+		ma_heavy_armor = { x = 1 y = 0 }
+		ma_heavy_armor = { x = 1 y = 1 }
+		ma_heavy_armor = { x = 1 y = 2 }
+		ma_mechanized = { x = 2 y = 0 }
+		ma_mechanized = { x = 2 y = 1 }
+		ma_mechanized = { x = 2 y = 2 }
+		ma_mechanized = { x = 3 y = 0 }
+		ma_mechanized = { x = 3 y = 1 }
+		ma_mechanized = { x = 3 y = 2 }
+		ma_sp_artillery_bn = { x = 4 y = 0 }
+		ma_sp_artillery_bn = { x = 4 y = 1 }
 	}
 	support = {
 		ma_engineer = { x = 0 y = 0 }

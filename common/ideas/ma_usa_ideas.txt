@@ -1,0 +1,184 @@
+# Millennium Age: アメリカ 2000〜2001年の国民精神（usa-content-design.md）
+# 景気の精神は全ての国共通の独自modifier（ma_growth_rate・ma_corporate_tax_base・ma_unemployment_base・ma_interest_rate）だけを使う
+ideas = {
+	country = {
+		#####################################################
+		# アメリカ
+		#####################################################
+		# ITバブル（開始時。2001年3月のイベント ma_history.22 で外れる）
+		ma_usa_dotcom_bubble = {
+			picture = generic_economic_increase
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = 0.01
+				ma_corporate_tax_base = 0.15
+				ma_unemployment_base = -0.005
+			}
+		}
+		# 景気後退（ITバブルの崩壊から。2001年3月〜11月の景気後退、270日）
+		ma_usa_recession_2001 = {
+			picture = generic_economic_crisis
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = -0.015
+				ma_corporate_tax_base = -0.15
+				ma_unemployment_base = 0.008
+			}
+		}
+		# FRBの利下げ（2001年に11回。540日）
+		ma_usa_fed_easing = {
+			picture = generic_mild_economic_recovery
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = 0.005
+				ma_interest_rate = -0.01
+			}
+		}
+		# 不朽の自由作戦（アメリカ・イギリス。540日）。北部同盟（AFG）への義勇軍の派遣で表す
+		#   保守・自由などは世界緊張度30%未満だと義勇軍を送れない（00_ideologies.txt の send_volunteers_tension = 0.3）ので、その条件を外す
+		#   送れる師団数の上限 = 0.05×相手のプロヴィンス数 + 0.05×自国の師団数（defines）に +6
+		ma_usa_oef_volunteers = {
+			picture = generic_air_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				send_volunteers_tension = -0.3
+				send_volunteer_size = 6
+			}
+		}
+		# 9.11後の結束（365日）
+		ma_usa_sept11_unity = {
+			picture = generic_morale_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.20
+			}
+		}
+		# 同時多発テロの衝撃（航空・旅行業の落ち込み、株式市場の休場。90日）
+		ma_usa_sept11_shock = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = -0.005
+			}
+		}
+		# 京都議定書からの離脱（国家方針）
+		ma_usa_energy_policy = {
+			picture = generic_energy_concern
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_ma_power_coal_factor = 0.10
+				production_speed_ma_power_gas_factor = 0.10
+				production_speed_ma_power_oil_factor = 0.10
+			}
+		}
+		# 落ちこぼれゼロ法（国家方針。汎用の教育改革と同じ ma_education_target_bonus）
+		ma_usa_nclb_act = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_education_target_bonus = 3
+			}
+		}
+		# 国土安全保障局（国家方針）
+		ma_usa_dhs_office = {
+			picture = generic_intel_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				encryption_factor = 0.10
+			}
+		}
+
+		#####################################################
+		# アフガニスタン（北部同盟 AFG とタリバン TAL）、パキスタン
+		#####################################################
+		# パンジシールの抵抗（北部同盟。山岳の拠点で持ちこたえる）
+		ma_nal_mountain_redoubt = {
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.20
+				army_org_factor = 0.10
+			}
+		}
+		# ターリバーン政権（北部への攻勢は行き詰まっている）
+		ma_tal_regime = {
+			picture = closed_economy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.15
+			}
+		}
+		# アメリカの空爆（不朽の自由作戦。150日）
+		ma_tal_us_air_campaign = {
+			picture = generic_air_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.30
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+			}
+		}
+		# アメリカの支援（航空支援・特殊部隊・資金。365日）
+		ma_afg_us_support = {
+			picture = generic_license_production
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.30
+				army_org_factor = 0.10
+			}
+		}
+		# マスードの死（2001年9月9日。120日）
+		ma_afg_massoud_death = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.10
+				stability_factor = -0.05
+			}
+		}
+		# パキスタンからの支援（タリバン。毎月の武器・弾薬。パキスタンがアメリカに協力すると止まる。ma_afghanistan_on_actions.txt）
+		ma_tal_pakistan_support = {
+			picture = generic_license_production
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				custom_modifier_tooltip = ma_tal_pakistan_support_tt
+			}
+		}
+		# 周辺国からの支援（北部同盟。ロシア・イラン・インドなどからの武器。ma_afghanistan_on_actions.txt）
+		ma_afg_foreign_support = {
+			picture = generic_license_production
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				custom_modifier_tooltip = ma_afg_foreign_support_tt
+			}
+		}
+		# テロとの戦いへの協力（パキスタン。制裁の解除と援助、国内のイスラム主義勢力の反発。730日）
+		ma_pak_war_on_terror_ally = {
+			picture = free_trade
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				ma_growth_rate = 0.005
+				stability_factor = -0.03
+			}
+		}
+	}
+}

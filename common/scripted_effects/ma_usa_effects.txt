@@ -1,0 +1,21 @@
+# Millennium Age: アメリカ 2000〜2001年の効果（usa-content-design.md）
+
+# 与党の支持率を上げる（9.11の結束など）
+ma_ruling_party_popularity_up_10 = {
+	if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = 0.10 } }
+	else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = 0.10 } }
+	else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = 0.10 } }
+	else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = 0.10 } }
+	else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = 0.10 } }
+	else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = 0.10 } }
+	else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = 0.10 } }
+}
+ma_ruling_party_popularity_up_2 = {
+	if = { limit = { has_government = conservative } add_popularity = { ideology = conservative popularity = 0.02 } }
+	else_if = { limit = { has_government = liberal } add_popularity = { ideology = liberal popularity = 0.02 } }
+	else_if = { limit = { has_government = social_democrat } add_popularity = { ideology = social_democrat popularity = 0.02 } }
+	else_if = { limit = { has_government = nationalist } add_popularity = { ideology = nationalist popularity = 0.02 } }
+	else_if = { limit = { has_government = communist } add_popularity = { ideology = communist popularity = 0.02 } }
+	else_if = { limit = { has_government = islamist } add_popularity = { ideology = islamist popularity = 0.02 } }
+	else_if = { limit = { has_government = authoritarian } add_popularity = { ideology = authoritarian popularity = 0.02 } }
+}

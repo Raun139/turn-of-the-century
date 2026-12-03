@@ -1,0 +1,6 @@
+# アメリカの政策（2000〜2001年。usa-content-design.md）
+ma_usa_category = {
+	icon = generic_political_actions
+	allowed = { original_tag = USA }
+	priority = 60
+}

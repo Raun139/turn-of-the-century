@@ -582,6 +582,10 @@ defined_text = {
 		localization_key = ART_conservative_party
 	}
 	text = {
+		trigger = { tag = TAL }
+		localization_key = TAL_conservative_party
+	}
+	text = {
 		localization_key = conservative
 	}
 }
@@ -2275,6 +2279,10 @@ defined_text = {
 		localization_key = ART_nationalist_party
 	}
 	text = {
+		trigger = { tag = TAL }
+		localization_key = TAL_nationalist_party
+	}
+	text = {
 		localization_key = nationalist
 	}
 }
@@ -2757,6 +2765,10 @@ defined_text = {
 		localization_key = COM_islamist_party
 	}
 	text = {
+		trigger = { tag = TAL }
+		localization_key = TAL_islamist_party
+	}
+	text = {
 		localization_key = islamist
 	}
 }
@@ -3138,6 +3150,10 @@ defined_text = {
 	text = {
 		trigger = { tag = ART }
 		localization_key = ART_authoritarian_party
+	}
+	text = {
+		trigger = { tag = TAL }
+		localization_key = TAL_authoritarian_party
 	}
 	text = {
 		localization_key = authoritarian
