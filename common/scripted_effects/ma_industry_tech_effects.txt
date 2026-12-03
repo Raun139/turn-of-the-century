@@ -1,0 +1,17 @@
+# Millennium Age: 研究の有無から数える効果（tools/industry_gen/gen.py で生成）
+# 情報化の研究の生産性成長率（研究の modifier ma_growth_rate と同じ値）。国家財政のツールチップで国民精神などの補正と分けて表示するために数える
+ma_industry_tech_growth_calc = {
+	set_variable = { ma_growth_it = 0 }
+	if = { limit = { has_tech = ma_tech_informatization_1990 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_1995 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2000 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2005 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2010 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2015 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2020 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2025 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2030 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2035 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2040 } add_to_variable = { ma_growth_it = 0.001 } }
+	if = { limit = { has_tech = ma_tech_informatization_2045 } add_to_variable = { ma_growth_it = 0.001 } }
+}

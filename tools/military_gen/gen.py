@@ -445,15 +445,9 @@ def gen_tech():
         put("common/technologies/" + f,
             "# Millennium Age: バニラの軍事研究を無効化するための空ファイル（同名で上書き）\ntechnologies = {\n}\n")
 
-    # 電子工学：装備・モジュールの解禁と核研究を取り除いたコピー
-    src = open(os.path.join(VAN, "technologies/electronic_mechanical_engineering.txt"), encoding="utf-8-sig").read()
-    src = strip_blocks(src, ["enable_equipment_modules", "enable_equipments", "enable_subunits"])
-    for t in ["atomic_research", "nuclear_reactor", "nuclear_reactor_heavy_water", "nukes"]:
-        src = strip_named_block(src, t)
-    # 軍事系フォルダにも置かれている研究（無線など）は、そのフォルダから外す
-    src = strip_folder_entries(src, [l[3] for l in LINES])
+    # 電子工学：バニラの研究は使わない（工学の研究は tools/industry_gen の ma_industry_tech.txt）。同名の空ファイルで無効化
     put("common/technologies/electronic_mechanical_engineering.txt",
-        "# Millennium Age: バニラのコピーから、装備・モジュールの解禁と核研究（ma_nuclear_weapons に統合）を取り除いたもの\n" + src)
+        "# Millennium Age: バニラの電子工学研究を無効化するための空ファイル（同名で上書き。工学の研究は ma_industry_tech.txt）\ntechnologies = {\n}\n")
 
     # technology_tags：フォルダの表示を DLC に関係なく同じにし、カテゴリを追加
     tags = open(os.path.join(VAN, "technology_tags/00_technology.txt"), encoding="utf-8-sig").read()

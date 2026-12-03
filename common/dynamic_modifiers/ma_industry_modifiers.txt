@@ -8,5 +8,5 @@ ma_industry_resources = {
 	country_resource_aluminium = ma_ind_neg_alu
 	country_resource_rubber = ma_ind_neg_rubber
 	production_speed_industrial_complex_factor = ma_ind_mod_build
-	ma_growth_rate = ma_ind_mod_growth
+	# 生産性成長率の低下（ma_ind_mod_growth）は ma_finance_effects.txt で直接足す（国民精神の補正と分けて表示するため）
 }

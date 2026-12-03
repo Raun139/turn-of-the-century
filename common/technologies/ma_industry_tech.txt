@@ -1,0 +1,1107 @@
+# Millennium Age: 工業・工学の研究（tools/industry_gen/gen.py で生成）
+# 系統ごとに1990〜2045年の5年ごとの世代。1つの世代の効果はどれも同じで、開始時に持っている世代の分も効く
+technologies = {
+	ma_tech_construction_1990 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = industry_folder position = { x = 0 y = 0 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_1995 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = industry_folder position = { x = 0 y = 2 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2000 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = industry_folder position = { x = 0 y = 4 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2005 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = industry_folder position = { x = 0 y = 6 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2010 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = industry_folder position = { x = 0 y = 8 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2015 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = industry_folder position = { x = 0 y = 10 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2020 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = industry_folder position = { x = 0 y = 12 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2025 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = industry_folder position = { x = 0 y = 14 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2030 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = industry_folder position = { x = 0 y = 16 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2035 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = industry_folder position = { x = 0 y = 18 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2040 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		path = { leads_to_tech = ma_tech_construction_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = industry_folder position = { x = 0 y = 20 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_construction_2045 = {
+		production_speed_buildings_factor = 0.04
+		industry_repair_factor = 0.05
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = industry_folder position = { x = 0 y = 22 } }
+		categories = { industry construction_tech }
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_1990 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = industry_folder position = { x = 0 y = 0 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_1995 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = industry_folder position = { x = 0 y = 2 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2000 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = industry_folder position = { x = 0 y = 4 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2005 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = industry_folder position = { x = 0 y = 6 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2010 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = industry_folder position = { x = 0 y = 8 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2015 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = industry_folder position = { x = 0 y = 10 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2020 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = industry_folder position = { x = 0 y = 12 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2025 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = industry_folder position = { x = 0 y = 14 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2030 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = industry_folder position = { x = 0 y = 16 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2035 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = industry_folder position = { x = 0 y = 18 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2040 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		path = { leads_to_tech = ma_tech_production_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = industry_folder position = { x = 0 y = 20 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_production_2045 = {
+		production_factory_max_efficiency_factor = 0.03
+		production_factory_efficiency_gain_factor = 0.05
+		equipment_conversion_speed = 0.05
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = industry_folder position = { x = 0 y = 22 } }
+		categories = { industry cat_production }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_1990 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		enable_building = { building = fuel_silo level = 3 }
+		enable_building = { building = synthetic_refinery level = 3 }
+		path = { leads_to_tech = ma_tech_resources_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = industry_folder position = { x = 0 y = 0 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_1995 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = industry_folder position = { x = 0 y = 2 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2000 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = industry_folder position = { x = 0 y = 4 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2005 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = industry_folder position = { x = 0 y = 6 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2010 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = industry_folder position = { x = 0 y = 8 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2015 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = industry_folder position = { x = 0 y = 10 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2020 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = industry_folder position = { x = 0 y = 12 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2025 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = industry_folder position = { x = 0 y = 14 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2030 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = industry_folder position = { x = 0 y = 16 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2035 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = industry_folder position = { x = 0 y = 18 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2040 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		path = { leads_to_tech = ma_tech_resources_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = industry_folder position = { x = 0 y = 20 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_resources_2045 = {
+		local_resources_factor = 0.02
+		fuel_gain_factor = 0.05
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = industry_folder position = { x = 0 y = 22 } }
+		categories = { industry excavation_tech synth_resources }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_1990 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = industry_folder position = { x = 0 y = 0 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_1995 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = industry_folder position = { x = 0 y = 2 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2000 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = industry_folder position = { x = 0 y = 4 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2005 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = industry_folder position = { x = 0 y = 6 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2010 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = industry_folder position = { x = 0 y = 8 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2015 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = industry_folder position = { x = 0 y = 10 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2020 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = industry_folder position = { x = 0 y = 12 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2025 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = industry_folder position = { x = 0 y = 14 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2030 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = industry_folder position = { x = 0 y = 16 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2035 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = industry_folder position = { x = 0 y = 18 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2040 = {
+		ma_growth_rate = 0.001
+		path = { leads_to_tech = ma_tech_informatization_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = industry_folder position = { x = 0 y = 20 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_informatization_2045 = {
+		ma_growth_rate = 0.001
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = industry_folder position = { x = 0 y = 22 } }
+		categories = { industry }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_1990 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = electronics_folder position = { x = 0 y = 0 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_1995 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = electronics_folder position = { x = 0 y = 2 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2000 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = electronics_folder position = { x = 0 y = 4 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2005 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = electronics_folder position = { x = 0 y = 6 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2010 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = electronics_folder position = { x = 0 y = 8 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2015 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = electronics_folder position = { x = 0 y = 10 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2020 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = electronics_folder position = { x = 0 y = 12 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2025 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = electronics_folder position = { x = 0 y = 14 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2030 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = electronics_folder position = { x = 0 y = 16 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2035 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = electronics_folder position = { x = 0 y = 18 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2040 = {
+		research_speed_factor = 0.03
+		path = { leads_to_tech = ma_tech_computing_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = electronics_folder position = { x = 0 y = 20 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_computing_2045 = {
+		research_speed_factor = 0.03
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = electronics_folder position = { x = 0 y = 22 } }
+		categories = { electronics computing_tech }
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_1990 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = electronics_folder position = { x = 0 y = 0 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_1995 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = electronics_folder position = { x = 0 y = 2 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2000 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = electronics_folder position = { x = 0 y = 4 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2005 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = electronics_folder position = { x = 0 y = 6 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2010 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = electronics_folder position = { x = 0 y = 8 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2015 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = electronics_folder position = { x = 0 y = 10 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2020 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = electronics_folder position = { x = 0 y = 12 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2025 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = electronics_folder position = { x = 0 y = 14 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2030 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = electronics_folder position = { x = 0 y = 16 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2035 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = electronics_folder position = { x = 0 y = 18 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2040 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		path = { leads_to_tech = ma_tech_comms_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = electronics_folder position = { x = 0 y = 20 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_comms_2045 = {
+		coordination_bonus = 0.01
+		land_reinforce_rate = 0.01
+		command_power_gain_mult = 0.03
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = electronics_folder position = { x = 0 y = 22 } }
+		categories = { electronics }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_1990 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		enable_building = { building = radar_station level = 3 }
+		path = { leads_to_tech = ma_tech_crypto_sensor_1995 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1990
+		folder = { name = electronics_folder position = { x = 0 y = 0 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_1995 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		enable_building = { building = radar_station level = 4 }
+		path = { leads_to_tech = ma_tech_crypto_sensor_2000 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 1995
+		folder = { name = electronics_folder position = { x = 0 y = 2 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2000 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		enable_building = { building = radar_station level = 5 }
+		path = { leads_to_tech = ma_tech_crypto_sensor_2005 research_cost_coeff = 1 }
+		research_cost = 1
+		start_year = 2000
+		folder = { name = electronics_folder position = { x = 0 y = 4 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2005 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		enable_building = { building = radar_station level = 6 }
+		path = { leads_to_tech = ma_tech_crypto_sensor_2010 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2005
+		folder = { name = electronics_folder position = { x = 0 y = 6 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2010 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2015 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2010
+		folder = { name = electronics_folder position = { x = 0 y = 8 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2015 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2020 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2015
+		folder = { name = electronics_folder position = { x = 0 y = 10 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2020 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2025 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2020
+		folder = { name = electronics_folder position = { x = 0 y = 12 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2025 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2030 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2025
+		folder = { name = electronics_folder position = { x = 0 y = 14 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2030 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2035 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2030
+		folder = { name = electronics_folder position = { x = 0 y = 16 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2035 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2040 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2035
+		folder = { name = electronics_folder position = { x = 0 y = 18 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2040 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		path = { leads_to_tech = ma_tech_crypto_sensor_2045 research_cost_coeff = 1 }
+		research_cost = 1.5
+		start_year = 2040
+		folder = { name = electronics_folder position = { x = 0 y = 20 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+	ma_tech_crypto_sensor_2045 = {
+		encryption_factor = 0.05
+		decryption_factor = 0.05
+		static_anti_air_hit_chance_factor = 0.03
+		research_cost = 1.5
+		start_year = 2045
+		folder = { name = electronics_folder position = { x = 0 y = 22 } }
+		categories = { electronics encryption_tech decryption_tech radar_tech }
+		ai_will_do = {
+			factor = 1
+			modifier = { factor = 2 is_major = yes }
+		}
+	}
+}

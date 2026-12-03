@@ -278,7 +278,15 @@ ma_finance_calc = {
 	add_to_variable = { ma_growth = ma_edu_growth }
 	# 国民精神などによる補正（独自modifier ma_growth_rate。頭脳流出・資本流出・デフレ不況・景気の精神など）
 	set_variable = { ma_growth_mod = modifier@ma_growth_rate }
+	# 情報化の研究（ma_industry_tech.txt。研究の modifier ma_growth_rate、1世代ごとに +0.1%）は
+	# ツールチップで別の行にするため、研究の有無から数えて（ma_industry_tech_effects.txt）国民精神などの補正から差し引く。
+	# 失業率の計算（ma_growth_mod を使う）にも入らない
+	ma_industry_tech_growth_calc = yes
+	subtract_from_variable = { ma_growth_mod = ma_growth_it }
 	add_to_variable = { ma_growth = ma_growth_mod }
+	add_to_variable = { ma_growth = ma_growth_it }
+	# 産業の資源不足（ma_industry_effects.txt。すべて足りないとき -1%）
+	add_to_variable = { ma_growth = ma_ind_mod_growth }
 	clamp_variable = { var = ma_growth min = -0.05 max = 0.12 }
 
 	# --- 徴税効率（罰則のみ）= 1 + min(0, 行政支出の効果) × 0.3 ---

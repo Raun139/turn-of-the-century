@@ -1,0 +1,339 @@
+# Millennium Age: 工業・工学の研究のアイコン（バニラの画像を流用。tools/industry_gen/gen.py で生成）
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ma_tech_construction_1990_medium"
+		texturefile = "gfx/interface/technologies/basic_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_1995_medium"
+		texturefile = "gfx/interface/technologies/basic_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2000_medium"
+		texturefile = "gfx/interface/technologies/basic_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2005_medium"
+		texturefile = "gfx/interface/technologies/improved_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2010_medium"
+		texturefile = "gfx/interface/technologies/improved_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2015_medium"
+		texturefile = "gfx/interface/technologies/advanced_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2020_medium"
+		texturefile = "gfx/interface/technologies/advanced_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2025_medium"
+		texturefile = "gfx/interface/technologies/advanced_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2030_medium"
+		texturefile = "gfx/interface/technologies/improved_conversion.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2035_medium"
+		texturefile = "gfx/interface/technologies/improved_conversion.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2040_medium"
+		texturefile = "gfx/interface/technologies/advanced_conversion.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_construction_2045_medium"
+		texturefile = "gfx/interface/technologies/advanced_conversion.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_1990_medium"
+		texturefile = "gfx/interface/technologies/basic_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_1995_medium"
+		texturefile = "gfx/interface/technologies/basic_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2000_medium"
+		texturefile = "gfx/interface/technologies/improved_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2005_medium"
+		texturefile = "gfx/interface/technologies/improved_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2010_medium"
+		texturefile = "gfx/interface/technologies/advanced_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2015_medium"
+		texturefile = "gfx/interface/technologies/advanced_machine_tools.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2020_medium"
+		texturefile = "gfx/interface/technologies/assembly_line_production.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2025_medium"
+		texturefile = "gfx/interface/technologies/assembly_line_production.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2030_medium"
+		texturefile = "gfx/interface/technologies/flexible_line.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2035_medium"
+		texturefile = "gfx/interface/technologies/flexible_line.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2040_medium"
+		texturefile = "gfx/interface/technologies/streamlined_line.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_production_2045_medium"
+		texturefile = "gfx/interface/technologies/streamlined_line.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_1990_medium"
+		texturefile = "gfx/interface/technologies/excavation1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_1995_medium"
+		texturefile = "gfx/interface/technologies/excavation1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2000_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining1.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2005_medium"
+		texturefile = "gfx/interface/technologies/excavation2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2010_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2015_medium"
+		texturefile = "gfx/interface/technologies/excavation3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2020_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2025_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2030_medium"
+		texturefile = "gfx/interface/technologies/excavation4.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2035_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining4.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2040_medium"
+		texturefile = "gfx/interface/technologies/excavation5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_resources_2045_medium"
+		texturefile = "gfx/interface/technologies/fuel_refining5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_1990_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_1995_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2000_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2005_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2010_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry2.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2015_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2020_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2025_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry3.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2030_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry4.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2035_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry4.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2040_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_informatization_2045_medium"
+		texturefile = "gfx/interface/technologies/concentrated_industry5.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_1990_medium"
+		texturefile = "gfx/interface/technologies/mechanical_computing.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_1995_medium"
+		texturefile = "gfx/interface/technologies/mechanical_computing.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2000_medium"
+		texturefile = "gfx/interface/technologies/mechanical_computing.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2005_medium"
+		texturefile = "gfx/interface/technologies/computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2010_medium"
+		texturefile = "gfx/interface/technologies/computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2015_medium"
+		texturefile = "gfx/interface/technologies/computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2020_medium"
+		texturefile = "gfx/interface/technologies/improved_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2025_medium"
+		texturefile = "gfx/interface/technologies/improved_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2030_medium"
+		texturefile = "gfx/interface/technologies/improved_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2035_medium"
+		texturefile = "gfx/interface/technologies/advanced_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2040_medium"
+		texturefile = "gfx/interface/technologies/advanced_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_computing_2045_medium"
+		texturefile = "gfx/interface/technologies/advanced_computing_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_1990_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_1995_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2000_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2005_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2010_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2015_medium"
+		texturefile = "gfx/interface/technologies/radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2020_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2025_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2030_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_improved_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2035_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_improved_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2040_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_advanced_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_comms_2045_medium"
+		texturefile = "gfx/interface/technologies/sp_physics_advanced_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_1990_medium"
+		texturefile = "gfx/interface/technologies/basic_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_1995_medium"
+		texturefile = "gfx/interface/technologies/basic_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2000_medium"
+		texturefile = "gfx/interface/technologies/basic_decryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2005_medium"
+		texturefile = "gfx/interface/technologies/radio_detection.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2010_medium"
+		texturefile = "gfx/interface/technologies/improved_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2015_medium"
+		texturefile = "gfx/interface/technologies/improved_decryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2020_medium"
+		texturefile = "gfx/interface/technologies/decimetric_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2025_medium"
+		texturefile = "gfx/interface/technologies/centimetric_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2030_medium"
+		texturefile = "gfx/interface/technologies/advanced_encryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2035_medium"
+		texturefile = "gfx/interface/technologies/advanced_decryption.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2040_medium"
+		texturefile = "gfx/interface/technologies/improved_centimetric_radar.dds"
+	}
+	spriteType = {
+		name = "GFX_ma_tech_crypto_sensor_2045_medium"
+		texturefile = "gfx/interface/technologies/advanced_centimetric_radar.dds"
+	}
+}

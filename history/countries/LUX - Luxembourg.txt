@@ -58,3 +58,30 @@ recruit_character = LUX_jean_claude_juncker
 
 # 国家財政：開始GDP（2000年、名目、10億ドル。IMF WEO）
 set_variable = { ma_gdp_start = 21.2 }
+
+# >>> ma_industry_tech（自動生成：tools/industry_gen/gen.py）
+# 開始時の工業・工学研究：2000年型まで（2000年の1人あたりGDPによる）
+set_technology = {
+	ma_tech_construction_1990 = 1
+	ma_tech_construction_1995 = 1
+	ma_tech_construction_2000 = 1
+	ma_tech_production_1990 = 1
+	ma_tech_production_1995 = 1
+	ma_tech_production_2000 = 1
+	ma_tech_resources_1990 = 1
+	ma_tech_resources_1995 = 1
+	ma_tech_resources_2000 = 1
+	ma_tech_informatization_1990 = 1
+	ma_tech_informatization_1995 = 1
+	ma_tech_informatization_2000 = 1
+	ma_tech_computing_1990 = 1
+	ma_tech_computing_1995 = 1
+	ma_tech_computing_2000 = 1
+	ma_tech_comms_1990 = 1
+	ma_tech_comms_1995 = 1
+	ma_tech_comms_2000 = 1
+	ma_tech_crypto_sensor_1990 = 1
+	ma_tech_crypto_sensor_1995 = 1
+	ma_tech_crypto_sensor_2000 = 1
+}
+# <<< ma_industry_tech

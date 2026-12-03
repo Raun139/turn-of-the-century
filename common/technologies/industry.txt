@@ -1,0 +1,3 @@
+# Millennium Age: バニラの工業研究を無効化するための空ファイル（同名で上書き。ma_industry_tech.txt に置き換え）
+technologies = {
+}
